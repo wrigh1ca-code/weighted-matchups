@@ -32,11 +32,11 @@ jobs:
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
           CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
         run: python -m cbb.build_season ${{ inputs.years || '' }} $( [ -z "${{ inputs.years }}" ] && cat cbb/BUILD_YEARS )
-      - name: Game flow (backfill up to 60 dates)
+      - name: Game flow (backfill up to 400 dates)
         env:
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
           CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
-        run: python -m cbb.game_flow --max 60
+        run: python -m cbb.game_flow --max 400
       - name: Commit derived data
         run: |
           git config user.name "github-actions[bot]"

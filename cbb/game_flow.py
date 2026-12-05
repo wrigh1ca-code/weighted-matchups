@@ -28,7 +28,7 @@ from cbb.client import CFBDError, client
 
 OUT = Path("data/cbb")
 REG = 2400.0
-SIGMA = 11.0          # SD of the regulation margin still to come, for a full 40 minutes (estimated; see main)
+SIGMA = 16.0          # SD of the regulation margin still to come over a full 40 minutes, with no team info (measured: ~15-19)
 _trap = getattr(np, "trapezoid", None) or np.trapz
 COLS = ["gameId", "season", "avg_lead", "control", "reg_margin", "n_plays"]
 
