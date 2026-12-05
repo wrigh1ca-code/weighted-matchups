@@ -56,3 +56,25 @@ matchup-specific inputs (opponent similarity, site match, weather match) in the 
 Data from [CollegeFootballData.com](https://collegefootballdata.com). The API key lives only in the
 `CFBD_API_KEY` repository secret. Raw API responses are cached under `data/raw/`, which is git-ignored and
 never published; the site publishes only derived numbers.
+
+## Basketball (`site/cbb/`, `cbb/`)
+
+The same idea for college basketball, from [CollegeBasketballData.com](https://collegebasketballdata.com)
+(same account and key as CFBD; set a `CBBD_API_KEY` secret only if you want a separate key).
+
+- **Units**: offense = a team's own box score, defense = its opponent's. Metrics per possession or attempt:
+  points per 100 possessions, effective FG%, 2P%, 3P%, FT%, turnover %, steal %, offensive rebound %,
+  free-throw rate, share of 2s blocked; plus style (3-point rate, assist rate, pace).
+- **Weights**: similar opponents, recency (half-life in days), home/away/neutral, and **roster**: each team's top
+  five players by minutes; a past game counts less when its lineup differs from the expected one (mark players
+  Out on the matchup page).
+- **Schedule adjustment**: points per 100 possessions solved for every offense, defense and conference (ridge).
+  Possessions = both teams' pace minus average pace.
+- **Results blend**: results rating from `RES_METRIC` (backtest picks among final margin, average lead, game
+  control and their average); game flow comes from scoring plays (`cbb/game_flow.py`, own win-chance model,
+  no pregame line).
+- **Backtest** (`python -m cbb.backtest collect && python -m cbb.backtest tune`): tuned on 2025-26, tested on
+  2026-27 games so far; results in `data/cbb/backtest.json`.
+- **Daily**: the update job refreshes the current season incrementally (~10 API calls), adds game flow for new
+  games, and exports today's and tomorrow's D-I games, team files for Build a matchup, and rankings.
+  `Basketball - build season data` (manual or on changes to the pipeline) does full rebuilds.

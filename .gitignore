@@ -14,3 +14,4 @@ __pycache__/
 
 # Backtest working files (large); results.json is kept
 data/backtest/ingredients.pkl
+data/cbb/bt_ingredients.pkl
