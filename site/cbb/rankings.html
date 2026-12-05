@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power rankings · Weighted Matchups Hoops</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../app.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar">
+    <a class="brand" href="./">Weighted <span>Matchups</span> <span class="sport">Hoops</span></a>
+    <nav class="nav"><a href="./">Today</a><a href="rankings.html" aria-current="page">Rankings</a><a href="build.html">Build a matchup</a><a href="../">Football</a></nav>
+  </div>
+  <div>
+    <div class="eyebrow" id="asof">Power rankings</div>
+    <h1 class="title">Power rankings</h1>
+    <p class="small" style="max-width:780px">Every Division I team played against every other on a neutral floor (about 66,000 games), using the same weighted model as the matchup pages.
+      <b>Rating</b> is a team's average projected margin over all of those games: how many points better it is than an average D-I team on a neutral floor.</p>
+  </div>
+
+  <div class="rk-tools">
+    <div role="group" aria-label="How many teams" class="confs" id="howmany"></div>
+    <label class="small" style="display:flex;gap:6px;align-items:center">Conference
+      <select id="conf" style="font:14px Inter,sans-serif;min-height:34px;border:1px solid #d1d5db;border-radius:8px;padding:0 8px"><option value="">All</option></select></label>
+    <span class="small" id="rkcount"></span>
+  </div>
+
+  <div class="card rk-card">
+    <table class="rk" id="rk">
+      <thead><tr>
+        <th scope="col" class="num">#</th>
+        <th scope="col">Team</th>
+        <th scope="col" class="num">Rating</th>
+        <th scope="col" class="num hide-s">Box score</th>
+        <th scope="col" class="num hide-s">Results</th>
+        <th scope="col" class="num hide-s">Offense</th>
+        <th scope="col" class="num hide-s">Defense</th>
+        <th scope="col" class="num hide-m">Tempo</th>
+        <th scope="col" class="num hide-m">Beats avg team</th>
+        <th scope="col" class="hide-s"><span class="sr-only">Matchup</span></th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <details class="card" style="padding:14px 18px" open>
+    <summary style="cursor:pointer;font-weight:600">How to read this table</summary>
+    <div class="small" style="margin-top:10px;max-width:780px;display:flex;flex-direction:column;gap:8px">
+      <p style="margin:0"><b>Rating</b>: average projected margin against every other D-I team on a neutral floor, in points vs an average team. It blends the two columns to its right.</p>
+      <p style="margin:0"><b>Box score</b>: the rating from efficiency alone. Each offense's and defense's points per 100 possessions, adjusted for opponent strength (every offense, defense and conference solved together), weighted toward the most relevant games, blended with last season early on, then turned into points at both teams' projected pace.</p>
+      <p style="margin:0"><b>Results</b>: the rating from what actually happened in games (<span id="resmetric">final margins, capped at 25</span>), adjusted for schedule and home court.</p>
+      <p style="margin:0"><b>Offense / Defense</b>: projected points scored / allowed per 100 possessions against an average D-I opponent (lower is better on defense). <b>Tempo</b>: projected possessions per 40 minutes.</p>
+      <p style="margin:0"><b>Beats avg team</b>: average win probability across all the simulated games. Records are shown for context but don't enter the ratings directly.</p>
+    </div>
+  </details>
+
+  <footer>Updated daily. Data: <a href="https://collegebasketballdata.com">CollegeBasketballData.com</a>. Not affiliated with any team, conference or sportsbook.</footer>
+</main>
+<script src="../colors.js"></script>
+<script>
+(async function () {
+  const $ = s => document.getElementById(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let R, C;
+  try {
+    [R, C] = await Promise.all([fetch('data/rankings.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }), TeamColors.load()]);
+  } catch (e) {
+    $('rows').innerHTML = '<tr><td colspan="10" class="small" style="padding:16px">Rankings will appear after the next daily update.</td></tr>'; return;
+  }
+  $('asof').textContent = `${R.season - 1}-${String(R.season).slice(2)} · as of ${new Date(R.asof).toLocaleDateString([], { month: 'short', day: 'numeric' })}`;
+  const sign = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(1);
+  const qs = new URLSearchParams(location.search);
+  let n = qs.get('show') === 'all' ? R.teams.length : qs.get('show') === '68' ? 68 : 25;
+  let conf = qs.get('conf') || '';
+  const confs = [...new Set(R.teams.map(t => t.conference).filter(Boolean))].sort();
+  $('conf').innerHTML += confs.map(c => `<option${c === conf ? ' selected' : ''}>${esc(c)}</option>`).join('');
+  $('conf').addEventListener('change', e => { conf = e.target.value; save(); draw(); });
+  const maxAbs = Math.max(...R.teams.map(t => Math.abs(t.rating)));
+  [['box_rating', 'box_rank'], ['results_rating', 'res_rank'], ['off', 'off_rank'], ['dfn', 'def_rank']].forEach(([k, rk]) => {
+    [...R.teams].sort((a, b) => k === 'dfn' ? a[k] - b[k] : b[k] - a[k]).forEach((t, i) => { t[rk] = i + 1; });
+  });
+  const top = R.teams[0];
+  const matchURL = t => `game.html?away=${encodeURIComponent(t)}&home=${encodeURIComponent(top.team)}&neutral=1`;
+  function save() {
+    const u = new URL(location.href);
+    if (n === 25) u.searchParams.delete('show'); else u.searchParams.set('show', n === 68 ? '68' : 'all');
+    if (conf) u.searchParams.set('conf', conf); else u.searchParams.delete('conf');
+    history.replaceState(null, '', u);
+  }
+  function draw() {
+    const pool = conf ? R.teams.filter(t => t.conference === conf) : R.teams.slice(0, n);
+    $('rows').innerHTML = pool.map(t => {
+      const col = TeamColors.single(C, t.team);
+      const w = Math.abs(t.rating) / maxAbs * 50;
+      return `<tr>
+        <td class="num rkn">${t.rank}</td>
+        <td><div class="rkteam"><span class="sw" style="background:${col}"></span>
+          <div><a class="tn" href="build.html?away=${encodeURIComponent(t.team)}&neutral=1" title="Build a matchup with ${esc(t.team)}">${esc(t.team)}</a>
+          <div class="small">${esc(t.conference || '')}${t.record ? ` · ${t.record[0]}–${t.record[1]}` : ''}</div></div></div></td>
+        <td class="num"><div class="rt"><b>${sign(t.rating)}</b><span class="bar"><i style="${t.rating >= 0 ? 'left:50%' : `left:${50 - w}%`};width:${w}%;background:${col}"></i></span></div></td>
+        <td class="num hide-s comp">${sign(t.box_rating)}<span class="rk2">#${t.box_rank}</span></td>
+        <td class="num hide-s comp">${sign(t.results_rating)}<span class="rk2">#${t.res_rank}</span></td>
+        <td class="num hide-s comp">${t.off.toFixed(1)}<span class="rk2">#${t.off_rank}</span></td>
+        <td class="num hide-s comp">${t.dfn.toFixed(1)}<span class="rk2">#${t.def_rank}</span></td>
+        <td class="num hide-m">${t.pace.toFixed(1)}</td>
+        <td class="num hide-m">${Math.round(t.win_pct * 100)}%</td>
+        <td class="hide-s">${t.rank === 1 ? '' : `<a class="small" href="${matchURL(t.team)}">vs #1 →</a>`}</td>
+      </tr>`;
+    }).join('');
+    $('rkcount').textContent = conf ? `${pool.length} ${conf} teams` : `Showing ${Math.min(n, R.teams.length)} of ${R.teams.length} D-I teams`;
+    $('howmany').innerHTML = [[25, 'Top 25'], [68, 'Top 68'], [R.teams.length, `All ${R.teams.length}`]].map(([k, l]) =>
+      `<button type="button" class="chip conf${!conf && n === k ? ' on' : ''}" aria-pressed="${!conf && n === k}" data-n="${k}">${l}</button>`).join('');
+    $('howmany').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { n = +b.dataset.n; conf = ''; $('conf').value = ''; save(); draw(); }));
+  }
+  draw();
+  if (R.results_metric && R.results_metric !== 'margin') $('resmetric').textContent = 'game control: each team\'s chance of winning, minute by minute, from the score and time left only, averaged over the game';
+})();
+</script>
+</body>
+</html>

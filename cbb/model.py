@@ -351,7 +351,8 @@ def key_players(team: str, season: int, date: pd.Timestamp, n: int = KEY_PLAYERS
     team_min = float(games.minutes.sum() * 5)
     agg = pl.groupby("pid").agg(name=("name", "last"), mins=("min", "sum"), gp=("gameId", "nunique"),
                                 pts=("pts", "sum")).sort_values("mins", ascending=False).head(n)
-    last = games.gameId.iloc[-1]
+    with_box = games[games.gameId.isin(set(pl.gameId))]     # most recent game that has a player box score
+    last = with_box.gameId.iloc[-1]
     last_ids = set(pl.loc[pl.gameId == last, "pid"])
     out = []
     for pid, r in agg.iterrows():
@@ -362,13 +363,15 @@ def key_players(team: str, season: int, date: pd.Timestamp, n: int = KEY_PLAYERS
 
 
 def played_matrix(team: str, game_ids, keys: list[dict]) -> np.ndarray:
-    """(games x key players) 1 if the player logged minutes in that game."""
+    """(games x key players) 1 if the player logged minutes in that game, NaN if the game has no box."""
     if not keys:
         return np.zeros((len(game_ids), 0))
     pl = load_players()
     pl = pl[(pl.team == team) & pl.gameId.isin(list(game_ids))]
     have = set(zip(pl.gameId, pl.pid))
-    return np.array([[1.0 if (g, k["pid"]) in have else 0.0 for k in keys] for g in game_ids]).reshape(len(game_ids), len(keys))
+    boxed = set(pl.gameId)      # games with no player box score are unknown (NaN), not "everyone out"
+    return np.array([[(1.0 if (g, k["pid"]) in have else 0.0) if g in boxed else np.nan for k in keys]
+                     for g in game_ids]).reshape(len(game_ids), len(keys))
 
 
 def roster_mismatch(played: np.ndarray, keys: list[dict], status: dict | None = None) -> np.ndarray:
@@ -376,7 +379,7 @@ def roster_mismatch(played: np.ndarray, keys: list[dict], status: dict | None = 
         return np.zeros(played.shape[0])
     exp = np.array([float((status or {}).get(k["pid"], k["expected"])) for k in keys])
     share = np.array([k["share"] for k in keys])
-    return np.abs(played - exp) @ share
+    return np.nan_to_num(np.abs(played - exp)) @ share
 
 
 # ---------------------------------------------------------------- per-unit ingredients

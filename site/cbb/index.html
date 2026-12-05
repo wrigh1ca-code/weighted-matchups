@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weighted Matchups Hoops: today's college basketball games</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../app.css">
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar">
+    <a class="brand" href="./">Weighted <span>Matchups</span> <span class="sport">Hoops</span></a>
+    <nav class="nav"><a href="./" aria-current="page">Today</a><a href="rankings.html">Rankings</a><a href="build.html">Build a matchup</a><a href="../">Football</a></nav>
+  </div>
+  <div>
+    <div class="eyebrow"><span id="seasonlbl">College basketball</span> · <span id="gen" style="text-transform:none;letter-spacing:0;font-weight:500"></span></div>
+    <h1 class="title">Matchups</h1>
+    <p class="small" style="max-width:760px">Every team's profile (efficiency, shooting, turnovers, rebounding, free throws) is weighted toward the games that look most like this one: similar opponents, recent games, the same setting and the same key players available. Projections come from those weighted profiles.</p>
+  </div>
+  <div class="buildcta"><span><b>Build your own matchup</b> with any two Division I teams, or see the <a href="rankings.html" style="color:#fff;text-decoration:underline">power rankings</a>.</span><a class="btn" href="build.html">Build a matchup</a></div>
+  <div class="daytabs" role="group" aria-label="Day" id="days"></div>
+  <div class="filters">
+    <div class="search"><label class="small" for="q">Find a team</label><input id="q" type="search" placeholder="e.g. BYU"></div>
+    <div role="group" aria-labelledby="conflbl" style="display:flex;flex-direction:column;gap:6px">
+      <span class="small" id="conflbl">Conferences <span id="confnote"></span></span>
+      <div class="confs" id="confs"></div>
+    </div>
+  </div>
+  <div class="small" id="count" role="status"></div>
+  <div class="gamelist" id="list"></div>
+  <footer>Data: <a href="https://collegebasketballdata.com">CollegeBasketballData.com</a>. Division I vs Division I games only. Not affiliated with any team or sportsbook.</footer>
+</main>
+<script src="index.js"></script>
+</body>
+</html>

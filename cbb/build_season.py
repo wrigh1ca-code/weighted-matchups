@@ -1,6 +1,6 @@
 """Build basketball derived data for one or more seasons (CBBD season = ending year: 2027 = 2026-27).
 
-Usage: python -m cbb.build_season 2027 [2026 ...]
+Usage: python -m cbb.build_season [2027 2026 ...] [--full]   (current season updates incrementally)
 Writes (derived numbers only, safe to publish) to data/cbb/:
   games_<S>.csv        schedule incl. upcoming games and consensus line
   unit_games_<S>.csv   one row per game x team x side (offense = own stats, defense = stats allowed)
@@ -79,7 +79,10 @@ def season_games(c, season: int, end: pd.Timestamp) -> pd.DataFrame:
 def season_lines(c, season: int, end: pd.Timestamp) -> pd.DataFrame:
     """Consensus (mean across books) home spread; negative = home favored."""
     start, _ = season_bounds(season)
-    rows = fetch_windows(c, "/lines", start, end, 30)
+    return season_lines_from(fetch_windows(c, "/lines", start, end, 30))
+
+
+def season_lines_from(rows: list[dict]) -> pd.DataFrame:
     out = []
     for g in rows:
         sp = [l.get("spread") for l in g.get("lines") or [] if isinstance(l.get("spread"), (int, float))]
@@ -160,18 +163,44 @@ def season_teams(c, season: int) -> pd.DataFrame:
     return pd.DataFrame(out)
 
 
-def build(c, season: int) -> dict[str, pd.DataFrame]:
+def _read(name: str, season: int) -> pd.DataFrame | None:
+    f = OUT / f"{name}_{season}.csv"
+    return pd.read_csv(f) if f.exists() else None
+
+
+def build(c, season: int, full: bool = False) -> dict[str, pd.DataFrame]:
+    """Full pull, or (default when this season's files exist) an incremental update: the whole
+    schedule (a few calls), plus box scores, player boxes and lines only for recent days, merged into
+    what's saved. Keeps the daily job to roughly 10 calls."""
     start, end = season_bounds(season)
     now = pd.Timestamp.now("UTC")
     stats_end = min(end, now + pd.Timedelta(hours=1))
+    old = {k: _read(k, season) for k in ("games", "unit_games", "player_games")}
+    inc = not full and all(v is not None and len(v) for v in old.values())
+    since = start
+    if inc:
+        last = pd.to_datetime(old["unit_games"].startDate, utc=True).max()
+        since = max(start, min(last, now) - pd.Timedelta(days=4))
+        print(f"  {season}: incremental update from {since:%Y-%m-%d}")
     games = season_games(c, season, end)
-    lines = season_lines(c, season, min(end, now + pd.Timedelta(days=8)))
+    if not inc:
+        lines = season_lines(c, season, min(end, now + pd.Timedelta(days=8)))
+    else:   # refresh lines near today only; keep the saved ones for everything else
+        fresh = season_lines_from(fetch_windows(c, "/lines", max(start, now - pd.Timedelta(days=4)),
+                                                min(end, now + pd.Timedelta(days=8)), 30))
+        prev = old["games"][["gameId", "spread_home", "total"]]
+        lines = pd.concat([prev[~prev.gameId.isin(fresh.gameId)], fresh], ignore_index=True)
     games = games.merge(lines, on="gameId", how="left")
-    box = fetch_windows(c, "/games/teams", start, stats_end, 10)
+    box = fetch_windows(c, "/games/teams", since, stats_end, 10)
     units = unit_rows([b for b in box if b.get("season") == season])
-    pl = fetch_windows(c, "/games/players", start, stats_end, 5)
+    pl = fetch_windows(c, "/games/players", since, stats_end, 5)
     players = player_rows([p for p in pl if p.get("season") == season])
-    teams = season_teams(c, season)
+    if inc:
+        units = pd.concat([old["unit_games"][~old["unit_games"].gameId.isin(set(units.gameId) if len(units) else set())], units], ignore_index=True)
+        got = set(zip(players.gameId, players.team))
+        keep = [(g, t) not in got for g, t in zip(old["player_games"].gameId, old["player_games"].team)]
+        players = pd.concat([old["player_games"][keep], players], ignore_index=True)
+    teams = _read("teams", season) if inc and _read("teams", season) is not None else season_teams(c, season)
     if not units.empty:
         units = units.sort_values(["team", "side", "startDate"]).reset_index(drop=True)
     return {"games": games, "unit_games": units, "player_games": players, "teams": teams}
@@ -180,12 +209,13 @@ def build(c, season: int) -> dict[str, pd.DataFrame]:
 def main(argv: list[str]) -> int:
     now = pd.Timestamp.now("UTC")
     current = now.year + 1 if now.month >= 8 else now.year
-    years = [int(a) for a in argv] or [current]
+    full = "--full" in argv
+    years = [int(a) for a in argv if a != "--full"] or [current]
     c = client()
     OUT.mkdir(parents=True, exist_ok=True)
     for y in years:
         try:
-            d = build(c, y)
+            d = build(c, y, full or y != current)
         except CFBDError as e:
             print(f"{y}: FAILED {e}")
             return 1
