@@ -1,0 +1,47 @@
+name: Basketball - build season data
+
+on:
+  workflow_dispatch:
+    inputs:
+      years:
+        description: "Seasons to build (ending year: 2027 = 2026-27), space-separated"
+        default: "2027"
+  push:
+    branches: [cbb]
+    paths: ["cbb/BUILD_YEARS", "cbb/build_season.py", "cbb/game_flow.py", ".github/workflows/cbb-build-data.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cbb-build-data
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build seasons
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+          CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+        run: python -m cbb.build_season ${{ inputs.years || '' }} $( [ -z "${{ inputs.years }}" ] && cat cbb/BUILD_YEARS )
+      - name: Game flow (backfill up to 60 dates)
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+          CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+        run: python -m cbb.game_flow --max 60
+      - name: Commit derived data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/cbb
+          git diff --cached --quiet || git commit -m "Basketball: update derived data"
+          git pull --rebase -q
+          git push
