@@ -1,0 +1,365 @@
+teamId,team,conference,color,alt_color,abbr,mascot
+264,Siena,Metro,037961,eea60f,SIE,Saints
+87,Florida,SEC,0021a5,fa4616,FLA,Gators
+124,Iowa,Big Ten,000000,fcd116,IOWA,Hawkeyes
+148,Louisiana,Sun Belt,ce181e,ffffff,UL,Ragin' Cajuns
+236,Purdue,Big Ten,000000,cfb991,PUR,Boilermakers
+29,Bradley,MVC,b70002,c0c0c0,BRAD,Braves
+125,Iowa State,Big 12,822433,fdca2f,ISU,Cyclones
+189,Nevada,Mountain West,002d62,ffffff,NEV,Wolf Pack
+308,UC Irvine,Big West,002B5C,fec52e,UCI,Anteaters
+311,UC Santa Barbara,Big West,1e1840,febc11,UCSB,Gauchos
+57,Colorado State,Mountain West,1e4d2b,c8c372,CSU,Rams
+313,UCLA,Big Ten,2774ae,f2a900,UCLA,Bruins
+253,Saint Mary's,WCC,d80024,003057,SMC,Gaels
+40,California,ACC,031522,ffc423,CAL,Golden Bears
+258,San Diego,WCC,2f99d4,2f99d4,USD,Toreros
+224,Oregon State,WCC,231f20,d73f09,ORST,Beavers
+105,Green Bay,Horizon,006633,ffffff,GB,Phoenix
+145,Long Beach State,Big West,000000,f1f2f3,LBSU,Beach
+108,Hawai'i,Big West,003420,ffffff,HAW,Rainbow Warriors
+225,Pacific,WCC,F47820,c2c3c0,PAC,Tigers
+136,LSU,SEC,461d7c,fdd023,LSU,Tigers
+38,Cal State Northridge,Big West,b50000,,CSUN,Matadors
+237,Purdue Fort Wayne,Horizon,00378A,f0f0f0,PFW,Mastodons
+343,Washington,Big Ten,33006f,e8d3a2,WASH,Huskies
+259,San Francisco,WCC,22523F,fbcd3c,SF,Dons
+35,Cal Poly,Big West,1E4D2B,eed897,CP,Mustangs
+281,Stanford,ACC,8c1515,ffffff,STAN,Cardinal
+10,Arizona State,Big 12,8e0c3a,ffc72c,ASU,Sun Devils
+68,Denver,Summit,98002e,a8996e,DEN,Pioneers
+355,Wisconsin,Big Ten,c4012f,ffffff,WIS,Badgers
+92,Fresno State,Mountain West,c41230,13284c,FRES,Bulldogs
+185,NC State,ACC,cc0000,ffffff,NCSU,Wolfpack
+228,Pepperdine,WCC,003A72,dc762f,PEPP,Waves
+11,Arizona,Big 12,0c234b,ab0520,ARIZ,Wildcats
+205,Northeastern,CAA,CC0001,c2c3c0,NE,Huskies
+163,Memphis,American,004991,8e908f,MEM,Tigers
+97,Georgetown,Big East,110E42,001c58,GTWN,Hoyas
+263,Seton Hall,Big East,0857B1,8a8d8f,HALL,Pirates
+315,UIC,MVC,001e62,d50032,UIC,Flames
+139,Lamar,Southland,000000,ebebeb,LAM,Cardinals
+171,Middle Tennessee,CUSA,006db6,ffffff,MTSU,Blue Raiders
+227,Pennsylvania,Ivy,082A74,a6163d,PENN,Quakers
+234,Princeton,Ivy,000000,ff6000,PRIN,Tigers
+239,Radford,Big South,BC1515,c2c3c0,RAD,Highlanders
+241,Rice,American,d1d5d8,ffffff,RICE,Owls
+71,Drexel,CAA,020260,ffd65a,DREX,Dragons
+41,Campbell,CAA,000000,,CAM,Fighting Camels
+238,Quinnipiac,Metro,041B43,,QUIN,Bobcats
+43,Central Arkansas,ASUN,a7a9ac,8e959a,CARK,Bears
+8,American University,Patriot,c41130,c8102e,AMER,Eagles
+52,Clemson,ACC,f56600,522d80,CLEM,Tigers
+60,Cornell,Ivy,d60027,101010,COR,Big Red
+72,Duke,ACC,013088,ffffff,DUKE,Blue Devils
+78,Eastern Kentucky,ASUN,660819,f0f0f0,EKU,Colonels
+250,Sacred Heart,Metro,a40012,c29472,SHU,Pioneers
+272,Southeast Missouri State,OVC,c8102e,000000,SEMO,Redhawks
+323,USC,Big Ten,9e2237,ffcc00,USC,Trojans
+247,SIU Edwardsville,OVC,eb1c23,080808,SIUE,Cougars
+210,Northern Kentucky,Horizon,ffc82e,000000,NKU,Norse
+354,Winthrop,Big South,9e0b0e,fdb41e,WIN,Eagles
+360,Yale,Ivy,004a81,286dc0,YALE,Bulldogs
+24,Binghamton,Am. East,00614A,f0f0f0,BING,Bearcats
+5,Alabama,SEC,9e1632,ffffff,ALA,Crimson Tide
+193,New Orleans,Southland,005da6,a2a9ae,UNO,Privateers
+339,Virginia,ACC,232d4b,f84c1e,UVA,Cavaliers
+103,Grambling,SWAC,ee8601,ffd10a,GRAM,Tigers
+116,Idaho State,Big Sky,ef8c00,e9a126,IDST,Bengals
+119,Illinois State,MVC,CE1126,ffe716,ILST,Redbirds
+151,Loyola Chicago,A-10,9d1244,,LUC,Ramblers
+156,Marist,Metro,e53730,f0f0f0,MRST,Red Foxes
+158,Marshall,Sun Belt,00ae42,be854c,MRSH,Thundering Herd
+190,New Hampshire,Am. East,004990,c3c4c6,UNH,Wildcats
+192,New Mexico State,CUSA,891216,000000,NMSU,Aggies
+204,North Texas,American,ffffff,000000,UNT,Mean Green
+211,Northwestern State,Southland,492F91,ed6118,NWST,Demons
+219,Old Dominion,Sun Belt,00507d,a1d2f1,ODU,Monarchs
+226,Penn State,Big Ten,00265D,002e5c,PSU,Nittany Lions
+243,Rider,Metro,a80532,ebebeb,RID,Broncs
+126,Jackson State,SWAC,123297,b5b7ba,JKST,Tigers
+252,Saint Louis,A-10,00539C,ebebeb,SLU,Billikens
+209,Northern Iowa,MVC,473282,ffffff,UNI,Panthers
+201,North Dakota,Summit,00A26B,c2c3c0,UND,Fighting Hawks
+50,Chicago State,NEC,006700,,CHST,Cougars
+90,Florida State,ACC,782f40,ceb888,FSU,Seminoles
+16,Auburn,SEC,002b5c,f26522,AUB,Tigers
+46,Charleston,CAA,7a2531,9e8959,COFC,Cougars
+314,UConn,Big East,0c2340,f1f2f3,CONN,Huskies
+67,Delaware State,MEAC,FF3630,009cdd,DSU,Hornets
+73,Duquesne,A-10,002D62,b90b2e,DUQ,Dukes
+80,Eastern Washington,Big Sky,a10022,abb4bc,EWU,Eagles
+276,Southern Utah,UAC,c72026,000000,SUU,Thunderbirds
+248,SMU,ACC,354ca1,cc0035,SMU,Mustangs
+266,South Carolina,SEC,73000a,ffffff,SC,Gamecocks
+254,Saint Peter's,Metro,004CC2,,SPU,Peacocks
+286,Syracuse,ACC,ff6500,000e54,SYR,Orange
+262,Seattle U,UAC,BF2E1A,c2c3c0,SEA,Redhawks
+176,Missouri State,MVC,5F0000,e8e8e8,MOST,Bears
+338,Villanova,Big East,00205b,13b5ea,VILL,Wildcats
+334,VMI,SoCon,ae122a,ffd619,VMI,Keydets
+350,Western Kentucky,CUSA,F32026,b3b5b8,WKU,Hilltoppers
+351,Western Michigan,MAC,532e1f,8b7f79,WMU,Broncos
+359,Xavier,Big East,21304e,a5a7a8,XAV,Musketeers
+164,Mercer,SoCon,ff7f29,080808,MER,Bears
+306,UAlbany,Am. East,3D2777,ffffff,ALB,Great Danes
+223,Oregon,Big Ten,007030,fee11a,ORE,Ducks
+114,Howard,MEAC,003a63,e51937,HOW,Bison
+102,Gonzaga,WCC,041e42,c8102e,GONZ,Bulldogs
+149,Louisiana Tech,CUSA,002d65,d3313a,LT,Bulldogs
+172,Milwaukee,Horizon,000000,ffc20e,MILW,Panthers
+161,Massachusetts,A-10,880007,,MASS,Minutemen
+168,Miami,ACC,005030,f47321,MIA,Hurricanes
+170,Michigan,Big Ten,00274c,ffcb05,MICH,Wolverines
+169,Michigan State,Big Ten,18453b,ffffff,MSU,Spartans
+175,Mississippi Valley State,SWAC,005328,cf2d34,MVSU,Delta Devils
+196,Norfolk State,MEAC,0c8968,fdb813,NORF,Spartans
+212,Northwestern,Big Ten,582c83,ffffff,NU,Wildcats
+217,Oklahoma,SEC,a32036,ffffff,OU,Sooners
+218,Oklahoma State,Big 12,000000,dddddd,OKST,Cowboys
+222,Oral Roberts,Summit,002462,dac792,ORU,Golden Eagles
+127,Jacksonville,ASUN,00523e,,JAX,Dolphins
+179,Montana,Big Sky,751D4A,666666,MONT,Grizzlies
+27,Boston University,Patriot,cc0000,ffffff,BU,Terriers
+123,Iona,Metro,6f2c3e,f0ab00,IONA,Gaels
+58,Columbia,Ivy,174785,004b85,COLU,Lions
+37,Cal State Fullerton,Big West,003767,ff8300,CSUF,Titans
+62,Dartmouth,Ivy,005730,000000,DART,Big Green
+69,Detroit Mercy,Horizon,165b9e,d31733,DETM,Titans
+91,Fordham,A-10,830032,909090,FOR,Rams
+245,Rutgers,Big Ten,d21034,ffffff,RUTG,Scarlet Knights
+275,Southern Miss,Sun Belt,FFAA3C,ffc423,USM,Golden Eagles
+297,Texas State,Sun Belt,4e1719,b4975a,TXST,Bobcats
+111,Holy Cross,Patriot,0a0a0a,080808,HC,Crusaders
+216,Ohio State,Big Ten,ce1141,505056,OSU,Buckeyes
+261,Santa Clara,WCC,690b0b,101010,SCU,Broncos
+289,Temple,American,A80532,a7a9ac,TEM,Owls
+112,Houston Christian,Southland,00539c,,HCU,Huskies
+2,Air Force,Mountain West,004a7b,ffffff,AFA,Falcons
+133,Kennesaw State,CUSA,fdbb30,000000,KENN,Owls
+94,Gardner-Webb,Big South,c12535,909090,GWEB,Runnin' Bulldogs
+106,Hampton,CAA,0067AC,,HAMP,Pirates
+279,St. John's,Big East,d10000,101010,SJU,Red Storm
+134,Kent State,MAC,003976,efab00,KENT,Golden Flashes
+182,Morgan State,MEAC,014786,f47937,MORG,Bears
+184,Murray State,MVC,002148,000e00,MUR,Racers
+206,Northern Arizona,Big Sky,003976,1b3069,NAU,Lumberjacks
+191,New Mexico,Mountain West,000000,231f20,UNM,Lobos
+229,Pittsburgh,ACC,003263,231f20,PITT,Panthers
+232,Prairie View A&M,SWAC,4d0960,,PV,Panthers
+25,Boise State,Mountain West,0033a0,fa4616,BOIS,Broncos
+150,Louisville,ACC,c9001f,000000,LOU,Cardinals
+34,Butler,Big East,0d1361,00a3e0,BUT,Bulldogs
+13,Arkansas State,Sun Belt,e81018,000000,ARST,Red Wolves
+30,Brown,Ivy,411e09,949300,BRWN,Bears
+42,Canisius,Metro,004a81,dda50f,CAN,Golden Griffins
+143,Lipscomb,ASUN,20366C,f6b734,LIP,Bisons
+64,Dayton,A-10,004B8D,ffffff,DAY,Flyers
+246,SE Louisiana,Southland,215732,ffc72c,SELA,Lions
+271,South Florida,American,004A36,231f20,USF,Bulls
+277,St. Bonaventure,A-10,70261D,,SBU,Bonnies
+292,Tennessee,SEC,ff8200,58595b,TENN,Volunteers
+233,Presbyterian,Big South,194896,990134,PRES,Blue Hose
+298,Texas Tech,Big 12,000000,da291c,TTU,Red Raiders
+303,Tulane,American,006547,468ac9,TULN,Green Wave
+304,Tulsa,American,003595,d0b787,TLSA,Golden Hurricane
+333,VCU,A-10,ffaf00,000000,VCU,Rams
+344,Washington State,WCC,981e32,ffffff,WSU,Cougars
+358,Wyoming,Mountain West,492f24,ffc425,WYO,Cowboys
+361,Youngstown State,Horizon,E51935,690717,YSU,Penguins
+110,Hofstra,CAA,00337c,f6c934,HOF,Pride
+316,UL Monroe,Sun Belt,231F20,b18445,ULM,Warhawks
+155,Manhattan,Metro,4f8537,b5b7ba,MAN,Jaspers
+159,Maryland Eastern Shore,MEAC,5c2301,b5b7ba,UMES,Hawks
+180,Montana State,Big Sky,00205c,bc955c,MTST,Bobcats
+198,North Carolina A&T,CAA,0505aa,004684,NCAT,Aggies
+195,Nicholls,Southland,C41230,f0f0f0,NICH,Colonels
+268,South Carolina Upstate,Big South,008545,000000,UPST,Spartans
+177,Missouri,SEC,f1b82d,000000,MIZ,Tigers
+7,Alcorn State,SWAC,4b0058,46166a,ALCN,Braves
+23,Bethune-Cookman,SWAC,7b1831,e9aa12,BCU,Wildcats
+70,Drake,MVC,005596,bec0c2,DRKE,Bulldogs
+84,Fairleigh Dickinson,NEC,72293c,28334a,FDU,Knights
+267,South Carolina State,MEAC,7d1315,104897,SCST,Bulldogs
+249,Sacramento State,Big Sky,00573C,cdb97d,SAC,Hornets
+282,Stephen F. Austin,Southland,393996,bec0c2,SFA,Lumberjacks
+283,Stetson,ASUN,0a5640,56854e,STET,Hatters
+199,North Carolina Central,MEAC,880023,c2c3c0,NCCU,Eagles
+309,UC Riverside,Big West,14234F,,UCR,Highlanders
+322,UNLV,Mountain West,b10202,ffffff,UNLV,Rebels
+336,Vanderbilt,SEC,000000,231f20,VAN,Commodores
+341,Wagner,NEC,00483A,ffffff,WAG,Seahawks
+352,Wichita State,American,0d0a03,ffc41e,WICH,Shockers
+45,Central Michigan,MAC,6a0032,ffc82e,CMU,Chippewas
+98,Georgia,SEC,ba0c2f,ffffff,UGA,Bulldogs
+99,Georgia Southern,Sun Belt,003775,f0f0f0,GASO,Eagles
+208,Northern Illinois,MAC,F1122C,cc0000,NIU,Huskies
+332,Utah Valley,UAC,004812,e1c736,UVU,Wolverines
+121,Indiana,Big Ten,990000,edebeb,IU,Hoosiers
+152,Loyola Maryland,Patriot,76a7a0,c9cbca,L-MD,Greyhounds
+173,Minnesota,Big Ten,5e0a2f,fab41c,MINN,Golden Gophers
+174,Mississippi State,SEC,5d1725,c1c6c8,MSST,Bulldogs
+22,Belmont,MVC,182142,c9262d,BEL,Bruins
+88,Florida Gulf Coast,ASUN,00885a,076c3b,FGCU,Eagles
+14,Arkansas-Pine Bluff,SWAC,e0aa0f,eaaa00,UAPB,Golden Lions
+33,Buffalo,MAC,041A9B,ebebeb,BUF,Bulls
+18,BYU,Big 12,003da5,ffffff,BYU,Cougars
+79,Eastern Michigan,MAC,00331b,f0f0f0,EMU,Eagles
+86,Florida Atlantic,American,00447c,d31245,FAU,Owls
+257,San Diego State,Mountain West,c41230,000000,SDSU,Aztecs
+36,Cal State Bakersfield,Big West,003BAB,,CSUB,Roadrunners
+290,Tennessee State,OVC,171796,f0f0f0,TNST,Tigers
+293,Texas A&M,SEC,500000,ffffff,TA&M,Aggies
+328,UTSA,American,002A5C,f47321,UTSA,Roadrunners
+300,Toledo,MAC,0a2240,ffcd00,TOL,Rockets
+327,UTEP,CUSA,ff8200,041e42,UTEP,Miners
+337,Vermont,Am. East,154734,ffc72c,UVM,Catamounts
+340,Virginia Tech,ACC,630031,cf4520,VT,Hokies
+342,Wake Forest,ACC,000000,ceb888,WAKE,Demon Deacons
+203,North Florida,ASUN,004B8D,babcbe,UNF,Ospreys
+96,George Washington,A-10,002843,e8d2a1,GW,Revolutionaries
+113,Houston,Big 12,c92a39,ffffff,HOU,Cougars
+118,Illinois,Big Ten,ff5f05,13294b,ILL,Fighting Illini
+329,Utah State,Mountain West,00263a,949ca1,USU,Aggies
+128,Jacksonville State,CUSA,b50500,b5b7ba,JVST,Gamecocks
+132,Kansas State,Big 12,3c0969,e2e3e4,KSU,Wildcats
+138,Lafayette,Patriot,790000,a59474,LAF,Leopards
+160,Maryland,Big Ten,D5002B,ffcd00,MD,Terrapins
+167,Miami (OH),MAC,a4000c,f0f0f0,M-OH,RedHawks
+215,Ohio,MAC,295A29,e4bb85,OHIO,Bobcats
+230,Portland,WCC,330072,a8b3ba,PORT,Pilots
+9,App State,Sun Belt,000000,ffcd00,APP,Mountaineers
+77,Eastern Illinois,OVC,000000,bebab9,EIU,Panthers
+146,Long Island University,NEC,50c9f7,ffbf00,LIU,Sharks
+141,Lehigh,Patriot,6c2b2a,b69e70,LEH,Mountain Hawks
+12,Arkansas,SEC,a41f35,ffffff,ARK,Razorbacks
+53,Cleveland State,Horizon,006633,231f20,CLE,Vikings
+44,Central Connecticut,NEC,1B49A2,d1d5d8,CCSU,Blue Devils
+49,Chattanooga,SoCon,00386b,dca71d,UTC,Mocs
+278,St. Francis (PA),NEC,a20012,,SFPA,Red Flash
+251,Saint Joseph's,A-10,C2071B,101010,JOES,Hawks
+291,Tennessee Tech,OVC,5A4099,ffde00,TNTC,Golden Eagles
+326,UT Rio Grande Valley,Southland,dc6000,e1732d,RGV,Vaqueros
+299,The Citadel,SoCon,002b5c,f0f0f0,CIT,Bulldogs
+305,UAB,American,054338,ffc845,UAB,Blazers
+321,UNC Wilmington,CAA,00665e,ffda00,UNCW,Seahawks
+335,Valparaiso,MVC,794500,,VAL,Beacons
+178,Monmouth,CAA,051844,,MONM,Hawks
+59,Coppin State,MEAC,2e3192,ffd204,COPP,Eagles
+296,Texas Southern,SWAC,860038,ffffff,TXSO,Tigers
+93,Furman,SoCon,582c83,ffffff,FUR,Paladins
+95,George Mason,A-10,016600,ecb010,GMU,Patriots
+207,Northern Colorado,Big Sky,13558D,ffc533,UNCO,Bears
+122,Indiana State,MVC,00669a,f0f0f0,INST,Sycamores
+131,Kansas,Big 12,0051ba,e8000d,KU,Jayhawks
+153,Loyola Marymount,WCC,880029,00345b,LMU,Lions
+181,Morehead State,OVC,094FA3,fed91a,MORE,Eagles
+183,Mount St. Mary's,Metro,005596,ebebeb,MSM,Mountaineers
+187,Navy,Patriot,00225b,b5a67c,NAVY,Midshipmen
+194,Niagara,Metro,69207E,f0f0f0,NIA,Purple Eagles
+214,Oakland,Horizon,04091c,bc955c,OAK,Golden Grizzlies
+240,Rhode Island,A-10,091f3f,5ab3e8,URI,Rams
+144,Little Rock,OVC,AD0000,898d8f,LR,Trojans
+31,Bryant,Am. East,000000,9f8343,BRY,Bulldogs
+15,Army,Patriot,ce9c00,231f20,ARMY,Black Knights
+47,Charleston Southern,Big South,2e3192,ded090,CHSO,Buccaneers
+55,Colgate,Patriot,821019,ffffff,COLG,Raiders
+265,South Alabama,Sun Belt,003E7E,,USA,Jaguars
+287,TCU,Big 12,4d1979,f1f2f3,TCU,Horned Frogs
+331,Utah,Big 12,ea002a,ffffff,UTAH,Utes
+345,Weber State,Big Sky,18005a,ebebeb,WEB,Wildcats
+347,West Virginia,Big 12,002855,eaaa00,WVU,Mountaineers
+353,William & Mary,CAA,103217,f6b220,W&M,Tribe
+74,East Carolina,American,4b1869,f0907b,ECU,Pirates
+3,Akron,MAC,00285e,84754e,AKR,Zips
+6,Alabama State,SWAC,e9a900,0a0a0a,ALST,Hornets
+85,Florida A&M,SWAC,F89728,00843d,FAMU,Rattlers
+101,Georgia Tech,ACC,003057,b3a369,GT,Yellow Jackets
+56,Colorado,Big 12,000000,cfb87c,COLO,Buffaloes
+32,Bucknell,Patriot,000060,00316e,BUCK,Bison
+107,Harvard,Ivy,990000,dbdbdb,HARV,Crimson
+274,Southern,SWAC,004B97,ffc82d,SOU,Jaguars
+294,Texas A&M-Corpus Christi,Southland,0067c5,007f3e,AMCC,Islanders
+307,UC Davis,Big West,002855,c3c4c6,UCD,Aggies
+89,Florida International,CUSA,091731,c5960c,FIU,Panthers
+28,Bowling Green,MAC,2b1000,492000,BGSU,Falcons
+285,Stony Brook,CAA,990000,,STBK,Seawolves
+82,Evansville,MVC,663399,ef6f00,EVAN,Purple Aces
+319,UNC Asheville,Big South,003da5,ffffff,UNCA,Bulldogs
+324,UT Arlington,UAC,004b7c,f58024,UTA,Mavericks
+26,Boston College,ACC,8c2232,dbcca6,BC,Eagles
+235,Providence,Big East,000000,a3a19e,PROV,Friars
+357,Wright State,Horizon,cba052,cba052,WRST,Raiders
+63,Davidson,A-10,000000,e51837,DAV,Wildcats
+51,Cincinnati,Big 12,000000,717073,CIN,Bearcats
+200,North Carolina,ACC,7bafd4,13294b,UNC,Tar Heels
+48,Charlotte,American,ffffff,cfab7a,CLT,49ers
+348,Western Carolina,SoCon,492F91,bf9e70,WCU,Catamounts
+135,Kentucky,SEC,0033a0,ffffff,UK,Wildcats
+213,Notre Dame,ACC,0c2340,c99700,ND,Fighting Irish
+19,Ball State,MAC,DA0000,ffffff,BALL,Cardinals
+320,UNC Greensboro,SoCon,003559,ffd90a,UNCG,Spartans
+130,Kansas City,Summit,004b87,ffc72c,KC,Roos
+120,Incarnate Word,Southland,000000,080808,UIW,Cardinals
+104,Grand Canyon,UAC,522398,ffffff,GCU,Lopes
+61,Creighton,Big East,005ca9,6cadde,CREI,Bluejays
+66,Delaware,CAA,033594,e8ce31,DEL,Blue Hens
+273,Southern Illinois,MVC,85283D,c2c3c0,SIU,Salukis
+256,Samford,SoCon,005485,bc0023,SAM,Bulldogs
+260,San José State,Mountain West,005893,fdba31,SJSU,Spartans
+349,Western Illinois,OVC,4e1e8a,ffc90a,WIU,Leathernecks
+54,Coastal Carolina,Sun Belt,007073,876447,CCU,Chanticleers
+312,UCF,Big 12,000000,b4a269,UCF,Knights
+318,UMass Lowell,Am. East,00529C,cf1f2f,UML,River Hawks
+242,Richmond,A-10,9e0712,b90b2e,RICH,Spiders
+302,Troy,Sun Belt,AE0210,88898c,TROY,Trojans
+1,Abilene Christian,UAC,592d82,b1b3b3,ACU,Wildcats
+39,California Baptist,UAC,000080,,CBU,Lancers
+188,Nebraska,Big Ten,d00000,ffffff,NEB,Cornhuskers
+255,Sam Houston,CUSA,fe5000,000000,SHSU,Bearkats
+301,Towson,CAA,FFC229,,TOW,Tigers
+154,Maine,Am. East,127dbe,,ME,Black Bears
+75,East Tennessee State,SoCon,002d61,ffc423,ETSU,Buccaneers
+115,IU Indianapolis,Horizon,A81F30,d59f0f,IUIN,Jaguars
+221,Omaha,Summit,e3193e,,OMA,Mavericks
+220,Ole Miss,SEC,13294b,c8102e,MISS,Rebels
+186,NJIT,Am. East,EE3024,df3e2e,NJIT,Highlanders
+356,Wofford,SoCon,533B22,f0f0f0,WOF,Terriers
+65,DePaul,Big East,2d649c,ce1125,DEP,Blue Demons
+269,South Dakota,Summit,CD1241,f0f0f0,SDAK,Coyotes
+202,North Dakota State,Summit,01402A,ffffff,NDSU,Bison
+244,Robert Morris,Horizon,00214D,a21d2b,RMU,Colonials
+81,Elon,CAA,020303,b59a57,ELON,Phoenix
+157,Marquette,Big East,003366,ffcc00,MARQ,Golden Eagles
+197,North Alabama,ASUN,663399,,UNA,Lions
+162,McNeese,Southland,00529C,,MCN,Cowboys
+317,UMBC,Am. East,000000,ad860a,UMBC,Retrievers
+231,Portland State,Big Sky,00311e,ebebeb,PRST,Vikings
+166,Merrimack,Metro,2f4f93,e8c535,MRMK,Warriors
+366,Lindenwood,OVC,101820,B5A36A,LIN,Lions
+310,UC San Diego,Big West,182B49,FFCD00,UCSD,Tritons
+21,Bellarmine,ASUN,000000,,BELL,Knights
+288,Tarleton State,UAC,000000,,TAR,Texans
+330,Utah Tech,UAC,000000,,UTU,Trailblazers
+129,James Madison,Sun Belt,450084,b5a068,JMU,Dukes
+109,High Point,Big South,b0b7bc,ebebeb,HPU,Panthers
+142,Liberty,CUSA,071740,a61f21,LIB,Flames
+325,UT Martin,OVC,FF6700,102a5c,UTM,Skyhawks
+280,St. Thomas-Minnesota,Summit,000000,,STMN,Tommies
+117,Idaho,Big Sky,000000,8c6e4a,IDHO,Vandals
+295,Texas,SEC,c15d26,ffffff,TEX,Longhorns
+76,East Texas A&M,Southland,000000,,ETAM,Lions
+365,Southern Indiana,OVC,CF102D,002D5D,USI,Screaming Eagles
+284,Stonehill,NEC,000000,,STO,Skyhawks
+362,Queens University,ASUN,192C66,857040,QUC,Royals
+100,Georgia State,Sun Belt,1e539a,ebebeb,GAST,Panthers
+83,Fairfield,Metro,000000,ebebeb,FAIR,Stags
+4,Alabama A&M,SWAC,790000,ffffff,AAMU,Bulldogs
+17,Austin Peay,ASUN,8e0b0b,,APSU,Governors
+20,Baylor,Big 12,154734,ffb81c,BAY,Bears
+140,Le Moyne,NEC,,,LEM,Dolphins
+147,Longwood,Big South,003273,9ea2a3,LONG,Lancers
+346,West Georgia,ASUN,0033a1,db1a21,WGA,Wolves
+165,Mercyhurst,NEC,000000,,MERC,Lakers
+270,South Dakota State,Summit,0033a0,ffd100,SDST,Jackrabbits
+137,La Salle,A-10,003356,ffce00,LAS,Explorers
