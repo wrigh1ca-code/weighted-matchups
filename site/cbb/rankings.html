@@ -116,7 +116,9 @@
     $('howmany').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { n = +b.dataset.n; conf = ''; $('conf').value = ''; save(); draw(); }));
   }
   draw();
-  if (R.results_metric && R.results_metric !== 'margin') $('resmetric').textContent = 'game control: each team\'s chance of winning, minute by minute, from the score and time left only, averaged over the game';
+  const RESM = { lead: 'average lead: the score margin averaged over all 40 minutes', control: 'game control: each team\'s chance of winning, minute by minute, from the score and time left only, averaged over the game',
+    all: 'the average of final margin, average lead over the 40 minutes and game control', flow: 'the average of average lead and game control' };
+  if (RESM[R.results_metric]) $('resmetric').textContent = RESM[R.results_metric];
 })();
 </script>
 </body>

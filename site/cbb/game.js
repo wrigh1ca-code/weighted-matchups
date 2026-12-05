@@ -149,6 +149,13 @@
   formChips(AWAY, 'formAway', 'formAwayLbl'); formChips(HOME, 'formHome', 'formHomeLbl');
 
   // ---------- methodology
+  const RESM = {
+    margin: 'final margins (capped at 25)',
+    lead: 'average lead: the score margin averaged over all 40 minutes, so a team that led wire to wire gets more credit than one that pulled away late',
+    control: 'game control: its chance of winning, minute by minute, from the score and time left only, averaged over the game',
+    flow: 'the average of average lead and game control',
+    all: 'the average of final margin, average lead (score margin averaged over all 40 minutes) and game control (chance of winning averaged over the game)',
+  };
   function methodHTML() {
     const bt = META.backtest;
     let table = '<p>Backtest results will appear after the first tuning run.</p>';
@@ -171,7 +178,7 @@
         <div><b>3. Unit-on-unit</b>A defense is judged mostly on games against offenses like the one it faces here, and an offense on games against similar defenses.</div>
         <div><b>4. Confidence blend</b>Effective games = (Σw)² ÷ Σw². The profile = λ × weighted + (1 − λ) × last season (pulled ${r0((1 - TUNED.base_reg) * 100)}% toward average, since rosters turn over), with λ = n ÷ (n + ${TUNED.k}).</div>
         <div><b>5. Points</b>Each game's points per 100 possessions are adjusted for the opponent (every offense, defense and conference solved together, so an opponent's rating already reflects its own schedule). Expected efficiency = offense + opposing defense − D-I average. Possessions = both teams' pace − average pace. Points = ${PM.a.toFixed(1)} + ${PM.b.toFixed(2)} × possessions × efficiency ÷ 100 ± ${PM.hfa.toFixed(1)} home court, fit on past seasons.</div>
-        ${BL ? `<div><b>6. Blend with real results</b>Each team also has a results rating built on ${META.backtest && META.backtest.results_metric === 'margin' ? 'final margins (capped at 25)' : 'game control: its chance of winning, minute by minute, from the score and time left only, averaged over the game'}, adjusted for schedule and home court. Final margin = ${BL.a.toFixed(2)} × box-score margin + ${BL.b.toFixed(2)} × results-rating gap${BL.h ? ` + ${BL.h.toFixed(1)} home` : ''}. Total points come from the box-score model.</div>
+        ${BL ? `<div><b>6. Blend with real results</b>Each team also has a results rating built on ${RESM[(META.backtest || {}).results_metric] || RESM.margin}, adjusted for schedule and home court. Final margin = ${BL.a.toFixed(2)} × box-score margin + ${BL.b.toFixed(2)} × results-rating gap${BL.h ? ` + ${BL.h.toFixed(1)} home` : ''}. Total points come from the box-score model.</div>
         <div><b>7. Win probability</b>The margin is treated as normal around the projection with SD ${BL.sd0.toFixed(1)} × √(1 + ${BL.sd_k.toFixed(2)} ÷ effective games), fit on past results.</div>`
         : `<div><b>6. Win probability</b>The margin is treated as normal around the projection with SD ${PM.sd0.toFixed(1)} × √(1 + ${PM.sd_k.toFixed(2)} ÷ effective games), fit on past results.</div>`}
       </div>
@@ -387,7 +394,7 @@
     $('projBlocks').innerHTML = (state.view !== 'season' ? block(pr, 'w') : '') + (state.view !== 'weighted' ? block(eq, 'u') : '');
     $('pPoss').textContent = `${r0(pr.poss)} each`;
     const sty = t => { const p = pr.P[`${t}|offense`].final; return `${(p.three_rate * 100).toFixed(0)}% of shots from three · ${(p.ast * 100).toFixed(0)}% of baskets assisted`; };
-    $('pStyle').innerHTML = `<span style="color:var(--away);font-weight:600">${esc(AWAY)}</span> ${sty(AWAY)}<br><span style="color:var(--home);font-weight:600">${esc(HOME)}</span> ${sty(HOME)}`;
+    $('pStyle').innerHTML = `<b>${esc(AWAY)}</b>: ${sty(AWAY)}<br><b>${esc(HOME)}</b>: ${sty(HOME)}`;
 
     const sw = (team, solid) => {
       const c = team === HOME ? 'var(--home)' : 'var(--away)', f = team === HOME ? 'var(--home-fill)' : 'var(--away-fill)';
