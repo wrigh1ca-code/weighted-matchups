@@ -7,7 +7,7 @@ Writes (derived numbers only, safe to publish) to data/cbb/:
   player_games_<S>.csv one row per game x team x player who logged minutes
   teams_<S>.csv        Division I teams with conference and colors
 
-API calls: the API returns at most 3,000 records per call, so every list is pulled in date
+API calls: the API returns at most 3,000 records per call (1,000 for player box scores), so every list is pulled in date
 windows that split in half whenever a window comes back full. A full season is ~40-60 calls.
 """
 from __future__ import annotations
@@ -22,6 +22,7 @@ from cbb.client import CFBDError, client
 
 OUT = Path("data/cbb")
 CAP = 3000
+CAPS = {"/games/players": 1000}   # some endpoints stop at fewer records
 
 
 def season_bounds(season: int) -> tuple[pd.Timestamp, pd.Timestamp]:
@@ -40,7 +41,7 @@ def fetch_windows(c, path: str, start: pd.Timestamp, end: pd.Timestamp, days: in
         a, b = todo.pop(0)
         rows = c.get(path, startDateRange=a.strftime("%Y-%m-%dT%H:%M:%SZ"),
                      endDateRange=b.strftime("%Y-%m-%dT%H:%M:%SZ"), **params)
-        if len(rows) >= CAP and (b - a) > pd.Timedelta(hours=6):
+        if len(rows) >= CAPS.get(path, CAP) and (b - a) > pd.Timedelta(hours=6):
             mid = a + (b - a) / 2
             todo[:0] = [(a, mid), (mid, b)]
             continue
@@ -168,7 +169,7 @@ def build(c, season: int) -> dict[str, pd.DataFrame]:
     games = games.merge(lines, on="gameId", how="left")
     box = fetch_windows(c, "/games/teams", start, stats_end, 10)
     units = unit_rows([b for b in box if b.get("season") == season])
-    pl = fetch_windows(c, "/games/players", start, stats_end, 10)
+    pl = fetch_windows(c, "/games/players", start, stats_end, 5)
     players = player_rows([p for p in pl if p.get("season") == season])
     teams = season_teams(c, season)
     if not units.empty:
