@@ -13,7 +13,8 @@ def season_games(client: CFBDClient, year: int) -> pd.DataFrame:
     g = pd.DataFrame(rows)
     keep = ["id", "season", "week", "seasonType", "startDate", "neutralSite", "conferenceGame",
             "venue", "venueId", "homeTeam", "homeId", "homeClassification", "homeConference", "homePoints",
-            "awayTeam", "awayId", "awayClassification", "awayConference", "awayPoints", "completed"]
+            "awayTeam", "awayId", "awayClassification", "awayConference", "awayPoints", "completed",
+            "notes"]  # bowl / playoff round name, e.g. "CFP First Round" (used to flag CFP games on the site)
     return g[[c for c in keep if c in g.columns]]
 
 

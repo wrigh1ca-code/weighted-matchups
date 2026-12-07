@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import sys
 from dataclasses import asdict
 from pathlib import Path
@@ -77,6 +78,20 @@ def pick_week(season: int) -> tuple[str, int]:
 
 
 POSTSEASON_LOOKAHEAD = pd.Timedelta(days=21)
+CFP_NOTE = re.compile(r"college football playoff|\bCFP\b|national championship", re.I)
+
+
+def game_note(row) -> str | None:
+    """CFBD's notes for a game (bowl or playoff round), if any."""
+    n = getattr(row, "notes", None)
+    return n.strip() if isinstance(n, str) and n.strip() else None
+
+
+def is_cfp(row) -> bool:
+    """A College Football Playoff game, going by CFBD's notes (e.g. "CFP First Round", "CFP Semifinal at the
+    Orange Bowl", "CFP National Championship"). Only postseason games count, so a regular-season note can't match."""
+    n = game_note(row)
+    return row.seasonType == "postseason" and bool(n and CFP_NOTE.search(n))
 
 
 def pick_weeks(season: int) -> list[tuple[str, int]]:
@@ -329,7 +344,7 @@ def main(argv):
                       "away": row.awayTeam, "neutral": bool(row.neutralSite),
                       "home_pts": pr["home_pts"], "away_pts": pr["away_pts"], "home_wp": pr["home_wp"],
                       "spread_home": data["game"]["spread_home"], "home_conf": row.homeConference,
-                      "away_conf": row.awayConference})
+                      "away_conf": row.awayConference, "note": game_note(row), "cfp": is_cfp(row)})
         print(f"  {row.awayTeam} at {row.homeTeam}: {pr['away_pts']:.0f}-{pr['home_pts']:.0f}")
     meta = {"season": season, "week": week, "season_type": stype,
             "weeks": [{"season_type": t, "week": w} for t, w in keys], "generated": pd.Timestamp.now("UTC").isoformat(),
