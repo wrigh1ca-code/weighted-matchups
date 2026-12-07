@@ -2,7 +2,9 @@
   const res = await fetch('data/week.json', { cache: 'no-cache' });
   const data = await res.json();
   const meta = data.meta;
-  document.getElementById('weeklbl').textContent = meta.season_type === 'postseason' ? `${meta.season} · Postseason` : `${meta.season} · Week ${meta.week}`;
+  const weeks = meta.weeks || [{ season_type: meta.season_type, week: meta.week }];
+  const parts = [...new Set(weeks.map(w => w.season_type === 'postseason' ? 'Postseason' : `Week ${w.week}`))];
+  document.getElementById('weeklbl').textContent = `${meta.season} · ${parts.join(' + ')}`;
   document.getElementById('gen').textContent = 'Updated ' + new Date(meta.generated).toLocaleString();
   const list = document.getElementById('list');
   const q = document.getElementById('q');
