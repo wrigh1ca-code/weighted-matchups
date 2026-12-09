@@ -23,7 +23,10 @@ class CFBDError(RuntimeError):
 
 
 class CFBDClient:
-    def __init__(self, api_key: str | None = None, use_cache: bool = True):
+    def __init__(self, api_key: str | None = None, use_cache: bool = True,
+                 base_url: str | None = None, cache_dir: Path | str | None = None):
+        self.base_url = (base_url or BASE_URL).rstrip("/")
+        self.cache_dir = Path(cache_dir) if cache_dir else CACHE_DIR
         self.api_key = api_key or os.environ.get("CFBD_API_KEY")
         if not self.api_key:
             raise CFBDError("CFBD_API_KEY is not set")
@@ -37,7 +40,7 @@ class CFBDClient:
     def _cache_path(self, path: str, params: dict) -> Path:
         key = path.strip("/") + "?" + json.dumps(params, sort_keys=True)
         digest = hashlib.sha1(key.encode()).hexdigest()[:16]
-        return CACHE_DIR / path.strip("/").replace("/", "_") / f"{digest}.json"
+        return self.cache_dir / path.strip("/").replace("/", "_") / f"{digest}.json"
 
     def get(self, path: str, refresh: bool = False, **params):
         params = {k: v for k, v in params.items() if v is not None}
@@ -45,7 +48,7 @@ class CFBDClient:
         if self.use_cache and not refresh and cache_file.exists():
             return json.loads(cache_file.read_text())
 
-        url = f"{BASE_URL}/{path.lstrip('/')}"
+        url = f"{self.base_url}/{path.lstrip('/')}"
         for attempt in range(3):
             resp = self.session.get(url, params=params, timeout=60)
             self.calls += 1

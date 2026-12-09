@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["site/**.html", "site/**.js", "site/**.css", "engine/**.py", "pipeline/**.py", ".github/workflows/update-site.yml"]
+    paths: ["site/**.html", "site/**.js", "site/**.css", "engine/**.py", "pipeline/**.py", "cbb/**.py", ".github/workflows/update-site.yml"]
 
 permissions:
   contents: write
@@ -43,11 +43,29 @@ jobs:
         run: python -m engine.export_site
       - name: Model performance, last 30 days (hidden page site/perf.html)
         run: python -m engine.performance
+      # ---- Basketball (site/cbb). Never blocks the football update or the deploy.
+      - name: Basketball - refresh current season (incremental, ~10 API calls)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+          CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+        run: python -m cbb.build_season
+      - name: Basketball - game flow for finished games (and backfill)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+          CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
+        run: python -m cbb.game_flow --max 40
+      - name: Basketball - export site data
+        continue-on-error: true
+        run: python -m cbb.export_site
       - name: Commit derived and site data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/derived site/data
+          git add data/derived site/data data/cbb site/cbb/data
           git diff --cached --quiet || git commit -m "Update data and matchups ($(date -u +%F))"
           git push
       - uses: actions/configure-pages@v5
