@@ -61,6 +61,9 @@ jobs:
       - name: Basketball - export site data
         continue-on-error: true
         run: python -m cbb.export_site
+      - name: Basketball - model check, last 30 days (hidden page site/cbb/perf.html)
+        continue-on-error: true
+        run: python -m cbb.performance
       - name: Commit derived and site data
         run: |
           git config user.name "github-actions[bot]"

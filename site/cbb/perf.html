@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Model check · Weighted Matchups Hoops</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../app.css">
+<style>
+  .pf-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+  .pf-k-label { font-size: 12px; color: var(--muted); }
+  .pf-k-val { font-family: "Space Grotesk", Inter, sans-serif; font-size: 34px; font-weight: 700; line-height: 1.1; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .pf-k-note { font-size: 12px; color: var(--muted); margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .pf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 20px; }
+  .pf-card h2 { font-size: 18px; }
+  .pf-sub { font-size: 13px; color: var(--muted); margin: 4px 0 0; }
+  .pf-chart { position: relative; margin-top: 12px; min-height: 260px; }
+  .pf-chart svg { display: block; overflow: visible; font: 12px Inter, system-ui, sans-serif; }
+  .pf-chart .ax { fill: var(--muted); font-size: 11px; }
+  .pf-chart .grid { stroke: var(--line); }
+  .pf-chart .ref { stroke: #9ca3af; stroke-dasharray: 4 3; stroke-width: 1.5; }
+  .pf-chart .lbl { fill: var(--ink); font-size: 11px; font-variant-numeric: tabular-nums; }
+  .pf-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); margin-top: 8px; }
+  .pf-legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .pf-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .pf-sw.dot { border-radius: 50%; }
+  .pf-sw.line { width: 14px; height: 0; border-top: 2px dashed #9ca3af; border-radius: 0; }
+  .pf-tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); box-shadow: 0 6px 18px rgba(0,0,0,.12); border-radius: 10px; padding: 8px 10px; font-size: 12px; line-height: 1.45; max-width: 250px; z-index: 5; font-variant-numeric: tabular-nums; }
+  .pf-tip .m { color: var(--muted); }
+  .pf-tablewrap { overflow-x: auto; margin-top: 10px; }
+  .pf-table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+  .pf-table th { text-align: right; font-size: 12px; font-weight: 600; color: var(--muted); padding: 6px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  .pf-table td { text-align: right; padding: 7px 10px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  .pf-table th:first-child, .pf-table td:first-child { text-align: left; white-space: normal; min-width: 11em; }
+  .pf-table td.g { color: #15803d; } .pf-table td.b { color: #b91c1c; }
+  .pf-table tr.wk td { background: var(--soft); font-weight: 600; font-size: 12px; color: var(--muted); }
+  details.pf-more summary { cursor: pointer; font-weight: 600; }
+  .pf-notes { font-size: 13px; color: var(--muted); line-height: 1.6; padding-left: 1.2em; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar">
+    <a class="brand" href="./">Weighted <span>Matchups</span> <span class="sport">Hoops</span></a>
+    <nav class="nav"><a href="./">Today</a><a href="rankings.html">Rankings</a><a href="build.html">Build a matchup</a><a href="../">Football</a></nav>
+  </div>
+  <div>
+    <div class="eyebrow" id="range">Model check</div>
+    <h1 class="title">How the model is doing</h1>
+    <p class="small" style="max-width:780px" id="lede">Loading…</p>
+  </div>
+
+  <section class="card pf-card" id="week7" style="border-top:4px solid var(--brand)"></section>
+  <h2 style="font-size:18px;margin:6px 0 -6px">Last 30 days</h2>
+  <section class="pf-kpis" id="kpis"></section>
+
+  <div class="pf-grid">
+    <section class="card pf-card">
+      <h2>Average miss by week</h2>
+      <p class="pf-sub">Mean absolute error of the projected margin, in points. The equal-weight model counts every past game the same.</p>
+      <div class="pf-chart" id="maechart"></div>
+      <div class="pf-legend"><span><i class="pf-sw" style="background:var(--brand)"></i>Site model</span><span><i class="pf-sw" style="background:#f2b48f"></i>Equal-weight model</span><span><i class="pf-sw" style="background:var(--away)"></i>Market spread</span></div>
+    </section>
+    <section class="card pf-card">
+      <h2>Picks by week</h2>
+      <p class="pf-sub">Winners picked straight up, and the model's record against the consensus spread. Dashed line: 52.4%, break-even at standard odds.</p>
+      <div class="pf-chart" id="pickchart"></div>
+      <div class="pf-legend"><span><i class="pf-sw" style="background:var(--brand)"></i>Model winners</span><span><i class="pf-sw" style="background:var(--away)"></i>Market winners</span><span><i class="pf-sw" style="background:#f2b48f"></i>Model vs spread</span><span><i class="pf-sw line"></i>52.4%</span></div>
+    </section>
+  </div>
+
+  <div class="pf-grid">
+    <section class="card pf-card">
+      <h2>Projected vs actual margin</h2>
+      <p class="pf-sub">Home team's margin, every game. On the diagonal = called exactly; above it, the home team did better than projected.</p>
+      <div class="pf-chart" id="scatter"></div>
+      <div class="pf-legend" id="scatterlegend"></div>
+    </section>
+    <section class="card pf-card">
+      <h2>Were the win probabilities honest?</h2>
+      <p class="pf-sub">Games grouped by the model's win probability for its favorite, against how often that favorite won. Bigger dots hold more games.</p>
+      <div class="pf-chart" id="calib"></div>
+    </section>
+  </div>
+
+  <section class="card pf-card">
+    <h2>Biggest misses</h2>
+    <p class="pf-sub">Margins are for the home team (listed second). Miss = actual − projected.</p>
+    <div class="pf-tablewrap"><table class="pf-table" id="misses"></table></div>
+  </section>
+
+  <section class="card pf-card">
+    <details class="pf-more">
+      <summary>Every game in the window</summary>
+      <div class="pf-tablewrap"><table class="pf-table" id="allgames"></table></div>
+    </details>
+  </section>
+
+  <section class="card pf-card">
+    <details class="pf-more">
+      <summary>How this is measured</summary>
+      <ul class="pf-notes">
+        <li>Every completed Division I vs Division I game from the last 30 days (or the last 30 days of games, in the offseason), grouped into Monday–Sunday weeks. Updated with the site every day.</li>
+        <li>Each projection is rebuilt with the site's code using only games played before that day, at the site's default settings: what the matchup page would have shown that morning. Expected players are those who played in each team's previous game.</li>
+        <li>The model's settings and results blend were fit on 2025–26, so this season's games are out of sample.</li>
+        <li>Market = consensus spread across sportsbooks (as saved when the game finished). Against the spread, the model takes whichever side its projection favors relative to the line; pushes don't count. “Strong opinions” = games where the model and the line differ by 3 points or more.</li>
+        <li>Brier score = average of (win probability − result)²; 0.25 is a coin flip.</li>
+      </ul>
+    </details>
+  </section>
+
+  <footer>Data: <a href="https://collegebasketballdata.com">CollegeBasketballData.com</a>. <span id="gen"></span></footer>
+</main>
+<script src="perf.js"></script>
+</body>
+</html>
