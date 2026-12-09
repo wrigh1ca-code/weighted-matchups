@@ -3075,6 +3075,15 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401858317,Virginia Tech,e.grunkemeyer,E.Grunkemeyer,1,0.1027,0.0,6,rush
 401858317,Virginia Tech,m.mickens,M.Mickens,1,0.2894,0.0,6,rush
 401858317,Virginia Tech,q.brown,Q.Brown,3,1.1569,2.0,15,rush
+401858318,Miami,d.mensah,D.Mensah,6,-0.2408,3.0,35,rush
+401858318,Miami,g.pringle,G.Pringle Jr.,2,-0.4183,1.0,9,rush
+401858318,Miami,j.lyle,J.Lyle,4,-0.8462,1.0,8,rush
+401858318,Miami,j.mallory,J.Mallory,4,2.1029,3.0,29,rush
+401858318,Miami,j.weinberg,J.Weinberg,1,-4.4755,0.0,-9,rush
+401858318,Miami,m.fletcher,M.Fletcher Jr.,16,4.9191,7.0,64,rush
+401858318,Wake Forest,d.lawrence,D.Lawrence,12,1.8139,4.0,50,rush
+401858318,Wake Forest,g.lopez,G.Lopez,14,9.6007,10.0,98,rush
+401858318,Wake Forest,j.searcy,J.Searcy,7,-4.0294,1.0,6,rush
 401858422,Eastern Illinois,c.kellom,C.Kellom,5,-0.9077,0.0,19,rush
 401858422,Eastern Illinois,c.lacrue,C.LaCrue,4,-0.4479,1.0,25,rush
 401858422,Eastern Illinois,d.whitlock,D.Whitlock,3,-1.6992,0.0,-1,rush
@@ -13602,6 +13611,80 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401869156,Roosevelt,j.bossie,J.Bossie,20,6.1869,9.0,125,rush
 401869156,Roosevelt,t.chahino,T.Chahino,2,2.4535,2.0,7,rush
 401869156,Roosevelt,v.bremner,V.Bremner,4,-2.0663,0.0,9,rush
+401869532,North Texas,b.haygood,B.Haygood,7,3.798,3.0,46,rush
+401869532,North Texas,d.carnes,D.Carnes,1,-0.7933,0.0,1,rush
+401869532,North Texas,j.tyre,J.Tyre,15,5.1425,7.0,131,rush
+401869532,North Texas,j.white,J.White,12,-3.6419,3.0,34,rush
+401869532,North Texas,k.jackson,K.Jackson Jr.,1,-0.2435,0.0,2,rush
+401869532,UTSA,a.peterson,A.Peterson,10,-2.1045,4.0,40,rush
+401869532,UTSA,b.high,B.High Jr.,3,-0.3727,2.0,11,rush
+401869532,UTSA,o.mccown,O.McCown,6,1.4242,3.0,29,rush
+401869532,UTSA,w.henderson,W.Henderson III,8,-1.3824,1.0,25,rush
+401869533,Texas Tech,c.dickey,C.Dickey,4,-0.7001,2.0,22,rush
+401869533,Texas Tech,j.williams,J.Williams,13,-2.3903,3.0,36,rush
+401869533,Texas Tech,m.simmons,M.Simmons,1,-0.0699,0.0,4,rush
+401869533,Texas Tech,t.castellanos,T.Castellanos,14,9.714,6.0,92,rush
+401869533,Utah,b.ficklin,B.Ficklin,1,-0.68,0.0,2,rush
+401869533,Utah,d.bray,D.Bray,1,-0.6066,0.0,2,rush
+401869533,Utah,d.dampier,D.Dampier,18,7.6667,9.0,129,rush
+401869533,Utah,o.phillips,O.Phillips,1,-3.3199,0.0,-12,rush
+401869533,Utah,w.parker,W.Parker,13,-3.3071,3.0,36,rush
+401869534,Indiana,c.becker,C.Becker,1,0.0945,1.0,5,rush
+401869534,Indiana,j.hoover,J.Hoover,2,-0.5134,0.0,5,rush
+401869534,Indiana,k.martin,K.Martin,8,0.2014,4.0,29,rush
+401869534,Indiana,l.beebe,L.Beebe Jr.,18,2.6007,10.0,88,rush
+401869534,Indiana,t.richard,T.Richard,17,-0.3794,5.0,94,rush
+401869534,UCLA,a.woods,A.Woods,3,0.1656,1.0,8,rush
+401869534,UCLA,w.knight,W.Knight,15,-0.5107,7.0,116,rush
+401869535,Jacksonville State,c.creel,C.Creel,15,7.7795,8.0,69,rush
+401869535,Jacksonville State,d.cannon,D.Cannon,1,-1.3141,0.0,-5,rush
+401869535,Jacksonville State,j.likely,J.Likely,3,-0.7817,1.0,4,rush
+401869535,Jacksonville State,j.savage,J.Savage,7,7.8626,6.0,59,rush
+401869535,Jacksonville State,k.lando,K.Lando,8,-0.9289,3.0,25,rush
+401869535,Liberty,d.copeland,D.Copeland,1,0.0751,1.0,5,rush
+401869535,Liberty,d.purdie,D.Purdie,7,-3.2984,4.0,40,rush
+401869535,Liberty,e.vasko,E.Vasko,1,1.0908,1.0,7,rush
+401869535,Liberty,k.davis,K.Davis,14,12.3943,10.0,102,rush
+401869535,Liberty,t.kellman,T.Kellman,5,-2.427,1.0,13,rush
+401869536,Buffalo,j.wright,J.Wright,7,2.2337,5.0,60,rush
+401869536,Buffalo,m.burch,M.Burch,11,-3.0971,2.0,20,rush
+401869536,Toledo,a.ison,A.Ison,13,-3.3227,4.0,48,rush
+401869536,Toledo,c.miller,C.Miller,10,2.2908,4.0,50,rush
+401869536,Toledo,c.walendzak,C.Walendzak,17,4.4579,6.0,72,rush
+401869536,Toledo,d.barnett,D.Barnett Jr.,1,-4.3811,0.0,-4,rush
+401869536,Toledo,j.richter,J.Richter,1,1.5469,1.0,4,rush
+401869542,Boise State,d.riley,D.Riley,11,0.1779,7.0,43,rush
+401869542,Boise State,m.madsen,M.Madsen,4,2.7185,3.0,36,rush
+401869542,Boise State,r.jones,R.Jones,1,-0.239,0.0,3,rush
+401869542,Boise State,s.gaines,S.Gaines,26,6.7394,14.0,105,rush
+401869542,San Diego State,j.kinnard,J.Kinnard,13,4.9978,7.0,117,rush
+401869542,San Diego State,j.napier,J.Napier,1,0.1332,1.0,10,rush
+401869542,San Diego State,l.sutton,L.Sutton,7,-1.2597,1.0,7,rush
+401869542,San Diego State,n.acevedo,N.Acevedo,2,0.6968,2.0,13,rush
+401869542,San Diego State,s.saunders,S.Saunders,7,-1.4521,2.0,17,rush
+401869545,Georgia,b.walker,B.Walker,12,-3.8023,2.0,29,rush
+401869545,Georgia,c.bowens,C.Bowens,4,-0.6495,1.0,5,rush
+401869545,Georgia,c.dandridge,C.Dandridge Jr.,1,0.09,1.0,5,rush
+401869545,Georgia,d.phillips,D.Phillips Jr.,12,3.7296,6.0,58,rush
+401869545,Georgia,g.stockton,G.Stockton,9,3.7546,6.0,46,rush
+401869545,Georgia,i.canion,I.Canion,1,-0.4717,0.0,2,rush
+401869545,Georgia,l.humphreys,L.Humphreys,1,-0.3335,0.0,1,rush
+401869545,Texas,a.manning,A.Manning,5,4.5336,3.0,44,rush
+401869545,Texas,d.cooper,D.Cooper,14,-1.9047,4.0,62,rush
+401869545,Texas,m.terry,M.Terry III,2,2.1335,1.0,6,rush
+401869545,Texas,r.brown,R.Brown,3,-0.9272,1.0,6,rush
+401869546,Georgia Southern,a.smith,A.Smith,1,3.1152,1.0,18,rush
+401869546,Georgia Southern,d.mbadinga,D.Mbadinga,5,-1.0036,2.0,14,rush
+401869546,Georgia Southern,m.johnson,M.Johnson,1,1.1391,1.0,12,rush
+401869546,Georgia Southern,t.todd,T.Todd,2,-0.2245,1.0,7,rush
+401869546,Georgia Southern,t.woodgett,T.Woodgett,3,5.5501,2.0,75,rush
+401869546,Georgia Southern,w.bryan,W.Bryan,4,1.3406,3.0,22,rush
+401869546,Louisiana Tech,a.burnette,A.Burnette,4,-0.887,1.0,11,rush
+401869546,Louisiana Tech,b.baker,B.Baker,7,1.2776,4.0,26,rush
+401869546,Louisiana Tech,d.brooks,D.Brooks,3,-0.5453,1.0,10,rush
+401869546,Louisiana Tech,r.hurt,R.Hurt,5,0.0514,2.0,23,rush
+401869546,Louisiana Tech,s.snider,S.Snider,1,1.2589,1.0,1,rush
+401869546,Louisiana Tech,t.kukuk,T.Kukuk,3,1.2647,2.0,18,rush
 401869842,Army,c.hellums,C.Hellums,18,4.587,8.0,60,rush
 401869842,Army,c.smith,C.Smith,5,-0.6,3.0,20,rush
 401869842,Army,d.clerk,D.Clerk,1,-0.3883,0.0,3,rush
@@ -14815,6 +14898,17 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401872619,Princeton,k.honda,K.Honda,11,0.6635,4.0,61,rush
 401872619,Princeton,k.miller,K.Miller,1,-4.2897,0.0,-1,rush
 401872619,Princeton,t.ciongoli,T.Ciongoli,4,-1.9793,1.0,18,rush
+401872642,Alabama A&M,b.perrilliat,B.Perrilliat,2,-1.2227,0.0,0,rush
+401872642,Alabama A&M,c.brown,C.Brown,9,0.1642,3.0,42,rush
+401872642,Alabama A&M,k.nero,K.Nero,19,7.2449,11.0,162,rush
+401872642,Alabama A&M,t.bruce,T.Bruce,3,0.3221,1.0,14,rush
+401872642,Alabama A&M,t.williams,T.Williams,1,1.2132,1.0,2,rush
+401872642,Prairie View A&M,c.bingmon,C.Bingmon,9,0.4826,3.0,47,rush
+401872642,Prairie View A&M,d.mcdaniel,D.McDaniel,1,0.6477,1.0,9,rush
+401872642,Prairie View A&M,j.kuykendall,J.Kuykendall,10,8.5029,6.0,88,rush
+401872642,Prairie View A&M,k.smith,K.Smith,4,-1.1139,1.0,11,rush
+401872642,Prairie View A&M,t.carter,T.Carter,19,12.4176,10.0,143,rush
+401872642,Prairie View A&M,z.turner-knox,Z.Turner-Knox,3,-0.619,0.0,11,rush
 401872643,Mercyhurst,b.cardwell,B.Cardwell Jr.,8,-0.1044,5.0,44,rush
 401872643,Mercyhurst,d.evans,D.Evans,1,-0.3527,0.0,3,rush
 401872643,Mercyhurst,e.dyke,E.Van Dyke,1,0.2732,1.0,15,rush
@@ -14868,6 +14962,15 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874042,Mercer,j.king,J.King,10,3.6562,3.0,36,rush
 401874042,Mercer,m.bell,M.Bell,7,-2.4022,2.0,19,rush
 401874042,Mercer,z.palode-gary,Z.Palode-Gary,8,2.4469,3.0,87,rush
+401874049,New Mexico,d.buchanan,D.Buchanan,2,0.3143,1.0,3,rush
+401874049,New Mexico,k.sibley,K.Sibley,18,-0.3111,6.0,47,rush
+401874049,New Mexico,l.moga,L.Moga,2,-0.5633,0.0,11,rush
+401874049,New Mexico,s.humphrey,S.Humphrey,2,-1.1673,0.0,4,rush
+401874049,New Mexico,x.slayton,X.Slayton,1,-4.0937,0.0,-2,rush
+401874049,North Dakota State,b.kpeenu,B.Kpeenu,5,-1.379,1.0,18,rush
+401874049,North Dakota State,j.williams,J.Williams,1,-0.2162,0.0,3,rush
+401874049,North Dakota State,m.mitchell,M.Mitchell,11,-1.3614,1.0,64,rush
+401874049,North Dakota State,n.hayes,N.Hayes,12,12.044,6.0,95,rush
 401891330,Chicago State,c.lee,C.Lee,1,-0.8015,0.0,-1,rush
 401891330,Chicago State,j.tiberi,J.Tiberi,2,1.1343,1.0,6,rush
 401891330,Chicago State,m.dabney,M.Dabney Jr,3,-0.6281,1.0,11,rush
@@ -14998,6 +15101,81 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934102,Montana,k.yat,K.Ah Yat,3,2.3742,1.0,29,rush
 401934102,Montana,l.bridges,L.Bridges,1,0.1428,1.0,9,rush
 401934102,Montana,m.gillman,M.Gillman,1,0.4686,1.0,8,rush
+401934103,Northern Arizona,j.stout,J.Stout,1,-1.5599,0.0,-2,rush
+401934103,Northern Arizona,l.graves,L.Graves,1,-0.5625,0.0,1,rush
+401934103,Northern Arizona,q.gossett,Q.Gossett,13,3.839,4.0,88,rush
+401934103,Northern Arizona,t.pennington,T.Pennington,11,4.7603,7.0,45,rush
+401934103,South Dakota,a.modrzewski,A.Modrzewski,4,7.0678,4.0,22,rush
+401934103,South Dakota,c.fletcher,C.Fletcher,9,4.2112,7.0,55,rush
+401934103,South Dakota,c.rivers,C.Rivers,9,-1.663,2.0,34,rush
+401934103,South Dakota,j.proctor,J.Proctor,4,2.6431,3.0,32,rush
+401934103,South Dakota,k.jones-logan,K.Jones-Logan,10,3.0078,5.0,55,rush
+401934104,Mercer,b.smith,B.Smith,1,-1.2403,0.0,-1,rush
+401934104,Mercer,d.caldwell,D.Caldwell,2,-1.189,0.0,3,rush
+401934104,Mercer,j.pickles,J.Pickles,10,7.0393,6.0,85,rush
+401934104,Mercer,z.palode-gary,Z.Palode-Gary,13,8.0976,7.0,123,rush
+401934104,North Dakota,c.langama,C.Langama,6,0.2486,2.0,42,rush
+401934104,North Dakota,j.kaminski,J.Kaminski,7,2.6136,4.0,32,rush
+401934104,North Dakota,j.tupou'ata-johnson,J.Tupou'ata-Johnson,3,4.3886,3.0,6,rush
+401934104,North Dakota,m.lawson,M.Lawson,6,-0.9319,2.0,26,rush
+401934105,Harvard,c.allen,C.Allen,22,-1.6638,8.0,79,rush
+401934105,Harvard,c.smith,C.Smith,2,-2.6317,0.0,8,rush
+401934105,Harvard,d.gordon,D.Gordon,2,0.7019,1.0,9,rush
+401934105,Harvard,j.harris,J.Harris,2,-1.6212,0.0,-4,rush
+401934105,Harvard,k.flannery,K.Flannery,1,3.0952,1.0,14,rush
+401934105,Harvard,n.bailey,N.Bailey,1,-0.6846,0.0,2,rush
+401934105,Harvard,n.calhoun,N.Calhoun,1,1.7019,1.0,4,rush
+401934105,Montana State,a.jones,A.Jones,11,5.4054,5.0,72,rush
+401934105,Montana State,d.steel,D.Steel,1,3.2405,1.0,41,rush
+401934105,Montana State,j.lamson,J.Lamson,10,0.4555,5.0,43,rush
+401934105,Montana State,j.vigen,J.Vigen,1,2.4557,1.0,4,rush
+401934105,Montana State,j.white,J.White,7,3.0875,3.0,56,rush
+401934105,Montana State,r.lencioni,R.Lencioni,1,2.454,1.0,1,rush
+401934106,Montana,d.paine,D.Paine,4,1.0043,3.0,13,rush
+401934106,Montana,e.gillman,E.Gillman,12,0.9024,6.0,33,rush
+401934106,Montana,k.yat,K.Ah Yat,3,3.0539,2.0,23,rush
+401934106,Tarleton State,b.fleming,B.Fleming,1,0.4216,0.0,9,rush
+401934106,Tarleton State,b.green,B.Green,1,0.968,1.0,15,rush
+401934106,Tarleton State,j.paige,J.Paige,1,2.454,1.0,1,rush
+401934106,Tarleton State,k.anderson,K.Anderson,1,-0.0143,0.0,4,rush
+401934106,Tarleton State,m.brock,M.Brock,10,5.7436,7.0,79,rush
+401934106,Tarleton State,t.hines,T.Hines,13,-1.1175,6.0,46,rush
+401934107,South Dakota State,c.mason,C.Mason,5,1.6478,3.0,33,rush
+401934107,South Dakota State,g.gannon,G.Gannon,1,0.2928,1.0,3,rush
+401934107,South Dakota State,j.basinger,J.Basinger,16,4.1966,7.0,99,rush
+401934107,South Dakota State,j.johnson,J.Johnson,8,12.3288,6.0,131,rush
+401934107,Weber State,n.dahle,N.Dahle,7,2.709,4.0,33,rush
+401934107,Weber State,o.shah,O.Shah,1,0.3334,1.0,6,rush
+401934107,Weber State,r.young,R.Young,1,2.1968,1.0,7,rush
+401934107,Weber State,s.ferguson,S.Ferguson,11,1.7288,6.0,64,rush
+401934107,Weber State,s.rigtrup,S.Rigtrup,4,-0.7368,1.0,9,rush
+401934108,Austin Peay,c.parson,C.Parson,9,6.9509,4.0,57,rush
+401934108,Austin Peay,c.simmons,C.Simmons,2,-2.1662,0.0,-1,rush
+401934108,Austin Peay,i.groves,I.Groves,2,-0.731,0.0,3,rush
+401934108,Austin Peay,k.perkins,K.Perkins III,2,-0.6014,0.0,5,rush
+401934108,Austin Peay,k.williams,K.Williams,6,5.1708,4.0,95,rush
+401934108,Lamar,a.mccown,A.McCown,12,13.0615,10.0,83,rush
+401934108,Lamar,b.thomas,Blake Thomas,2,1.8755,1.0,13,rush
+401934108,Lamar,c.patterson,C.Patterson,2,-1.4078,0.0,3,rush
+401934108,Lamar,j.uga,J.Uga,19,-4.0264,4.0,51,rush
+401934108,Lamar,l.mcdowell,L.McDowell,5,-2.9227,2.0,7,rush
+401934109,Lehigh,a.crossley,A.Crossley,1,-0.8164,0.0,1,rush
+401934109,Lehigh,l.yoder,L.Yoder,12,-3.816,2.0,32,rush
+401934109,Lehigh,p.coan,P.Coan,4,2.7115,2.0,44,rush
+401934109,Stephen F. Austin,g.rutherford,G.Rutherford,3,1.221,2.0,47,rush
+401934109,Stephen F. Austin,j.jenkins,J.Jenkins,8,2.1323,3.0,26,rush
+401934109,Stephen F. Austin,j.jones,J.Jones,6,-0.5695,2.0,11,rush
+401934109,Stephen F. Austin,j.kitna,JT Kitna,1,1.2132,1.0,2,rush
+401934109,Stephen F. Austin,p.alford,P.Alford,3,-0.0154,2.0,11,rush
+401934110,Tennessee Tech,j.leatherwood,J.Leatherwood,5,1.8958,4.0,30,rush
+401934110,Tennessee Tech,m.flowers,M.Flowers,8,-0.2961,3.0,37,rush
+401934110,Tennessee Tech,q.ashley,Q.Ashley,9,0.4815,6.0,43,rush
+401934110,Youngstown State,a.gardner,A.Gardner,3,-1.2069,0.0,6,rush
+401934110,Youngstown State,b.brungard,B.Brungard,14,14.0925,9.0,163,rush
+401934110,Youngstown State,b.hunt,B.Hunt,1,1.2312,1.0,12,rush
+401934110,Youngstown State,j.gilbert,J.Gilbert,8,4.5788,8.0,51,rush
+401934110,Youngstown State,l.wyche-el,L.Wyche-El,2,0.6152,2.0,13,rush
+401934110,Youngstown State,t.mills,T.Mills,1,-1.7596,0.0,-6,rush
 401856634,Alabama,d.hill,Daniel Hill,1,0.457,0.0,7,target
 401856634,Alabama,d.meadows,Derek Meadows,2,2.62,2.0,37,target
 401856634,Alabama,e.crowell,EJ Crowell,1,0.2196,1.0,13,target
@@ -20746,6 +20924,20 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401858317,Virginia Tech,m.jackson,M.Jackson,4,-2.4344,0.0,0,target
 401858317,Virginia Tech,q.brown,Q.Brown,7,1.2424,2.0,41,target
 401858317,Virginia Tech,s.robinson,S.Robinson,1,2.1829,1.0,10,target
+401858318,Miami,c.barkate,C.Barkate,4,0.5781,2.0,16,target
+401858318,Miami,d.upshaw,D.Upshaw,2,0.3162,1.0,11,target
+401858318,Miami,i.briggs,I.Briggs,1,-0.1281,0.0,4,target
+401858318,Miami,j.lyle,J.Lyle,2,2.6736,1.0,10,target
+401858318,Miami,j.mallory,J.Mallory,2,4.0747,2.0,13,target
+401858318,Miami,m.fletcher,M.Fletcher Jr.,3,-0.6622,1.0,13,target
+401858318,Miami,m.toney,M.Toney,17,9.3948,10.0,152,target
+401858318,Miami,v.jacobs,V.Jacobs,1,-0.1634,0.0,3,target
+401858318,Wake Forest,c.hernandez,C.Hernandez,7,11.4076,6.0,77,target
+401858318,Wake Forest,d.barry,D.Barry,1,-0.3204,0.0,3,target
+401858318,Wake Forest,d.lawrence,D.Lawrence,4,0.0564,2.0,16,target
+401858318,Wake Forest,j.foley,J.Foley,2,3.7484,2.0,55,target
+401858318,Wake Forest,k.johnson,K.Johnson,1,3.0514,1.0,37,target
+401858318,Wake Forest,k.shanks,K.Shanks,2,2.4079,1.0,18,target
 401858422,Eastern Illinois,c.kellom,C.Kellom,5,0.8017,1.0,7,target
 401858422,Eastern Illinois,d.whitlock,D.Whitlock,1,0.2501,0.0,6,target
 401858422,Eastern Illinois,j.reeves,J.Reeves,1,-0.2978,0.0,0,target
@@ -39101,6 +39293,141 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401869156,Roosevelt,j.robertson,J.Robertson,5,1.9301,1.0,38,target
 401869156,Roosevelt,j.spaulding,J.Spaulding,5,0.52,1.0,19,target
 401869156,Roosevelt,m.prokos,M.Prokos,1,-0.3621,0.0,0,target
+401869532,North Texas,b.haygood,B.Haygood,2,-5.5044,0.0,0,target
+401869532,North Texas,b.tipton,B.Tipton,1,3.015,1.0,36,target
+401869532,North Texas,d.carnes,D.Carnes,4,1.2567,1.0,15,target
+401869532,North Texas,j.stevenson,J.Stevenson,9,2.1796,4.0,75,target
+401869532,North Texas,j.white,J.White,1,-0.2659,0.0,0,target
+401869532,North Texas,k.koch,K.Koch,1,-0.2774,0.0,0,target
+401869532,North Texas,m.reese,M.Reese,1,2.9436,1.0,23,target
+401869532,UTSA,a.wilson,A.Wilson,7,-5.3309,2.0,-2,target
+401869532,UTSA,b.high,B.High Jr.,2,2.7813,2.0,20,target
+401869532,UTSA,b.young,B.Young Jr.,6,0.9559,3.0,19,target
+401869532,UTSA,i.butler-tanner,I.Butler-Tanner,1,2.7751,1.0,6,target
+401869532,UTSA,j.hardy,J.Hardy,3,0.3409,2.0,17,target
+401869532,UTSA,m.anderson,M.Anderson,2,1.6876,1.0,9,target
+401869532,UTSA,m.campbell,M.Campbell,5,3.0333,2.0,34,target
+401869532,UTSA,o.mccown,O.McCown,2,6.6609,1.0,68,target
+401869532,UTSA,p.hall,P.Hall,1,-0.7469,0.0,1,target
+401869532,UTSA,t.west,T.West,1,-1.2969,0.0,0,target
+401869532,UTSA,w.henderson,W.Henderson III,5,1.2532,1.0,38,target
+401869533,Texas Tech,c.eakin,C.Eakin,7,1.7651,2.0,54,target
+401869533,Texas Tech,j.mathis,J.Mathis,1,0.515,1.0,7,target
+401869533,Texas Tech,j.williams,J.Williams,5,1.776,1.0,35,target
+401869533,Texas Tech,k.johnson,K.Johnson,7,8.6272,4.0,85,target
+401869533,Texas Tech,m.hudson,M.Hudson,3,1.8697,1.0,20,target
+401869533,Texas Tech,m.ludwig,M.Ludwig,2,-1.1751,0.0,4,target
+401869533,Texas Tech,m.simmons,M.Simmons,3,-2.4734,0.0,-3,target
+401869533,Texas Tech,t.carter,T.Carter Jr.,2,-0.237,0.0,4,target
+401869533,Texas Tech,ttu15,TTU15,1,-0.4844,0.0,0,target
+401869533,Utah,b.pegan,B.Pegan,14,15.7793,9.0,226,target
+401869533,Utah,c.whittemore,C.Whittemore,7,5.6377,3.0,77,target
+401869533,Utah,d.bray,D.Bray,2,2.3204,2.0,25,target
+401869533,Utah,l.simmons,L.Simmons,2,-1.9766,0.0,0,target
+401869533,Utah,n.bennee,N.Bennee,4,3.8409,3.0,29,target
+401869533,Utah,r.johnson,R.Johnson,2,-1.8361,0.0,0,target
+401869533,Utah,uu23,UU23,1,-0.703,0.0,0,target
+401869533,Utah,w.monney,W.Monney,1,-0.978,0.0,0,target
+401869533,Utah,w.parker,W.Parker,5,2.0113,3.0,26,target
+401869534,Indiana,c.becker,C.Becker,5,2.8553,2.0,47,target
+401869534,Indiana,n.marsh,N.Marsh,3,0.0117,1.0,12,target
+401869534,Indiana,s.preston,S.Preston,2,-0.0475,1.0,7,target
+401869534,Indiana,t.gibbs,T.Gibbs,1,0.1511,1.0,6,target
+401869534,Indiana,t.morris,T.Morris,1,4.0246,1.0,43,target
+401869534,Indiana,ucl40,UCL40,1,-1.0501,0.0,0,target
+401869534,UCLA,a.mizell,A.Mizell,9,-2.4082,2.0,30,target
+401869534,UCLA,b.loftin,B.Loftin,5,3.9219,3.0,30,target
+401869534,UCLA,b.rowe,B.Rowe Jr.,5,-2.2494,0.0,6,target
+401869534,UCLA,iu,IU,1,-0.969,0.0,0,target
+401869534,UCLA,j.thomas,J.Thomas,1,-1.1822,0.0,0,target
+401869534,UCLA,l.ellis,L.Ellis,3,2.5451,2.0,38,target
+401869534,UCLA,s.morgan,S.Morgan,14,4.423,6.0,57,target
+401869534,UCLA,w.knight,W.Knight,3,-1.0711,0.0,8,target
+401869535,Jacksonville State,a.smith,A.Smith,2,0.9926,1.0,11,target
+401869535,Jacksonville State,d.cannon,D.Cannon,6,1.7794,5.0,42,target
+401869535,Jacksonville State,d.johnson,D.Johnson,6,1.3132,1.0,28,target
+401869535,Jacksonville State,j.savage,J.Savage,2,0.3124,1.0,7,target
+401869535,Jacksonville State,j.williams,J.Williams,8,0.2241,5.0,35,target
+401869535,Jacksonville State,k.lando,K.Lando,1,0.0945,1.0,5,target
+401869535,Jacksonville State,l.gilbert,L.Gilbert,7,3.1774,5.0,64,target
+401869535,Jacksonville State,r.johnson,R.Johnson,1,-1.1571,0.0,0,target
+401869535,Liberty,c.ryan,C.Ryan,1,-0.5997,0.0,0,target
+401869535,Liberty,d.copeland,D.Copeland,3,5.1922,2.0,59,target
+401869535,Liberty,j.coleman,J.Coleman,1,1.2176,1.0,9,target
+401869535,Liberty,j.person,J.Person,3,0.1682,1.0,30,target
+401869535,Liberty,l.johnson,L.Johnson,3,-2.0441,0.0,3,target
+401869535,Liberty,m.jackson,M.Jackson,4,-3.2862,0.0,3,target
+401869535,Liberty,r.cunningham,R.Cunningham,1,0.3094,1.0,8,target
+401869535,Liberty,t.kellman,T.Kellman,1,-1.0953,0.0,0,target
+401869535,Liberty,z.wimbush,Z.Wimbush,1,-0.5139,0.0,0,target
+401869536,Buffalo,buf22,BUF22,1,-4.0772,0.0,0,target
+401869536,Buffalo,c.morrow,C.Morrow,7,1.2316,2.0,64,target
+401869536,Buffalo,c.walker,C.Walker,4,2.8107,2.0,23,target
+401869536,Buffalo,d.early,D.Early,4,-3.0018,0.0,0,target
+401869536,Buffalo,j.andrews,J.Andrews,7,2.2815,3.0,44,target
+401869536,Buffalo,p.clacks,P.Clacks III,3,5.7252,2.0,56,target
+401869536,Buffalo,t.shelton,T.Shelton,1,-1.0412,0.0,0,target
+401869536,Toledo,a.dabbs,A.Dabbs,10,5.4602,5.0,97,target
+401869536,Toledo,a.ison,A.Ison,2,-0.1022,1.0,8,target
+401869536,Toledo,b.hammer,B.Hammer,6,3.2996,3.0,44,target
+401869536,Toledo,c.walendzak,C.Walendzak,1,-2.5308,0.0,-7,target
+401869536,Toledo,d.barnett,D.Barnett Jr.,13,6.8993,7.0,108,target
+401869536,Toledo,s.lee,S.Lee,1,-0.9633,0.0,0,target
+401869542,Boise State,a.wright,A.Wright,3,1.9444,2.0,28,target
+401869542,Boise State,b.ford,B.Ford,2,-0.031,1.0,6,target
+401869542,Boise State,c.bates,C.Bates,1,-0.9584,0.0,0,target
+401869542,Boise State,d.riley,D.Riley,1,1.0341,1.0,8,target
+401869542,Boise State,j.goff,J.Goff,1,-0.3146,0.0,0,target
+401869542,Boise State,k.browne,K.Browne,1,2.1148,1.0,8,target
+401869542,Boise State,m.wagner,M.Wagner,3,-1.8054,0.0,0,target
+401869542,Boise State,q.williams,Q.Williams Jr.,3,1.9572,2.0,38,target
+401869542,Boise State,r.carter,R.Carter,1,1.4875,1.0,23,target
+401869542,Boise State,r.jones,R.Jones,9,6.5533,4.0,74,target
+401869542,Boise State,s.gaines,S.Gaines,2,-1.8409,0.0,-2,target
+401869542,San Diego State,c.diehl,C.Diehl,1,-0.4889,0.0,0,target
+401869542,San Diego State,j.hawkins,J.Hawkins,3,3.6946,1.0,51,target
+401869542,San Diego State,j.kinnard,J.Kinnard,1,0.962,1.0,9,target
+401869542,San Diego State,j.napier,J.Napier,3,-0.8312,0.0,6,target
+401869542,San Diego State,k.fangupo,K.Fangupo,1,-4.1261,0.0,0,target
+401869542,San Diego State,l.sutton,L.Sutton,1,-0.6432,0.0,-3,target
+401869542,San Diego State,n.acevedo,N.Acevedo,10,2.1069,3.0,65,target
+401869542,San Diego State,w.cianfrini,W.Cianfrini,4,-0.9181,1.0,6,target
+401869545,Georgia,c.bowens,C.Bowens,1,0.3845,0.0,10,target
+401869545,Georgia,c.dandridge,C.Dandridge Jr.,2,5.0236,2.0,56,target
+401869545,Georgia,d.phillips,D.Phillips Jr.,4,-0.731,0.0,13,target
+401869545,Georgia,e.barbour,E.Barbour,5,-4.468,4.0,25,target
+401869545,Georgia,e.williams,E.Williams,1,-0.9589,0.0,0,target
+401869545,Georgia,i.canion,I.Canion,1,2.5345,1.0,29,target
+401869545,Georgia,l.humphreys,L.Humphreys,2,2.7898,2.0,40,target
+401869545,Georgia,l.luckie,L.Luckie,1,-0.1665,0.0,4,target
+401869545,Georgia,s.white-helton,S.White-Helton,1,-0.6436,0.0,2,target
+401869545,Georgia,t.taylor,T.Taylor,6,4.7333,4.0,68,target
+401869545,Texas,c.coleman,C.Coleman,7,-5.6583,1.0,16,target
+401869545,Texas,e.mosley,E.Mosley V,3,1.467,2.0,31,target
+401869545,Texas,e.winston,E.Winston,2,0.4502,2.0,15,target
+401869545,Texas,j.bishop,J.Bishop Jr.,4,-2.2861,1.0,23,target
+401869545,Texas,m.masunas,M.Masunas,2,-4.7009,0.0,0,target
+401869545,Texas,m.terry,M.Terry III,2,-0.8746,0.0,0,target
+401869545,Texas,r.brown,R.Brown,3,1.1517,2.0,16,target
+401869545,Texas,r.wingo,R.Wingo,13,5.1974,6.0,93,target
+401869546,Georgia Southern,a.greene,A.Greene Jr.,3,-1.1702,1.0,6,target
+401869546,Georgia Southern,a.taylor,A.Taylor,8,7.3914,5.0,91,target
+401869546,Georgia Southern,j.dallas,J.Dallas,12,5.274,7.0,130,target
+401869546,Georgia Southern,r.helms,R.Helms,6,2.397,2.0,60,target
+401869546,Georgia Southern,t.bradshaw,T.Bradshaw,1,-0.8681,0.0,0,target
+401869546,Georgia Southern,t.cummings,T.Cummings,1,2.7116,1.0,15,target
+401869546,Georgia Southern,t.todd,T.Todd,2,1.6351,1.0,19,target
+401869546,Georgia Southern,t.woodgett,T.Woodgett,1,0.0772,0.0,7,target
+401869546,Louisiana Tech,a.burnette,A.Burnette,2,1.943,1.0,26,target
+401869546,Louisiana Tech,b.baker,B.Baker,1,1.2132,1.0,2,target
+401869546,Louisiana Tech,d.brooks,D.Brooks,1,0.6082,1.0,18,target
+401869546,Louisiana Tech,e.finley,E.Finley,8,-7.0405,1.0,19,target
+401869546,Louisiana Tech,j.mickens,J.Mickens,7,5.7597,3.0,66,target
+401869546,Louisiana Tech,l.watkins,L.Watkins,1,-0.3646,0.0,2,target
+401869546,Louisiana Tech,m.calwise,M.Calwise Jr.,4,-0.5558,1.0,40,target
+401869546,Louisiana Tech,r.hurt,R.Hurt,1,2.2972,1.0,12,target
+401869546,Louisiana Tech,t.kukuk,T.Kukuk,1,-0.239,0.0,3,target
+401869546,Louisiana Tech,t.shettron,T.Shettron,1,1.9999,1.0,24,target
 401869842,Army,a.self,A.Self,1,-0.7894,0.0,0,target
 401869842,Army,b.anderson,B.Anderson,8,4.3988,4.0,79,target
 401869842,Army,b.mott,B.Mott,1,-0.8656,0.0,0,target
@@ -41166,6 +41493,23 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401872619,Princeton,j.smith,J.Smith,7,-5.5016,0.0,0,target
 401872619,Princeton,j.wassler,J.Wassler,3,-0.4707,1.0,11,target
 401872619,Princeton,k.honda,K.Honda,3,2.0015,2.0,17,target
+401872642,Alabama A&M,a.diaz,A.Diaz,5,6.7588,3.0,27,target
+401872642,Alabama A&M,i.conley,I.Conley,7,1.8003,3.0,65,target
+401872642,Alabama A&M,j.bean,J.Bean,3,3.3304,2.0,27,target
+401872642,Alabama A&M,j.chambers-smith,J.Chambers-Smith,4,3.6971,2.0,44,target
+401872642,Alabama A&M,j.williams,J.Williams,8,1.8292,2.0,35,target
+401872642,Alabama A&M,k.nero,K.Nero,2,-0.0326,1.0,5,target
+401872642,Prairie View A&M,b.finney,B.Finney,4,2.6666,2.0,22,target
+401872642,Prairie View A&M,c.bingmon,C.Bingmon,5,-3.1515,1.0,2,target
+401872642,Prairie View A&M,c.fitzgerald,C.Fitzgerald,1,-1.1612,0.0,0,target
+401872642,Prairie View A&M,d.mcdaniel,D.McDaniel,9,17.6229,8.0,165,target
+401872642,Prairie View A&M,e.john,E.John,1,1.2392,1.0,24,target
+401872642,Prairie View A&M,h.mckinley,H.McKinley,2,3.0875,2.0,32,target
+401872642,Prairie View A&M,j.banks,J.Banks,1,-0.1056,0.0,3,target
+401872642,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-3.1805,2.0,16,target
+401872642,Prairie View A&M,k.harris,K.Harris,1,-0.9045,0.0,0,target
+401872642,Prairie View A&M,k.heckaman,K.Heckaman,1,1.3964,1.0,11,target
+401872642,Prairie View A&M,r.ojo,R.Ojo,1,-0.8227,0.0,0,target
 401872643,Mercyhurst,a.lattimore,A.Lattimore,6,2.377,3.0,36,target
 401872643,Mercyhurst,a.wilson,A.Wilson,1,-0.3126,0.0,0,target
 401872643,Mercyhurst,d.evans,D.Evans,5,-1.744,1.0,8,target
@@ -41250,6 +41594,24 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874042,Mercer,m.calixte,M.Calixte,2,-1.2678,0.0,0,target
 401874042,Mercer,s.albee,S.Albee,3,-1.6071,0.0,0,target
 401874042,Mercer,t.solomon,T.Solomon,6,1.0213,2.0,23,target
+401874049,New Mexico,b.george,B.George,17,-1.4135,4.0,52,target
+401874049,New Mexico,c.keith,C.Keith,7,5.6809,4.0,51,target
+401874049,New Mexico,d.buchanan,D.Buchanan,2,-2.1381,0.0,0,target
+401874049,New Mexico,d.darling,D.Darling,2,-1.5115,0.0,0,target
+401874049,New Mexico,j.olsen,J.Olsen,1,-0.321,0.0,0,target
+401874049,New Mexico,k.sibley,K.Sibley,3,-0.4027,2.0,14,target
+401874049,New Mexico,l.moga,L.Moga,1,0.0807,1.0,8,target
+401874049,New Mexico,m.williams,M.Williams,8,7.0189,5.0,92,target
+401874049,New Mexico,t.walsh,T.Walsh,3,2.4247,2.0,23,target
+401874049,North Dakota State,b.kpeenu,B.Kpeenu,1,0.2077,0.0,7,target
+401874049,North Dakota State,c.kiel,C.Kiel,3,1.8052,2.0,23,target
+401874049,North Dakota State,g.rufus-okomhanru,G.Rufus-Okomhanru,1,-1.1619,0.0,0,target
+401874049,North Dakota State,j.patterson,J.Patterson,1,-0.7215,0.0,0,target
+401874049,North Dakota State,j.williams,J.Williams,6,-3.1803,0.0,2,target
+401874049,North Dakota State,k.wilson,K.Wilson,1,-0.2409,0.0,1,target
+401874049,North Dakota State,m.collins,M.Collins,11,8.6146,6.0,158,target
+401874049,North Dakota State,m.mitchell,M.Mitchell,2,-0.9324,0.0,4,target
+401874049,North Dakota State,r.kessel,R.Kessel,4,-0.034,1.0,14,target
 401891330,Chicago State,a.powell,A.Powell,1,-0.8515,0.0,0,target
 401891330,Chicago State,a.winston,A.Winston Jr.,1,-0.1253,0.0,0,target
 401891330,Chicago State,c.lee,C.Lee,2,-0.6146,0.0,-1,target
@@ -41507,6 +41869,121 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934102,Montana,uiw20,UIW20,1,-0.8255,0.0,0,target
 401934102,Montana,um29,UM29,1,-0.8305,0.0,0,target
 401934102,Montana,w.adams,W.Adams,1,-0.7342,0.0,0,target
+401934103,Northern Arizona,d.zimmerman,D.Zimmerman,1,-0.4346,0.0,0,target
+401934103,Northern Arizona,j.purdy,J.Purdy,7,0.8221,2.0,34,target
+401934103,Northern Arizona,j.stout,J.Stout,7,-0.7896,2.0,50,target
+401934103,Northern Arizona,m.currie,M.Currie,8,8.6028,6.0,98,target
+401934103,Northern Arizona,q.gossett,Q.Gossett,7,5.392,4.0,65,target
+401934103,South Dakota,b.cohoon,B.Cohoon,2,1.5253,2.0,33,target
+401934103,South Dakota,b.white,B.White,5,0.1784,1.0,11,target
+401934103,South Dakota,c.fletcher,C.Fletcher,2,-2.1814,0.0,-5,target
+401934103,South Dakota,c.herrin,C.Herrin,3,1.1686,1.0,26,target
+401934103,South Dakota,j.miller,J.Miller,3,3.4527,3.0,36,target
+401934103,South Dakota,k.jones-logan,K.Jones-Logan,3,3.3961,2.0,54,target
+401934103,South Dakota,t.boze,T.Boze,3,2.4657,2.0,23,target
+401934103,South Dakota,t.bryant,T.Bryant,2,0.5539,1.0,6,target
+401934104,Mercer,a.gregg,A.Gregg,1,-0.5991,0.0,0,target
+401934104,Mercer,b.smith,B.Smith,3,3.5046,3.0,84,target
+401934104,Mercer,e.rasheed,E.Rasheed,9,12.8385,7.0,152,target
+401934104,Mercer,j.pickles,J.Pickles,1,-0.3507,0.0,0,target
+401934104,Mercer,k.hanson,K.Hanson,1,0.7425,1.0,7,target
+401934104,Mercer,s.albee,S.Albee,1,1.4645,1.0,3,target
+401934104,Mercer,t.solomon,T.Solomon,2,0.2981,1.0,9,target
+401934104,Mercer,z.palode-gary,Z.Palode-Gary,1,-0.1399,0.0,4,target
+401934104,North Dakota,c.weir,C.Weir,3,1.7952,1.0,48,target
+401934104,North Dakota,d.deng,D.Deng,10,-3.2393,1.0,16,target
+401934104,North Dakota,h.kallstrom,H.Kallstrom,2,-1.0215,0.0,3,target
+401934104,North Dakota,j.jones,J.Jones,1,-0.3147,0.0,0,target
+401934104,North Dakota,k.tai,K.Tai,11,3.8435,5.0,70,target
+401934104,North Dakota,m.south,M.South,1,-0.4762,0.0,0,target
+401934104,North Dakota,t.kuntz,T.Kuntz,1,-4.1734,0.0,0,target
+401934104,North Dakota,und39,UND39,1,-0.3222,0.0,0,target
+401934105,Harvard,c.allen,C.Allen,2,-1.1963,0.0,4,target
+401934105,Harvard,h.shoemaker,H.Shoemaker,3,-0.8845,1.0,6,target
+401934105,Harvard,har35,HAR35,1,-0.1312,0.0,0,target
+401934105,Harvard,j.harris,J.Harris,3,-2.1529,1.0,2,target
+401934105,Harvard,n.bailey,N.Bailey,7,2.6571,3.0,61,target
+401934105,Harvard,r.tattersall,R.Tattersall,2,-0.7799,1.0,6,target
+401934105,Harvard,t.moe,T.Moe,2,2.876,2.0,20,target
+401934105,Harvard,t.pelletier,T.Pelletier,2,-1.173,0.0,0,target
+401934105,Montana State,a.jones,A.Jones,1,-0.5706,0.0,0,target
+401934105,Montana State,c.dahlke,C.Dahlke,4,9.6658,4.0,86,target
+401934105,Montana State,d.steel,D.Steel,8,5.3579,4.0,64,target
+401934105,Montana State,j.lamson,J.Lamson,1,-0.4027,0.0,0,target
+401934105,Montana State,j.reed,J.Reed,1,2.815,1.0,55,target
+401934105,Montana State,msu10,MSU10,1,-0.1364,0.0,0,target
+401934105,Montana State,r.lencioni,R.Lencioni,4,2.0698,3.0,48,target
+401934106,Montana,b.davis,B.Davis,2,2.7296,2.0,12,target
+401934106,Montana,e.gillman,E.Gillman,4,-0.3273,2.0,11,target
+401934106,Montana,g.walker,G.Walker,7,3.3248,4.0,46,target
+401934106,Montana,j.dever,J.Dever,6,5.3213,4.0,58,target
+401934106,Montana,l.bridges,L.Bridges,9,-1.3558,4.0,59,target
+401934106,Montana,l.ransom-goelz,L.Ransom-Goelz,7,-1.5622,2.0,17,target
+401934106,Montana,m.gillman,M.Gillman,1,-0.8015,0.0,-1,target
+401934106,Tarleton State,b.fleming,B.Fleming,5,6.0144,3.0,91,target
+401934106,Tarleton State,m.brock,M.Brock,2,-1.2522,0.0,0,target
+401934106,Tarleton State,m.willis,M.Willis,7,1.701,3.0,43,target
+401934106,Tarleton State,t.hines,T.Hines,3,-1.5821,1.0,20,target
+401934106,Tarleton State,t.schmidt,T.Schmidt,9,2.7654,5.0,25,target
+401934106,Tarleton State,tar34,TAR34,1,-0.8948,0.0,0,target
+401934107,South Dakota State,b.delahoyde,B.Delahoyde,6,4.8327,4.0,72,target
+401934107,South Dakota State,g.gannon,G.Gannon,2,-1.2118,0.0,0,target
+401934107,South Dakota State,g.goering,G.Goering,7,8.3661,4.0,101,target
+401934107,South Dakota State,j.smith,J.Smith,2,-1.7263,0.0,1,target
+401934107,South Dakota State,l.o'groske,L.O'Groske,5,-3.0268,0.0,6,target
+401934107,Weber State,d.parker,D.Parker,2,1.2535,2.0,18,target
+401934107,Weber State,l.kalama,L.Kalama,3,-1.0328,1.0,6,target
+401934107,Weber State,m.session,M.Session,5,-1.5925,1.0,10,target
+401934107,Weber State,n.kjar,N.Kjar,15,10.828,9.0,154,target
+401934107,Weber State,r.young,R.Young,5,0.8483,3.0,30,target
+401934107,Weber State,s.ferguson,S.Ferguson,3,3.7738,3.0,35,target
+401934107,Weber State,s.rigtrup,S.Rigtrup,1,0.5104,1.0,12,target
+401934107,Weber State,t.kjar,T.Kjar,10,-3.0255,4.0,47,target
+401934108,Austin Peay,b.marshall,Ben Marshall,1,2.0679,1.0,2,target
+401934108,Austin Peay,c.fitzgerald,C.Fitzgerald,1,0.6476,1.0,19,target
+401934108,Austin Peay,c.simmons,Courtland Simmons,3,3.7093,2.0,10,target
+401934108,Austin Peay,d.harper,D.Harper,2,-0.213,1.0,7,target
+401934108,Austin Peay,j.head,J.Head,2,-0.6193,0.0,4,target
+401934108,Austin Peay,j.robinson,J.Robinson,4,2.4768,2.0,58,target
+401934108,Austin Peay,k.williams,K.Williams,2,4.7058,2.0,24,target
+401934108,Austin Peay,m.sims,M.Sims,6,4.135,3.0,82,target
+401934108,Austin Peay,x.webber,X.Webber,1,-0.2844,0.0,0,target
+401934108,Lamar,b.thomas,B.Thomas,13,14.5146,9.0,152,target
+401934108,Lamar,c.patterson,C.Patterson,1,0.3732,1.0,6,target
+401934108,Lamar,d.driskell,D.Driskell,9,-0.4757,5.0,74,target
+401934108,Lamar,d.williams,D.Williams,3,0.5952,1.0,34,target
+401934108,Lamar,j.girard,J.Girard,2,3.1331,2.0,23,target
+401934108,Lamar,k.fuselier,K.Fuselier,5,2.11,3.0,55,target
+401934108,Lamar,l.mcdowell,L.McDowell,1,-0.325,0.0,0,target
+401934108,Lamar,t.bonkowski,T.Bonkowski,1,-1.0937,0.0,0,target
+401934109,Lehigh,a.feaster,A.Feaster,1,-1.0201,0.0,0,target
+401934109,Lehigh,b.werner,B.Werner,2,3.0709,2.0,20,target
+401934109,Lehigh,l.kennel,L.Kennel,4,0.4168,1.0,13,target
+401934109,Lehigh,l.yoder,L.Yoder,2,2.0105,2.0,22,target
+401934109,Lehigh,m.d'avino,M.D'Avino,2,-1.7042,0.0,0,target
+401934109,Lehigh,n.palumbo,N.Palumbo,1,-0.7258,0.0,0,target
+401934109,Stephen F. Austin,b.mortimer,B.Mortimer,5,2.8066,4.0,35,target
+401934109,Stephen F. Austin,c.kelley,C.Kelley,2,1.0308,2.0,19,target
+401934109,Stephen F. Austin,c.wayland,C.Wayland,2,0.0853,1.0,11,target
+401934109,Stephen F. Austin,d.bohler,D.Bohler,4,11.5753,4.0,129,target
+401934109,Stephen F. Austin,j.jones,J.Jones,2,1.2352,2.0,22,target
+401934109,Stephen F. Austin,k.harris,K.Harris,2,3.3819,2.0,22,target
+401934109,Stephen F. Austin,p.alford,P.Alford,1,-0.0887,1.0,7,target
+401934109,Stephen F. Austin,s.sarratt,S.Sarratt,2,0.4131,1.0,12,target
+401934110,Tennessee Tech,e.weatherly,E.Weatherly,4,1.129,2.0,24,target
+401934110,Tennessee Tech,g.nunez,G.Nunez,6,9.6083,5.0,85,target
+401934110,Tennessee Tech,l.rodriguez,L.Rodriguez,1,0.1894,1.0,6,target
+401934110,Tennessee Tech,m.flowers,M.Flowers,3,0.9356,1.0,12,target
+401934110,Tennessee Tech,m.sullivan,M.Sullivan,9,3.8229,4.0,35,target
+401934110,Tennessee Tech,q.ashley,Q.Ashley,1,0.6211,1.0,8,target
+401934110,Tennessee Tech,t.holloway,Tre' Holloway,12,14.4739,10.0,176,target
+401934110,Youngstown State,a.gardner,A.Gardner,3,1.9818,3.0,31,target
+401934110,Youngstown State,b.hunt,B.Hunt,5,2.7521,4.0,35,target
+401934110,Youngstown State,c.taylor,C.Taylor,1,-1.3966,0.0,0,target
+401934110,Youngstown State,d.williams,D.Williams,4,0.7267,2.0,51,target
+401934110,Youngstown State,j.gilbert,J.Gilbert,2,0.5808,1.0,10,target
+401934110,Youngstown State,l.jenkins,L.Jenkins,1,-0.3123,0.0,0,target
+401934110,Youngstown State,l.wyche-el,L.Wyche-El,10,10.0542,8.0,93,target
 401856634,Alabama,k.russell,Keelon Russell,26,7.7663,10.0,215,pass
 401856634,East Carolina,m.griffis,Mitch Griffis,14,0.9233,6.0,157,pass
 401856635,Arkansas,k.jackson,K.Jackson,38,13.3174,23.0,260,pass
@@ -42390,6 +42867,8 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401858317,Virginia,b.pribula,B.Pribula,22,2.4795,9.0,111,pass
 401858317,Virginia Tech,e.grunkemeyer,E.Grunkemeyer,41,-12.4379,13.0,195,pass
 401858317,Virginia Tech,l.reynolds,L.Reynolds,1,2.1829,1.0,10,pass
+401858318,Miami,d.mensah,D.Mensah,33,14.9077,17.0,214,pass
+401858318,Wake Forest,g.lopez,G.Lopez,21,9.9654,13.0,209,pass
 401858422,Eastern Illinois,c.lacrue,C.LaCrue,12,5.9457,3.0,48,pass
 401858422,Minnesota,d.lindsey,D.Lindsey,17,13.3673,10.0,180,pass
 401858423,Massachusetts,w.watson,W.Watson III,23,14.8721,12.0,197,pass
@@ -45489,6 +45968,29 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401869155,Mercyhurst,a.gevaudan,A.Gevaudan,48,-3.0983,16.0,189,pass
 401869156,Chicago State,a.pannell,A.Pannell,28,-8.6164,15.0,236,pass
 401869156,Roosevelt,t.chahino,T.Chahino,30,10.2287,11.0,206,pass
+401869532,North Texas,j.tyre,J.Tyre,20,4.6401,7.0,133,pass
+401869532,UTSA,a.peterson,A.Peterson,1,6.8987,1.0,67,pass
+401869532,UTSA,a.wilson,A.Wilson,2,-1.5131,0.0,1,pass
+401869532,UTSA,o.mccown,O.McCown,40,-1.8707,14.0,92,pass
+401869533,Texas Tech,t.castellanos,T.Castellanos,36,6.9484,9.0,191,pass
+401869533,Utah,d.dampier,D.Dampier,45,14.5494,20.0,351,pass
+401869534,Indiana,j.hoover,J.Hoover,15,3.9133,6.0,102,pass
+401869534,UCLA,t.dieffenbach,T.Dieffenbach,46,3.5486,14.0,193,pass
+401869535,Jacksonville State,c.creel,C.Creel,34,6.3529,19.0,179,pass
+401869535,Liberty,d.purdie,D.Purdie,19,-5.2495,5.0,106,pass
+401869536,Buffalo,j.wright,J.Wright,32,-7.4098,9.0,156,pass
+401869536,Toledo,j.richter,J.Richter,37,4.9761,16.0,240,pass
+401869542,Boise State,m.madsen,M.Madsen,30,2.8743,13.0,187,pass
+401869542,San Diego State,l.sutton,L.Sutton,5,2.5018,2.0,51,pass
+401869542,San Diego State,s.saunders,S.Saunders,22,-7.7341,4.0,66,pass
+401869545,Georgia,g.stockton,G.Stockton,26,6.4587,13.0,244,pass
+401869545,Texas,a.manning,A.Manning,39,-15.4499,14.0,183,pass
+401869545,Texas,r.brown,R.Brown,1,-0.4027,0.0,0,pass
+401869546,Georgia Southern,m.johnson,M.Johnson,31,7.7706,16.0,322,pass
+401869546,Georgia Southern,w.bryan,W.Bryan,5,3.2552,2.0,16,pass
+401869546,Louisiana Tech,b.baker,B.Baker,27,-7.5503,10.0,237,pass
+401869546,Louisiana Tech,m.calwise,M.Calwise Jr.,1,-1.0223,0.0,0,pass
+401869546,Louisiana Tech,t.kukuk,T.Kukuk,2,0.833,1.0,2,pass
 401869842,Army,c.hellums,C.Hellums,25,-1.2085,12.0,147,pass
 401869842,Louisiana Tech,b.baker,B.Baker,1,-0.8291,0.0,0,pass
 401869842,Louisiana Tech,m.calwise,Marcus Calwise Jr.,1,6.0068,1.0,74,pass
@@ -45849,6 +46351,10 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401872619,Pennsylvania,m.teodecki,M.Teodecki,27,3.5473,10.0,89,pass
 401872619,Pennsylvania,s.cofrancesco,S.Cofrancesco,1,-0.0282,0.0,4,pass
 401872619,Princeton,t.ciongoli,T.Ciongoli,42,-4.746,15.0,325,pass
+401872642,Alabama A&M,c.brown,C.Brown,28,14.8384,12.0,201,pass
+401872642,Alabama A&M,t.williams,T.Williams,1,2.5448,1.0,2,pass
+401872642,Prairie View A&M,k.smith,K.Smith,9,11.0195,6.0,101,pass
+401872642,Prairie View A&M,t.carter,T.Carter,26,-4.9728,12.0,190,pass
 401872643,Mercyhurst,a.gevaudan,A.Gevaudan,7,-2.5253,0.0,4,pass
 401872643,Mercyhurst,t.tusai,T.Tusai,21,4.0527,10.0,168,pass
 401872643,New Haven,a.duffy,A.Duffy,24,-6.4427,5.0,94,pass
@@ -45864,6 +46370,9 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874037,West Florida,t.davis,T.Davis,10,5.2492,5.0,85,pass
 401874042,East Texas A&M,e.rodriguez,E.Rodriguez,29,-9.9153,13.0,264,pass
 401874042,Mercer,j.king,J.King,29,9.6718,10.0,194,pass
+401874049,New Mexico,b.george,B.George,1,0.0807,1.0,8,pass
+401874049,New Mexico,l.moga,L.Moga,45,4.0221,17.0,228,pass
+401874049,North Dakota State,n.hayes,N.Hayes,39,-9.6221,9.0,198,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
 401891330,Southern Utah,j.stevens,J.Stevens,2,3.6471,2.0,27,pass
 401891330,Southern Utah,w.burns,W.Burns,10,4.8377,5.0,91,pass
@@ -45907,3 +46416,23 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934101,Northern Arizona,t.pennington,T.Pennington,15,20.4775,12.0,236,pass
 401934102,Incarnate Word,e.brown,E.Brown,50,-4.8794,16.0,359,pass
 401934102,Montana,k.yat,K.Ah Yat,39,9.4086,11.0,273,pass
+401934103,Northern Arizona,j.stout,J.Stout,1,0.922,1.0,11,pass
+401934103,Northern Arizona,t.pennington,T.Pennington,32,6.4932,13.0,211,pass
+401934103,South Dakota,a.modrzewski,A.Modrzewski,25,8.4543,12.0,175,pass
+401934104,Mercer,j.king,J.King,2,-0.9499,0.0,0,pass
+401934104,Mercer,j.pickles,J.Pickles,21,14.2463,13.0,242,pass
+401934104,North Dakota,j.kaminski,J.Kaminski,33,-3.8373,8.0,141,pass
+401934105,Harvard,c.smith,C.Smith,24,-7.3723,9.0,103,pass
+401934105,Montana State,d.steel,D.Steel,1,-0.4027,0.0,0,pass
+401934105,Montana State,j.lamson,J.Lamson,22,10.0949,13.0,256,pass
+401934106,Montana,k.yat,K.Ah Yat,37,5.4309,18.0,193,pass
+401934106,Tarleton State,j.paige,J.Paige,3,-4.1302,0.0,-43,pass
+401934106,Tarleton State,k.anderson,K.Anderson,24,10.882,12.0,222,pass
+401934107,South Dakota State,c.mason,C.Mason,23,5.3778,8.0,174,pass
+401934107,Weber State,n.dahle,N.Dahle,50,-3.5374,26.0,319,pass
+401934108,Austin Peay,c.parson,C.Parson,23,11.1907,13.0,217,pass
+401934108,Lamar,a.mccown,A.McCown,36,17.4612,21.0,339,pass
+401934109,Lehigh,p.coan,P.Coan,13,1.5521,5.0,54,pass
+401934109,Stephen F. Austin,g.rutherford,G.Rutherford,21,19.6527,17.0,256,pass
+401934110,Tennessee Tech,j.leatherwood,J.Leatherwood,38,25.6015,24.0,339,pass
+401934110,Youngstown State,b.brungard,B.Brungard,27,11.7648,18.0,210,pass

@@ -1,7 +1,8 @@
 """Export JSON for the website: one file per upcoming FBS-vs-FBS game plus a week index.
 
-Usage: python -m engine.export_site [season] [week]
-  Defaults to the current season and the next week with unplayed games.
+Usage: python -m engine.export_site [season] [week] [seasonType]
+  Defaults to the current season and the next week with unplayed games. Late in the regular season,
+  when bowl/playoff games are on the schedule, the postseason is exported alongside the final week.
 Writes site/data/week.json and site/data/games/<gameId>.json, plus site/data/league.json and
 site/data/teams/<team>.json for the build-your-own matchup page.
 """
@@ -9,6 +10,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import sys
 from dataclasses import asdict
 from pathlib import Path
@@ -73,6 +75,41 @@ def pick_week(season: int) -> tuple[str, int]:
         upcoming = s.sort_values("date")
     r = upcoming.iloc[0]
     return str(r.seasonType), int(r.week)
+
+
+POSTSEASON_LOOKAHEAD = pd.Timedelta(days=21)
+CFP_NOTE = re.compile(r"college football playoff|\bCFP\b|national championship", re.I)
+
+
+def game_note(row) -> str | None:
+    """CFBD's notes for a game (bowl or playoff round), if any."""
+    n = getattr(row, "notes", None)
+    return n.strip() if isinstance(n, str) and n.strip() else None
+
+
+def is_cfp(row) -> bool:
+    """A College Football Playoff game, going by CFBD's notes (e.g. "CFP First Round", "CFP Semifinal at the
+    Orange Bowl", "CFP National Championship"). Only postseason games count, so a regular-season note can't match."""
+    n = game_note(row)
+    return row.seasonType == "postseason" and bool(n and CFP_NOTE.search(n))
+
+
+def pick_weeks(season: int) -> list[tuple[str, int]]:
+    """Weeks to show on the homepage: the next week with unplayed games, plus any postseason week whose
+    games start within POSTSEASON_LOOKAHEAD of it. CFBD files the bowls and playoff as postseason week 1,
+    so without this the homepage would show only the last regular-season week (e.g. Army-Navy alone)."""
+    stype, week = pick_week(season)
+    keys = [(stype, week)]
+    if stype != "regular":
+        return keys
+    _, g = load()
+    fbs = fbs_teams(season)
+    s = g[(g.season == season) & g.homeTeam.isin(fbs) & g.awayTeam.isin(fbs)]
+    start = s[(s.seasonType == stype) & (s.week == week)].date.min()
+    post = s[(s.seasonType == "postseason") & (s.completed != True)]  # noqa: E712
+    first = post.groupby("week").date.min()
+    keys += [("postseason", int(w)) for w, d in first.sort_index().items() if d <= start + POSTSEASON_LOOKAHEAD]
+    return keys
 
 
 def recent_form(team: str, season: int, date: pd.Timestamp, n: int = 5) -> list[dict]:
@@ -284,12 +321,14 @@ def main(argv):
     u, g = load()
     season = int(argv[0]) if argv else int(g[g.completed == True].season.max())  # noqa: E712
     if len(argv) > 1:
-        stype, week = (argv[2] if len(argv) > 2 else "regular"), int(argv[1])
+        keys = [((argv[2] if len(argv) > 2 else "regular"), int(argv[1]))]
     else:
-        stype, week = pick_week(season)
+        keys = pick_weeks(season)
+    stype, week = keys[0]
     p, pm, results = load_tuned()
     fbs = fbs_teams(season)
-    gs = g[(g.season == season) & (g.week == week) & (g.seasonType == stype) &
+    in_keys = pd.Series(list(zip(g.seasonType, g.week)), index=g.index).isin(keys)
+    gs = g[(g.season == season) & in_keys &
            g.homeTeam.isin(fbs) & g.awayTeam.isin(fbs)].sort_values("date")
     (SITE_DATA / "games").mkdir(parents=True, exist_ok=True)
     index = []
@@ -305,9 +344,10 @@ def main(argv):
                       "away": row.awayTeam, "neutral": bool(row.neutralSite),
                       "home_pts": pr["home_pts"], "away_pts": pr["away_pts"], "home_wp": pr["home_wp"],
                       "spread_home": data["game"]["spread_home"], "home_conf": row.homeConference,
-                      "away_conf": row.awayConference})
+                      "away_conf": row.awayConference, "note": game_note(row), "cfp": is_cfp(row)})
         print(f"  {row.awayTeam} at {row.homeTeam}: {pr['away_pts']:.0f}-{pr['home_pts']:.0f}")
-    meta = {"season": season, "week": week, "season_type": stype, "generated": pd.Timestamp.now("UTC").isoformat(),
+    meta = {"season": season, "week": week, "season_type": stype,
+            "weeks": [{"season_type": t, "week": w} for t, w in keys], "generated": pd.Timestamp.now("UTC").isoformat(),
             "labels": LABELS, "metrics": METRICS, "count_col": COUNT_COL,
             "higher_is_better": {f"{s}|{m}": higher_is_better(s, m) for s in ("offense", "defense") for m in METRICS},
             "backtest": results}
@@ -317,7 +357,7 @@ def main(argv):
     for f in (SITE_DATA / "games").glob("*.json"):
         if f.name not in keep:
             f.unlink()
-    print(f"exported {len(index)} games for {season} {stype} week {week}")
+    print(f"exported {len(index)} games for {season} " + ", ".join(f"{t} week {w}" for t, w in keys))
     export_teams(season, p, pm)
     export_colors(season)
     export_rankings(season, p, pm)
