@@ -106,6 +106,7 @@ def calibration(d: pd.DataFrame) -> list[dict]:
 
 def main(argv) -> int:
     days = int(argv[0]) if argv else DAYS
+    ex.load_tuned()     # tuned data settings first
     _, g = load()
     done = g[(g.completed == True) & g.homePoints.notna() & g.awayPoints.notna()]  # noqa: E712
     season = int(done.season.max())

@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import pickle
 import sys
 from dataclasses import asdict, replace
@@ -28,6 +29,7 @@ from cbb.model import (Blend, Params, PointsModel, asof_key, baseline_for, d1_te
 OUT = Path(__file__).resolve().parents[1] / "data" / "cbb"
 TRAIN, TEST = (2026,), (2027,)
 MIN_GAMES = 4
+BT_FILE = os.environ.get("CBB_BT_FILE", "bt_ingredients.pkl")
 SITE_DEFAULT_A = {"a_opp": 1.0, "a_rec": 1.0, "a_set": 1.0, "a_ros": 1.0}
 
 
@@ -62,7 +64,7 @@ def collect(seasons=TRAIN + TEST, sample_every: int = 1) -> list[dict]:
                     rp = model.season_end_ratings(season - 1)
                     rec["units"][f"{team}|{side}"] = {
                         "dist": r.dist.to_numpy(), "days_ago": r.days_ago.to_numpy(), "site_base": r.site_base.to_numpy(),
-                        "mismatch": r.mismatch.to_numpy(float), "ppp": r.ppp.to_numpy(float), "poss": r.poss.to_numpy(float),
+                        "mismatch": r.mismatch.to_numpy(float), "ppp": r.ppp_l.to_numpy(float), "poss": r.poss.to_numpy(float),
                         "pace": r.pace.to_numpy(float), "minutes": r.minutes.to_numpy(float),
                         "opp_level": r.opp_level.to_numpy(float), "lg": float(prof.attrs["lg"]),
                         # baseline pieces (base_reg is applied at evaluation time)
@@ -73,7 +75,7 @@ def collect(seasons=TRAIN + TEST, sample_every: int = 1) -> list[dict]:
             recs.append(rec)
             if i % 500 == 0:
                 print(f"  {season}: {i}/{len(gs)}", flush=True)
-    with open(OUT / "bt_ingredients.pkl", "wb") as f:
+    with open(OUT / BT_FILE, "wb") as f:
         pickle.dump(recs, f)
     print(f"collected {len(recs)} games")
     return recs
@@ -116,17 +118,19 @@ def features(recs: list[dict], p: Params) -> pd.DataFrame:
         rows.append({"gameId": r["gameId"], "season": r["season"], "date": r["date"], "home": H, "away": A,
                      "neutral": r["neutral"], "home_pts": r["home_pts"], "away_pts": r["away_pts"],
                      "margin": r["home_pts"] - r["away_pts"], "spread_home": r["spread_home"],
-                     "xh": poss * eh / 100, "xa": poss * ea / 100, "n_eff": min(nh, ndh, na, nda)})
+                     "xh": poss * eh / 100, "xa": poss * ea / 100, "n_eff": min(nh, ndh, na, nda),
+                     "alt": int((not r["neutral"]) and H in model.ALT_TEAMS)})
     return pd.DataFrame(rows)
 
 
 def fit_points(df: pd.DataFrame) -> PointsModel:
     """Team points = a + b * expected points + hfa * loc, fit on both teams' rows; then the margin SD."""
     loc = np.where(df.neutral, 0.0, 1.0)
-    X = np.vstack([np.column_stack([np.ones(len(df)), df.xh, loc]), np.column_stack([np.ones(len(df)), df.xa, -loc])])
+    alt = df.alt.to_numpy(float)
+    X = np.vstack([np.column_stack([np.ones(len(df)), df.xh, loc, alt]), np.column_stack([np.ones(len(df)), df.xa, -loc, -alt])])
     y = np.concatenate([df.home_pts, df.away_pts])
-    a, b, h = np.linalg.lstsq(X, y, rcond=None)[0]
-    pm = PointsModel(a=float(a), b=float(b), hfa=float(h))
+    a, b, h, ha = np.linalg.lstsq(X, y, rcond=None)[0]
+    pm = PointsModel(a=float(a), b=float(b), hfa=float(h), alt=float(ha))
     mg = predict(df, pm)
     res = df.margin.to_numpy() - mg
     # sd model: residual variance = sd0^2 (1 + sd_k / n_eff); fit by least squares on squared residuals
@@ -140,7 +144,7 @@ def fit_points(df: pd.DataFrame) -> PointsModel:
 
 def predict(df: pd.DataFrame, pm: PointsModel) -> np.ndarray:
     loc = np.where(df.neutral, 0.0, 1.0)
-    return (pm.b * (df.xh - df.xa) + 2 * pm.hfa * loc).to_numpy()
+    return (pm.b * (df.xh - df.xa) + 2 * pm.hfa * loc + 2 * pm.alt * df.alt).to_numpy()
 
 
 def score(margin_pred, df, sd) -> dict:
@@ -164,20 +168,22 @@ def evaluate(recs: list[dict], p: Params) -> dict:
             "test": score(predict(te, pm), te, sd_of(te, pm)) if len(te) else None, "df": df}
 
 
-def results_gap(df: pd.DataFrame, metric: str) -> np.ndarray:
+def results_gap(df: pd.DataFrame, metric: str, lam: float | None = None, lam_conf: float | None = None) -> np.ndarray:
+    lam = model.RES_RIDGE if lam is None else lam
+    lam_conf = model.RES_RIDGE_CONF if lam_conf is None else lam_conf
     out = []
     for r in df.itertuples(index=False):
-        rr = results_ratings(int(r.season), r.date, metric)["rating"]
+        rr = results_ratings(int(r.season), r.date, metric, model.RES_CAP, lam, lam_conf)["rating"]
         out.append(float(rr.get(r.home, 0.0)) - float(rr.get(r.away, 0.0)))
     return np.array(out)
 
 
 def fit_blend(df: pd.DataFrame, rd: np.ndarray, pm: PointsModel) -> Blend:
     loc = np.where(df.neutral, 0.0, 1.0)
-    X = np.column_stack([predict(df, pm), rd, loc])
-    a, b, h = np.linalg.lstsq(X, df.margin.to_numpy(), rcond=None)[0]
-    bl = Blend(float(a), float(b), float(h))
-    res = df.margin.to_numpy() - X @ np.array([a, b, h])
+    X = np.column_stack([predict(df, pm), rd, loc, df.alt.to_numpy(float)])
+    a, b, h, ha = np.linalg.lstsq(X, df.margin.to_numpy(), rcond=None)[0]
+    bl = Blend(float(a), float(b), float(h), h_alt=float(ha))
+    res = df.margin.to_numpy() - X @ np.array([a, b, h, ha])
     inv = 1 / np.maximum(df.n_eff.to_numpy(), 0.5)
     c0, c1 = np.linalg.lstsq(np.column_stack([np.ones(len(df)), inv]), res ** 2, rcond=None)[0]
     c0 = max(c0, 1.0)
@@ -187,15 +193,15 @@ def fit_blend(df: pd.DataFrame, rd: np.ndarray, pm: PointsModel) -> Blend:
 
 def blend_pred(df, rd, pm, bl):
     loc = np.where(df.neutral, 0.0, 1.0)
-    return bl.a * predict(df, pm) + bl.b * rd + bl.h * loc
+    return bl.a * predict(df, pm) + bl.b * rd + bl.h * loc + bl.h_alt * df.alt.to_numpy(float)
 
 
 def tune(recs: list[dict]) -> dict:
     p = Params()
     best = evaluate(recs, p)
     grid = {
-        "adj": [0.75, 1.0, 1.25], "k": [2.0, 4.0, 8.0, 12.0], "base_reg": [0.4, 0.6, 0.8],
-        "half_life": [14.0, 28.0, 56.0], "a_rec": [0.0, 0.5, 1.0, 2.0], "a_opp": [0.0, 0.5, 1.0, 2.0],
+        "adj": [0.75, 1.0, 1.25], "k": [2.0, 4.0, 8.0, 12.0], "base_reg": [0.4, 0.6, 0.8, 1.0],
+        "half_life": [14.0, 28.0, 56.0, 112.0], "a_rec": [0.0, 0.5, 1.0, 2.0], "a_opp": [0.0, 0.5, 1.0, 2.0],
         "sim_bw": [0.75, 1.0, 1.5], "a_set": [0.0, 0.5, 1.0, 2.0], "a_ros": [0.0, 0.5, 1.0, 2.0], "ros_k": [2.0, 5.0, 10.0],
     }
     for sweep in range(2):
@@ -207,42 +213,54 @@ def tune(recs: list[dict]) -> dict:
                     p, best = q, e
             print(f"  sweep {sweep} {name}={getattr(p, name)}  train MAE {best['train']['mae']:.3f}", flush=True)
     eq = evaluate(recs, p.equal())
-    site = evaluate(recs, replace(p, **SITE_DEFAULT_A))
     df = best["df"]
     tr, te = df.season.isin(TRAIN).to_numpy(), df.season.isin(TEST).to_numpy()
-    # results rating: which outcome measure, then the blend
+    pm = best["pm"]
+
+    def blended_mae(rd):
+        bl = fit_blend(df[tr], rd[tr], pm)
+        return float(np.mean(np.abs(df.margin[tr] - blend_pred(df[tr], rd[tr], pm, bl)))), bl
+    # results rating: which outcome measure, then its shrinkage settings
     res = {}
-    gaps = {}
     for metric in ("margin", "control", "lead", "all"):
-        rd = results_gap(df, metric)
-        gaps[metric] = rd
-        bl = fit_blend(df[tr], rd[tr], best["pm"])
-        res[metric] = {"train_mae": float(np.mean(np.abs(df.margin[tr] - blend_pred(df[tr], rd[tr], best["pm"], bl))))}
-        print(f"  results metric {metric}: blended train MAE {res[metric]['train_mae']:.3f}")
+        res[metric] = {"train_mae": blended_mae(results_gap(df, metric))[0]}
+        print(f"  results metric {metric}: blended train MAE {res[metric]['train_mae']:.3f}", flush=True)
     metric = min(res, key=lambda k: res[k]["train_mae"])
-    rd = gaps[metric]
-    bl = fit_blend(df[tr], rd[tr], best["pm"])
-    # site projection = site default sliders + blend
-    sdf = site["df"]
-    rd_site = results_gap(sdf, metric)
-    bl_site = fit_blend(sdf[tr], rd_site[tr], site["pm"])
+    rl, rc = model.RES_RIDGE, model.RES_RIDGE_CONF
+    bestr = res[metric]["train_mae"]
+    for lam in (0.5, 1.0, 4.0, 8.0):
+        m_ = blended_mae(results_gap(df, metric, lam, rc))[0]
+        print(f"  results ridge {lam}: {m_:.3f}", flush=True)
+        if m_ < bestr - 1e-4:
+            bestr, rl = m_, lam
+    for lc in (0.25, 3.0, 10.0):
+        m_ = blended_mae(results_gap(df, metric, rl, lc))[0]
+        print(f"  results conf ridge {lc}: {m_:.3f}", flush=True)
+        if m_ < bestr - 1e-4:
+            bestr, rc = m_, lc
+    rd = results_gap(df, metric, rl, rc)
+    _, bl = blended_mae(rd)
+    bt = blend_pred(df[te], rd[te], pm, bl)
     mk = df[te & df.spread_home.notna().to_numpy()]
+    rdm = rd[te & df.spread_home.notna().to_numpy()]
     out = {
         "train_seasons": list(TRAIN), "test_seasons": list(TEST),
-        "params": asdict(p), "points_model": asdict(best["pm"]),
+        "params": asdict(p), "points_model": asdict(pm),
+        "settings": {"luck": model.LUCK, "opp_ridge": model.OPP_RIDGE, "opp_ridge_conf": model.OPP_RIDGE_CONF,
+                     "res_ridge": rl, "res_ridge_conf": rc},
         "weighted": {"train": best["train"], "test": best["test"]},
         "equal_weight": {"train": eq["train"], "test": eq["test"]},
-        "site_default": {"a": SITE_DEFAULT_A, "test": site["test"], "points_model": asdict(site["pm"])},
+        # the site's default sliders are the backtest-best ones
+        "site_default": {"a": {k: getattr(p, k) for k in SITE_DEFAULT_A}, "test": best["test"], "points_model": asdict(pm)},
         "results_metric": metric, "results_compare": res,
-        "blend": {"coef": asdict(bl_site),
-                  "test": score(blend_pred(sdf[te], rd_site[te], site["pm"], bl_site), sdf[te],
-                                bl_site.sd0 * np.sqrt(1 + bl_site.sd_k / np.maximum(sdf[te].n_eff.to_numpy(), 0.5)))},
+        "blend": {"coef": asdict(bl), "train_mae": bestr,
+                  "test": score(bt, df[te], bl.sd0 * np.sqrt(1 + bl.sd_k / np.maximum(df[te].n_eff.to_numpy(), 0.5)))},
         "market": {"test": {"games": int(len(mk)), "mae": float(np.mean(np.abs(mk.margin + mk.spread_home))) if len(mk) else None},
-                   "ours_same_games": score(predict(mk, best["pm"]), mk, sd_of(mk, best["pm"])) if len(mk) else None},
+                   "ours_same_games": score(blend_pred(mk, rdm, pm, bl), mk, sd_of(mk, pm)) if len(mk) else None},
     }
-    (OUT / "backtest.json").write_text(json.dumps(out, indent=2))
-    print(json.dumps({k: out[k] for k in ("params", "weighted", "equal_weight", "results_metric", "market")}, indent=1))
-    print(f"blend: {asdict(bl_site)}  test {out['blend']['test']}")
+    (OUT / os.environ.get("CBB_BT_OUT", "backtest.json")).write_text(json.dumps(out, indent=2))
+    print(json.dumps({k: out[k] for k in ("params", "settings", "weighted", "results_metric", "market")}, indent=1))
+    print(f"blend: {asdict(bl)}  train {bestr:.3f}  test {out['blend']['test']}")
     return out
 
 
@@ -250,8 +268,13 @@ def main(argv):
     cmd = argv[0] if argv else "tune"
     if cmd == "collect":
         collect(sample_every=int(argv[1]) if len(argv) > 1 else 1)
+    elif cmd == "quick":   # weighting params at their current defaults: train/test MAE of the box-score model only
+        with open(OUT / BT_FILE, "rb") as f:
+            recs = pickle.load(f)
+        e = evaluate(recs, Params(**json.loads(os.environ.get("CBB_PARAMS", "{}"))))
+        print(json.dumps({"file": BT_FILE, "train": e["train"], "test": e["test"]}))
     elif cmd == "tune":
-        with open(OUT / "bt_ingredients.pkl", "rb") as f:
+        with open(OUT / BT_FILE, "rb") as f:
             recs = pickle.load(f)
         tune(recs)
     return 0

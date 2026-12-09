@@ -79,7 +79,7 @@
     }
     if (!games.length) { for (const m of ALL) { weighted[m] = U.baseline[m]; season[m] = U.baseline[m]; } }
     let an = 0, ad = 0;
-    games.forEach((g, i) => { const x = g.m.ppp - TUNED.adj * (g.opp_level - g.lg); an += w[i] * g.n.poss * x; ad += w[i] * g.n.poss; });
+    games.forEach((g, i) => { const x = (g.ppp_l ?? g.m.ppp) - TUNED.adj * (g.opp_level - g.lg); an += w[i] * g.n.poss * x; ad += w[i] * g.n.poss; });
     const adjW = ad > 0 ? an / ad : null, bE = U.baseline.ppp_base;
     const ppp_proj = adjW == null ? bE : lam * adjW + (1 - lam) * bE;
     const tot = w.reduce((s, v, i) => s + v * games[i].n.poss, 0);
@@ -100,19 +100,19 @@
   function projection(a) {
     const P = {};
     for (const k of Object.keys(G.units)) P[k] = unitProfile(k, a);
-    const loc = game.neutral ? 0 : 1;
+    const loc = game.neutral ? 0 : 1, alt = loc && game.alt_home ? 1 : 0;
     let poss = P[`${HOME}|offense`].pace + P[`${AWAY}|offense`].pace - G.lg_pace;
     if (!(poss > 0)) poss = G.lg_pace;
     const pts = (team, opp, l) => {
       const e = P[`${team}|offense`].ppp_proj + P[`${opp}|defense`].ppp_proj - G.lg;
-      return PM.a + PM.b * poss * e / 100 + PM.hfa * l;
+      return PM.a + PM.b * poss * e / 100 + PM.hfa * l + (PM.alt || 0) * (l > 0 ? alt : -alt);
     };
     let h = pts(HOME, AWAY, loc), aw = pts(AWAY, HOME, -loc);
     const n = Math.min(...Object.values(P).map(p => p.n_eff));
     const box = { home: h, away: aw };
     let sd;
     if (BL && G.results) {
-      const margin = BL.a * (h - aw) + BL.b * (G.results[HOME] - G.results[AWAY]) + BL.h * loc, total = h + aw;
+      const margin = BL.a * (h - aw) + BL.b * (G.results[HOME] - G.results[AWAY]) + BL.h * loc + (BL.h_alt || 0) * alt, total = h + aw;
       h = (total + margin) / 2; aw = (total - margin) / 2;
       sd = BL.sd0 * Math.sqrt(1 + BL.sd_k / Math.max(n, 0.5));
     } else sd = PM.sd0 * Math.sqrt(1 + PM.sd_k / Math.max(n, 0.5));
@@ -177,8 +177,8 @@
         <div><b>2. Roster</b>Each team's top five players by minutes are tracked. When a past game's lineup differs from this game's (someone out then but expected now, or the reverse), that game counts less, scaled by those players' share of team minutes. Mark a player Out to see games without him count more.</div>
         <div><b>3. Unit-on-unit</b>A defense is judged mostly on games against offenses like the one it faces here, and an offense on games against similar defenses.</div>
         <div><b>4. Confidence blend</b>Effective games = (Σw)² ÷ Σw². The profile = λ × weighted + (1 − λ) × last season (pulled ${r0((1 - TUNED.base_reg) * 100)}% toward average, since rosters turn over), with λ = n ÷ (n + ${TUNED.k}).</div>
-        <div><b>5. Points</b>Each game's points per 100 possessions are adjusted for the opponent (every offense, defense and conference solved together, so an opponent's rating already reflects its own schedule). Expected efficiency = offense + opposing defense − D-I average. Possessions = both teams' pace − average pace. Points = ${PM.a.toFixed(1)} + ${PM.b.toFixed(2)} × possessions × efficiency ÷ 100 ± ${PM.hfa.toFixed(1)} home court, fit on past seasons.</div>
-        ${BL ? `<div><b>6. Blend with real results</b>Each team also has a results rating built on ${RESM[(META.backtest || {}).results_metric] || RESM.margin}, adjusted for schedule and home court. Final margin = ${BL.a.toFixed(2)} × box-score margin + ${BL.b.toFixed(2)} × results-rating gap${BL.h ? ` + ${BL.h.toFixed(1)} home` : ''}. Total points come from the box-score model.</div>
+        <div><b>5. Points</b>Each game's points per 100 possessions are first stripped of part of its shooting luck: the shooting team's 3-point and free-throw percentages in that game are moved halfway toward its season rates, since defenses have little control over whether open shots fall. They are then adjusted for the opponent (every offense, defense and conference solved together, so an opponent's rating already reflects its own schedule). Expected efficiency = offense + opposing defense − D-I average. Possessions = both teams' pace − average pace. Points = ${PM.a.toFixed(1)} + ${PM.b.toFixed(2)} × possessions × efficiency ÷ 100 ± ${PM.hfa.toFixed(1)} home court${PM.alt ? ` (± ${PM.alt.toFixed(1)} more for home teams at altitude)` : ''}, fit on past seasons.</div>
+        ${BL ? `<div><b>6. Blend with real results</b>Each team also has a results rating built on ${RESM[(META.backtest || {}).results_metric] || RESM.margin}, adjusted for schedule and home court. Final margin = ${BL.a.toFixed(2)} × box-score margin + ${BL.b.toFixed(2)} × results-rating gap${BL.h ? ` + ${BL.h.toFixed(1)} home` : ''}${BL.h_alt ? ` + ${BL.h_alt.toFixed(1)} more at altitude` : ''}. Total points come from the box-score model.</div>
         <div><b>7. Win probability</b>The margin is treated as normal around the projection with SD ${BL.sd0.toFixed(1)} × √(1 + ${BL.sd_k.toFixed(2)} ÷ effective games), fit on past results.</div>`
         : `<div><b>6. Win probability</b>The margin is treated as normal around the projection with SD ${PM.sd0.toFixed(1)} × √(1 + ${PM.sd_k.toFixed(2)} ÷ effective games), fit on past results.</div>`}
       </div>
@@ -388,7 +388,7 @@
         ${BL && G.results && kind === 'w' ? (() => {
           const say = v => { const x = r0(v); return x === 0 ? 'even' : (x > 0 ? `${esc(HOME)} by ${x}` : `${esc(AWAY)} by ${-x}`); };
           const rg = G.results[HOME] - G.results[AWAY], bm = p.box.home - p.box.away;
-          return `<div class="blendnote">Blends the <b>box-score</b> model (${say(bm)}) with <b>results</b>, schedule-adjusted (${say(rg)} on a neutral floor): ${BL.a.toFixed(2)} × box score + ${BL.b.toFixed(2)} × results${BL.h && !game.neutral ? ` + ${BL.h.toFixed(1)} home` : ''}.</div>`;
+          return `<div class="blendnote">Blends the <b>box-score</b> model (${say(bm)}) with <b>results</b>, schedule-adjusted (${say(rg)} on a neutral floor): ${BL.a.toFixed(2)} × box score + ${BL.b.toFixed(2)} × results${BL.h && !game.neutral ? ` + ${BL.h.toFixed(1)} home` : ''}${BL.h_alt && !game.neutral && game.alt_home ? ` + ${BL.h_alt.toFixed(1)} altitude` : ''}.</div>`;
         })() : ''}</div>`;
     };
     $('projBlocks').innerHTML = (state.view !== 'season' ? block(pr, 'w') : '') + (state.view !== 'weighted' ? block(eq, 'u') : '');

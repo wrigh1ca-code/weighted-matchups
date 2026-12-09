@@ -59,6 +59,7 @@
     }
     return {
       game: { id: null, custom: true, season: L.season, start: L.asof, home, away, neutral: !!neutral, venue: null,
+        alt_home: (L.alt_teams || []).includes(home),
         home_conf: TH.conference, away_conf: TA.conference, spread_home: null, total: null },
       common_opponents: common,
       form: { [home]: TH.form, [away]: TA.form },

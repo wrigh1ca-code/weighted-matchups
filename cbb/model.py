@@ -24,6 +24,7 @@ home pace + away pace - league pace. Points = a + b * possessions * pts/100 +/- 
 from __future__ import annotations
 
 import math
+import os
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
@@ -57,6 +58,14 @@ SITE_MATCH = {  # (target site, past-game site) -> base factor
 }
 KEY_PLAYERS = 5          # top players by minutes tracked for the roster factor
 NON_D1 = "Non-D1"
+# Home arenas at roughly 4,000 ft or higher: an extra home edge is fit for these (visitors aren't acclimated)
+ALT_TEAMS = frozenset({"Air Force", "Wyoming", "Colorado", "Colorado State", "Northern Colorado", "Denver", "New Mexico",
+                       "Northern Arizona", "Utah", "BYU", "Utah State", "Utah Valley", "Weber State", "Southern Utah",
+                       "Montana State", "Idaho State", "Nevada"})
+# Shooting luck: share of each game's 3P% and FT% deviation from the shooting team's season rate that is removed
+# from points per 100 before ratings are built (defenses barely control opponents' percentages). Tuned in backtest.
+LUCK = float(os.environ.get("CBB_LUCK", 0.0))
+K3, KFT = 150.0, 60.0     # attempts of league-average shooting mixed into each team's season 3P% / FT%
 
 
 @dataclass
@@ -168,15 +177,47 @@ def group_wavg(df: pd.DataFrame, cols: list[str], keys=("team", "side")) -> pd.D
 
 # ---------------------------------------------------------------- schedule-adjusted ratings
 
-OPP_RIDGE = 300.0        # shrinkage of each team's offense/defense toward its conference (possessions)
-OPP_RIDGE_CONF = 100.0   # shrinkage of each conference toward the league (possessions)
+OPP_RIDGE = float(os.environ.get("CBB_OPP_RIDGE", 300.0))        # each team's offense/defense toward its conference (possessions)
+OPP_RIDGE_CONF = float(os.environ.get("CBB_OPP_RIDGE_CONF", 100.0))  # each conference toward the league (possessions)
 
 
 @lru_cache(maxsize=512)
-def opp_ratings(season: int, date_iso: str, lam: float = OPP_RIDGE, lam_conf: float = OPP_RIDGE_CONF) -> dict:
+def shooter_rates(season: int, date_iso: str) -> tuple[dict, dict]:
+    """Each team's season-to-date 3P% and FT% before `date`, shrunk toward the league rate."""
+    u = season_units(season)
+    c = u[(u.date < _ts(date_iso)) & (u.side == "offense")]
+    if c.empty:
+        return {}, {}
+    m3 = (c.three_pct * c.fg3a).fillna(0); mft = (c.ft_pct * c.fta).fillna(0)
+    g = pd.DataFrame({"team": c.team, "m3": m3, "a3": c.fg3a, "mft": mft, "aft": c.fta}).groupby("team").sum()
+    lg3 = g.m3.sum() / g.a3.sum(); lgft = g.mft.sum() / g.aft.sum()
+    p3 = (g.m3 + K3 * lg3) / (g.a3 + K3); pft = (g.mft + KFT * lgft) / (g.aft + KFT)
+    return p3.to_dict(), pft.to_dict()
+
+
+def luck_ppp(rows: pd.DataFrame, season: int, date_iso: str, luck: float | None = None) -> np.ndarray:
+    """Points per 100 with a share `luck` of each game's shooting luck removed: the shooting team's 3P% and FT%
+    in that game are moved toward its season rate. The shooter is the team on offense rows, the opponent on
+    defense rows."""
+    luck = LUCK if luck is None else luck
+    ppp = rows.ppp.to_numpy(float)
+    if luck == 0 or rows.empty:
+        return ppp
+    p3, pft = shooter_rates(season, date_iso)
+    shooter = np.where(rows.side.to_numpy() == "offense", rows.team.to_numpy(), rows.opponent.to_numpy())
+    s3 = np.array([p3.get(t, np.nan) for t in shooter]); sft = np.array([pft.get(t, np.nan) for t in shooter])
+    d3 = np.nan_to_num(3 * rows.fg3a.to_numpy(float) * (s3 - rows.three_pct.to_numpy(float)))
+    dft = np.nan_to_num(rows.fta.to_numpy(float) * (sft - rows.ft_pct.to_numpy(float)))
+    return ppp + luck * 100.0 * (d3 + dft) / rows.poss.to_numpy(float)
+
+
+@lru_cache(maxsize=512)
+def opp_ratings(season: int, date_iso: str, lam: float | None = None, lam_conf: float | None = None) -> dict:
     """Schedule-adjusted points per 100 possessions for every offense and defense, from all games
     before `date`: ppp = league + offense + defense + conference terms + home edge, weighted by
     possessions and shrunk (ridge) toward the conference, and conferences toward the league."""
+    lam = OPP_RIDGE if lam is None else lam
+    lam_conf = OPP_RIDGE_CONF if lam_conf is None else lam_conf
     u = season_units(season)
     d = _ts(date_iso)
     c = u[(u.date < d) & (u.side == "offense") & u.ppp.notna()]
@@ -193,7 +234,7 @@ def opp_ratings(season: int, date_iso: str, lam: float = OPP_RIDGE, lam_conf: fl
     tc = np.array([cx[conf_of(t, season)] for t in teams])
     m = len(confs)
     w = c.poss.to_numpy(float)
-    y = c.ppp.to_numpy(float)
+    y = luck_ppp(c, season, date_iso)
     both = (c.team.isin(d1) & c.opponent.isin(d1)).to_numpy()
     lg = float(np.average(y[both], weights=w[both])) if both.any() else float(np.average(y, weights=w))
     k = 2 * n + 2 * m + 1
@@ -258,9 +299,11 @@ def game_outcome(c: pd.DataFrame, metric: str, cap: float) -> np.ndarray:
 
 @lru_cache(maxsize=512)
 def results_ratings(season: int, date_iso: str, metric: str | None = None, cap: float = RES_CAP,
-                    lam: float = RES_RIDGE, lam_conf: float = RES_RIDGE_CONF) -> dict:
+                    lam: float | None = None, lam_conf: float | None = None) -> dict:
     """{'rating': team -> points better than an average D-I team on a neutral floor, 'hfa'}."""
     metric = metric or RES_METRIC
+    lam = RES_RIDGE if lam is None else lam
+    lam_conf = RES_RIDGE_CONF if lam_conf is None else lam_conf
     _, g = load()
     d = _ts(date_iso)
     c = g[(g.season == season) & (g.date < d) & (g.completed == True) & g.homePoints.notna() & g.awayPoints.notna()]  # noqa: E712
@@ -423,6 +466,7 @@ def unit_ingredients(team: str, side: str, season: int, date: pd.Timestamp, oppo
     rows["opp_level"] = rows.opponent.map(r[other]).fillna(lg - 8.0 if side == "offense" else lg + 8.0)
     rows.loc[~rows.opponent.isin(r[other].index) & ~rows.opp_d1, "opp_level"] = lg + (-12.0 if side == "offense" else 12.0)
     rows["lg"] = lg
+    rows["ppp_l"] = luck_ppp(rows, season, key)
     return rows
 
 
@@ -457,7 +501,7 @@ def unit_profile(rows: pd.DataFrame, p: Params, baseline: pd.Series) -> dict:
     lam = n_eff / (n_eff + p.k)
     final = {m: (lam * out_w[m] + (1 - lam) * baseline[m]) if not (np.isnan(out_w[m]) or pd.isna(baseline[m]))
              else (out_w[m] if not np.isnan(out_w[m]) else baseline[m]) for m in PROFILE_COLS}
-    x_adj = rows["ppp"].to_numpy(float) - p.adj * (rows["opp_level"].to_numpy(float) - rows["lg"].to_numpy(float))
+    x_adj = rows["ppp_l"].to_numpy(float) - p.adj * (rows["opp_level"].to_numpy(float) - rows["lg"].to_numpy(float))
     n_p = rows["poss"].to_numpy(float)
     adj_w = float(np.sum(w * n_p * x_adj) / np.sum(w * n_p))
     ppp_proj = lam * adj_w + (1 - lam) * baseline["ppp_base"]
@@ -503,22 +547,24 @@ class PointsModel:
     hfa: float = 1.6      # half of home-court edge, added to home and removed from away
     sd0: float = 10.5     # margin SD at full confidence
     sd_k: float = 1.0     # sd = sd0 * sqrt(1 + sd_k / n_eff)
+    alt: float = 0.0      # half of the extra edge for a home team at altitude (ALT_TEAMS)
 
-    def points(self, e: float, poss: float, loc: int) -> float:
-        return self.a + self.b * poss * e / 100.0 + self.hfa * loc
+    def points(self, e: float, poss: float, loc: int, alt_loc: int = 0) -> float:
+        return self.a + self.b * poss * e / 100.0 + self.hfa * loc + self.alt * alt_loc
 
 
 @dataclass
 class Blend:
-    """Final margin = a * box-score margin + b * (results rating gap) + h * home (0/1)."""
+    """Final margin = a * box-score margin + b * (results rating gap) + h * home (0/1) + h_alt * home at altitude."""
     a: float = 1.0
     b: float = 0.0
     h: float = 0.0
     sd0: float = 10.5
     sd_k: float = 1.0
+    h_alt: float = 0.0
 
-    def apply(self, ph, pa, loc, rdiff, n_eff):
-        margin = self.a * (ph - pa) + self.b * rdiff + self.h * loc
+    def apply(self, ph, pa, loc, rdiff, n_eff, alt=0):
+        margin = self.a * (ph - pa) + self.b * rdiff + self.h * loc + self.h_alt * alt
         total = ph + pa
         sd = self.sd0 * math.sqrt(1 + self.sd_k / max(n_eff, 0.5))
         wp = 0.5 * (1 + math.erf(margin / sd / math.sqrt(2)))
@@ -542,14 +588,15 @@ def matchup_features(m: Matchup, units: dict, p: Params) -> dict:
 
 def project(m: Matchup, feats: dict, pm: PointsModel, bl: Blend | None = None) -> dict:
     loc = 0 if m.neutral else 1
-    ph = pm.points(feats[m.home]["e"], feats["poss"], loc)
-    pa = pm.points(feats[m.away]["e"], feats["poss"], -loc)
+    alt = int(loc == 1 and m.home in ALT_TEAMS)
+    ph = pm.points(feats[m.home]["e"], feats["poss"], loc, alt)
+    pa = pm.points(feats[m.away]["e"], feats["poss"], -loc, -alt)
     n = min(feats[m.home]["n_eff"], feats[m.away]["n_eff"])
     out = {"pbp_home_pts": ph, "pbp_away_pts": pa, "poss": feats["poss"]}
     if bl is not None:
         rr = results_ratings(m.season, asof_key(m.date))["rating"]
         r_h, r_a = float(rr.get(m.home, 0.0)), float(rr.get(m.away, 0.0))
-        ph, pa, wp, sd = bl.apply(ph, pa, loc, r_h - r_a, n)
+        ph, pa, wp, sd = bl.apply(ph, pa, loc, r_h - r_a, n, alt)
         out.update({"results_home": r_h, "results_away": r_a})
     else:
         sd = pm.sd0 * math.sqrt(1 + pm.sd_k / max(n, 0.5))

@@ -56,6 +56,10 @@ def load_tuned() -> tuple[Params, PointsModel, Blend | None, dict | None]:
         pm = PointsModel(**r.get("site_default", {}).get("points_model", r["points_model"]))
         bl = Blend(**r["blend"]["coef"]) if r.get("blend") else None
         M.RES_METRIC = r.get("results_metric", M.RES_METRIC)
+        st = r.get("settings", {})   # tuned data settings: shooting luck and rating shrinkage
+        M.LUCK = st.get("luck", M.LUCK)
+        M.OPP_RIDGE, M.OPP_RIDGE_CONF = st.get("opp_ridge", M.OPP_RIDGE), st.get("opp_ridge_conf", M.OPP_RIDGE_CONF)
+        M.RES_RIDGE, M.RES_RIDGE_CONF = st.get("res_ridge", M.RES_RIDGE), st.get("res_ridge_conf", M.RES_RIDGE_CONF)
         return Params(**{**r["params"], **a}), pm, bl, r
     return Params(), PointsModel(), None, None
 
@@ -87,7 +91,7 @@ def unit_payload(rows: pd.DataFrame, keys: list[dict], baseline: pd.Series, d1: 
         games.append({
             "gid": int(r.gameId), "date": (r.date - pd.Timedelta(hours=10)).strftime("%m/%d"), "opponent": r.opponent,
             "site": r.site, "pts": r.pts, "opp_pts": r.opp_pts, "dist": r.dist, "days_ago": r.days_ago,
-            "site_base": r.site_base, "played": played, "opp_level": r.opp_level, "lg": r.lg,
+            "site_base": r.site_base, "played": played, "opp_level": r.opp_level, "lg": r.lg, "ppp_l": r.ppp_l,
             "nd1": r.opponent not in d1, "common": r.opponent in common,
             "n": {c: getattr(r, c) for c in COUNTS}, "m": {c: getattr(r, c) for c in PROFILE_COLS},
         })
@@ -114,7 +118,7 @@ def export_game(row, p: Params, pm: PointsModel, bl: Blend | None, results: dict
     common = (opps[m.home] & opps[m.away]) - {m.home, m.away}
     return _clean({
         "game": {"id": int(row.gameId), "season": season, "start": row.date.isoformat(), "home": m.home, "away": m.away,
-                 "neutral": m.neutral, "venue": row.venue if isinstance(row.venue, str) else None,
+                 "neutral": m.neutral, "alt_home": m.home in M.ALT_TEAMS, "venue": row.venue if isinstance(row.venue, str) else None,
                  "city": row.city if isinstance(row.city, str) else None,
                  "home_conf": row.homeConference, "away_conf": row.awayConference,
                  "tournament": row.tournament if isinstance(row.tournament, str) else None,
@@ -177,7 +181,7 @@ def export_teams(season: int, asof: pd.Timestamp, p: Params, pm: PointsModel, bl
         if f.name not in keep:
             f.unlink()
     league = {
-        "season": season, "asof": asof.isoformat(), "teams": index, "vec": vec,
+        "season": season, "asof": asof.isoformat(), "teams": index, "vec": vec, "alt_teams": sorted(M.ALT_TEAMS),
         "sim_weights": [w for _, w in SIM_FEATURES], "site_match": {f"{a}|{b}": v for (a, b), v in SITE_MATCH.items()},
         "refs": _refs_json(percentile_refs(season, asof)), "lg": prof.attrs.get("lg"), "lg_pace": prof.attrs.get("lg_pace"),
         "params": asdict(p), "points_model": asdict(pm), "best_a": best_a(results),
@@ -221,11 +225,11 @@ def export_rankings(season: int, asof: pd.Timestamp, p: Params, pm: PointsModel,
 
 
 def main(argv):
+    p, pm, bl, results = load_tuned()   # first: it sets the tuned data settings used by every rating below
     _, g = load()
     now = pd.Timestamp(argv[0] + "T15:00:00Z") if argv else pd.Timestamp.now("UTC")
     today = pd.Timestamp(asof_key(now))
     season = int(g[g.date <= now + pd.Timedelta(days=1)].season.max())
-    p, pm, bl, results = load_tuned()
     d1 = d1_teams(season)
     day_of = lambda d: pd.Timestamp(asof_key(d))
     window = g[(g.season == season) & g.homeTeam.isin(d1) & g.awayTeam.isin(d1) &

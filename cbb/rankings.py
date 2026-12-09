@@ -30,7 +30,7 @@ def _unit_vs_all(rows: pd.DataFrame, base: pd.Series, p: Params, opp_vecs: np.nd
     sim = np.clip(np.exp(-dist ** 2 / (2 * p.sim_bw ** 2)), 1e-4, 1)
     w = sim ** p.a_opp * other_w                                                                 # games x targets
     n = rows.poss.to_numpy(float)[:, None]
-    x = (rows.ppp - p.adj * (rows.opp_level - rows.lg)).to_numpy(float)[:, None]
+    x = (rows.ppp_l - p.adj * (rows.opp_level - rows.lg)).to_numpy(float)[:, None]
     adj_w = (w * n * x).sum(0) / (w * n).sum(0)
     n_eff = w.sum(0) ** 2 / (w ** 2).sum(0)
     lam = n_eff / (n_eff + p.k)
