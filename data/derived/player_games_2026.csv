@@ -15176,6 +15176,16 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934110,Youngstown State,j.gilbert,J.Gilbert,8,4.5788,8.0,51,rush
 401934110,Youngstown State,l.wyche-el,L.Wyche-El,2,0.6152,2.0,13,rush
 401934110,Youngstown State,t.mills,T.Mills,1,-1.7596,0.0,-6,rush
+401934111,Mercer,b.smith,B.Smith,1,0.3038,1.0,6,rush
+401934111,Mercer,d.caldwell,D.Caldwell,5,-0.1709,2.0,18,rush
+401934111,Mercer,j.king,J.King,1,-0.7078,0.0,0,rush
+401934111,Mercer,j.pickles,J.Pickles,5,3.6167,4.0,43,rush
+401934111,Mercer,z.palode-gary,Z.Palode-Gary,6,-0.0999,2.0,37,rush
+401934111,Montana State,a.jones,A.Jones,16,2.7246,8.0,69,rush
+401934111,Montana State,c.breslin,C.Breslin,1,0.5673,1.0,8,rush
+401934111,Montana State,c.dahlke,C.Dahlke,1,-0.0349,0.0,4,rush
+401934111,Montana State,j.lamson,J.Lamson,4,0.5821,2.0,11,rush
+401934111,Montana State,j.white,J.White,6,0.509,4.0,76,rush
 401856634,Alabama,d.hill,Daniel Hill,1,0.457,0.0,7,target
 401856634,Alabama,d.meadows,Derek Meadows,2,2.62,2.0,37,target
 401856634,Alabama,e.crowell,EJ Crowell,1,0.2196,1.0,13,target
@@ -41984,6 +41994,21 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934110,Youngstown State,j.gilbert,J.Gilbert,2,0.5808,1.0,10,target
 401934110,Youngstown State,l.jenkins,L.Jenkins,1,-0.3123,0.0,0,target
 401934110,Youngstown State,l.wyche-el,L.Wyche-El,10,10.0542,8.0,93,target
+401934111,Mercer,a.gregg,A.Gregg,1,-0.703,0.0,0,target
+401934111,Mercer,b.smith,B.Smith,9,7.2772,4.0,157,target
+401934111,Mercer,e.rasheed,E.Rasheed,4,-0.1828,1.0,18,target
+401934111,Mercer,t.solomon,T.Solomon,6,2.7379,2.0,35,target
+401934111,Mercer,z.lowe,Z.Lowe,1,-0.1106,0.0,0,target
+401934111,Mercer,z.palode-gary,Z.Palode-Gary,1,0.3138,1.0,7,target
+401934111,Montana State,a.jones,A.Jones,1,1.2142,1.0,7,target
+401934111,Montana State,c.curnow,C.Curnow,1,0.4109,1.0,7,target
+401934111,Montana State,c.dahlke,C.Dahlke,2,0.2688,1.0,28,target
+401934111,Montana State,d.steel,D.Steel,5,1.642,2.0,33,target
+401934111,Montana State,j.white,J.White,1,1.1881,1.0,10,target
+401934111,Montana State,j.woods,J.Woods,2,1.9652,1.0,19,target
+401934111,Montana State,msu24,MSU24,1,-0.2368,0.0,0,target
+401934111,Montana State,p.mady,P.Mady,2,0.1656,1.0,10,target
+401934111,Montana State,r.lencioni,R.Lencioni,6,8.1024,5.0,97,target
 401856634,Alabama,k.russell,Keelon Russell,26,7.7663,10.0,215,pass
 401856634,East Carolina,m.griffis,Mitch Griffis,14,0.9233,6.0,157,pass
 401856635,Arkansas,k.jackson,K.Jackson,38,13.3174,23.0,260,pass
@@ -46436,3 +46461,6 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934109,Stephen F. Austin,g.rutherford,G.Rutherford,21,19.6527,17.0,256,pass
 401934110,Tennessee Tech,j.leatherwood,J.Leatherwood,38,25.6015,24.0,339,pass
 401934110,Youngstown State,b.brungard,B.Brungard,27,11.7648,18.0,210,pass
+401934111,Mercer,j.king,J.King,11,-1.4332,3.0,56,pass
+401934111,Mercer,j.pickles,J.Pickles,16,3.5759,5.0,154,pass
+401934111,Montana State,j.lamson,J.Lamson,21,14.7203,13.0,211,pass
