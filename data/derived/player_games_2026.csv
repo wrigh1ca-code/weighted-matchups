@@ -5649,6 +5649,17 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401862843,UAB,r.burton,R.Burton,4,1.1632,2.0,40,rush
 401862843,UAB,r.robinson,R.Robinson II,7,-4.3908,3.0,77,rush
 401862843,UAB,t.mims,T.Mims,1,-1.088,0.0,0,rush
+401862844,Army,b.luter,B.Luter,19,12.3667,12.0,188,rush
+401862844,Army,c.hellums,C.Hellums,10,1.3545,5.0,39,rush
+401862844,Army,g.nwawuihe,G.Nwawuihe,12,2.2192,6.0,55,rush
+401862844,Army,s.howard,S.Howard,2,-1.0156,0.0,2,rush
+401862844,Army,z.mundell,Z.Mundell,1,1.0854,1.0,10,rush
+401862844,Navy,b.woodson,B.Woodson,1,-0.105,0.0,4,rush
+401862844,Navy,c.robinson,C.Robinson,4,-0.1041,2.0,28,rush
+401862844,Navy,j.gutierrez,J.Gutierrez,25,2.8767,13.0,119,rush
+401862844,Navy,j.jones,J.Jones,1,-0.062,1.0,2,rush
+401862844,Navy,m.barrow,M.Barrow,7,-1.018,2.0,25,rush
+401862844,Navy,v.listorti,V.Listorti,1,0.6295,1.0,2,rush
 401864424,Delaware,j.porter,J.Porter,1,0.5599,1.0,7,rush
 401864424,Delaware,j.silver,J.Silver,4,-1.7599,1.0,11,rush
 401864424,Delaware,k.roberts,K.Roberts,5,1.0338,3.0,13,rush
@@ -14971,6 +14982,19 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,North Dakota State,j.williams,J.Williams,1,-0.2162,0.0,3,rush
 401874049,North Dakota State,m.mitchell,M.Mitchell,11,-1.3614,1.0,64,rush
 401874049,North Dakota State,n.hayes,N.Hayes,12,12.044,6.0,95,rush
+401874421,Prairie View A&M,c.bingmon,C.Bingmon,12,-0.4769,3.0,26,rush
+401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,2,-2.1637,0.0,-4,rush
+401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-2.5485,1.0,19,rush
+401874421,Prairie View A&M,k.harris,K.Harris,3,6.2978,2.0,69,rush
+401874421,Prairie View A&M,k.smith,K.Smith,1,0.0974,1.0,5,rush
+401874421,Prairie View A&M,t.carter,T.Carter,8,-0.5196,4.0,41,rush
+401874421,Prairie View A&M,z.turner-knox,Z.Turner-Knox,2,-1.0213,1.0,5,rush
+401874421,South Carolina State,j.kimbrough,J.Kimbrough,1,1.242,1.0,5,rush
+401874421,South Carolina State,j.shaw,J.Shaw,3,1.7854,3.0,9,rush
+401874421,South Carolina State,k.watson,K.Watson,3,3.4373,1.0,24,rush
+401874421,South Carolina State,r.brown,R.Brown,13,1.4646,6.0,56,rush
+401874421,South Carolina State,r.robinson,R.Robinson,2,2.9506,2.0,4,rush
+401874421,South Carolina State,t.smith,T.Smith,5,-0.6851,2.0,20,rush
 401891330,Chicago State,c.lee,C.Lee,1,-0.8015,0.0,-1,rush
 401891330,Chicago State,j.tiberi,J.Tiberi,2,1.1343,1.0,6,rush
 401891330,Chicago State,m.dabney,M.Dabney Jr,3,-0.6281,1.0,11,rush
@@ -15155,7 +15179,7 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934108,Austin Peay,k.perkins,K.Perkins III,2,-0.6014,0.0,5,rush
 401934108,Austin Peay,k.williams,K.Williams,6,5.1708,4.0,95,rush
 401934108,Lamar,a.mccown,A.McCown,12,13.0615,10.0,83,rush
-401934108,Lamar,b.thomas,Blake Thomas,2,1.8755,1.0,13,rush
+401934108,Lamar,b.thomas,B.Thomas,2,1.8755,1.0,13,rush
 401934108,Lamar,c.patterson,C.Patterson,2,-1.4078,0.0,3,rush
 401934108,Lamar,j.uga,J.Uga,19,-4.0264,4.0,51,rush
 401934108,Lamar,l.mcdowell,L.McDowell,5,-2.9227,2.0,7,rush
@@ -15186,6 +15210,34 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934111,Montana State,c.dahlke,C.Dahlke,1,-0.0349,0.0,4,rush
 401934111,Montana State,j.lamson,J.Lamson,4,0.5821,2.0,11,rush
 401934111,Montana State,j.white,J.White,6,0.509,4.0,76,rush
+401934112,South Dakota State,a.gustad,A.Gustad,2,1.767,2.0,3,rush
+401934112,South Dakota State,c.mason,C.Mason,3,-0.7426,0.0,7,rush
+401934112,South Dakota State,j.basinger,J.Basinger,16,4.762,6.0,118,rush
+401934112,South Dakota State,j.johnson,J.Johnson,25,11.4668,14.0,153,rush
+401934112,South Dakota State,j.smith,J.Smith,3,4.6157,3.0,54,rush
+401934112,Youngstown State,a.gardner,A.Gardner,6,0.3456,4.0,30,rush
+401934112,Youngstown State,b.brungard,B.Brungard,14,4.5608,6.0,120,rush
+401934112,Youngstown State,j.gilbert,J.Gilbert,8,3.5169,4.0,49,rush
+401934112,Youngstown State,l.wyche-el,L.Wyche-El,1,1.7256,1.0,11,rush
+401934113,South Dakota,a.modrzewski,A.Modrzewski,4,-1.2835,1.0,7,rush
+401934113,South Dakota,c.fletcher,C.Fletcher,5,7.5147,5.0,48,rush
+401934113,South Dakota,c.rivers,C.Rivers,11,1.6926,5.0,82,rush
+401934113,South Dakota,j.proctor,J.Proctor,2,-0.236,1.0,15,rush
+401934113,South Dakota,k.jones-logan,K.Jones-Logan,9,0.9121,5.0,34,rush
+401934113,South Dakota,r.watkins,R.Watkins,1,-0.1367,0.0,4,rush
+401934113,South Dakota,t.bryant,T.Bryant,1,0.8755,1.0,8,rush
+401934113,Tarleton State,b.green,B.Green,8,-1.1215,2.0,46,rush
+401934113,Tarleton State,k.anderson,K.Anderson,3,2.0114,2.0,30,rush
+401934113,Tarleton State,m.brock,M.Brock,16,4.4138,8.0,61,rush
+401934114,Austin Peay,c.parson,C.Parson,12,7.551,7.0,47,rush
+401934114,Austin Peay,c.richardson,C.Richardson,1,-0.6919,0.0,0,rush
+401934114,Austin Peay,c.simmons,C.Simmons,5,-1.3426,1.0,22,rush
+401934114,Austin Peay,k.williams,K.Williams,2,-0.8827,0.0,7,rush
+401934114,Stephen F. Austin,c.kelley,C.Kelley,1,-3.7014,0.0,1,rush
+401934114,Stephen F. Austin,g.rutherford,G.Rutherford,3,0.3182,1.0,31,rush
+401934114,Stephen F. Austin,j.jenkins,J.Jenkins,15,2.1888,7.0,102,rush
+401934114,Stephen F. Austin,j.jones,J.Jones,7,1.8715,4.0,29,rush
+401934114,Stephen F. Austin,p.alford,P.Alford,5,-0.6043,2.0,20,rush
 401856634,Alabama,d.hill,Daniel Hill,1,0.457,0.0,7,target
 401856634,Alabama,d.meadows,Derek Meadows,2,2.62,2.0,37,target
 401856634,Alabama,e.crowell,EJ Crowell,1,0.2196,1.0,13,target
@@ -25308,6 +25360,16 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401862843,UAB,k.daniels,K.Daniels,3,7.0153,2.0,71,target
 401862843,UAB,s.isacks,S.Isacks,1,0.2924,0.0,7,target
 401862843,UAB,t.mims,T.Mims,8,-7.2011,1.0,12,target
+401862844,Army,a.self,A.Self,1,-0.9085,0.0,0,target
+401862844,Army,b.anderson,B.Anderson,1,2.9367,1.0,34,target
+401862844,Army,n.dolbin,N.Dolbin,1,2.3427,1.0,16,target
+401862844,Army,p.poloskey,P.Poloskey,2,3.7847,2.0,18,target
+401862844,Navy,c.robinson,C.Robinson,3,4.0104,2.0,23,target
+401862844,Navy,c.smith,C.Smith,5,8.4974,3.0,84,target
+401862844,Navy,j.collins,J.Collins,3,-1.9642,0.0,5,target
+401862844,Navy,l.walker,L.Walker,1,0.6477,1.0,9,target
+401862844,Navy,m.barlow,M.Barlow,3,1.3985,1.0,6,target
+401862844,Navy,m.barrow,M.Barrow,3,3.8953,2.0,26,target
 401864424,Delaware,b.graves,B.Graves,4,3.2073,3.0,59,target
 401864424,Delaware,d.lewis,D.Lewis,4,4.7034,3.0,46,target
 401864424,Delaware,d.lofton,D.Lofton,4,4.5723,3.0,64,target
@@ -41622,6 +41684,24 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,North Dakota State,m.collins,M.Collins,11,8.6146,6.0,158,target
 401874049,North Dakota State,m.mitchell,M.Mitchell,2,-0.9324,0.0,4,target
 401874049,North Dakota State,r.kessel,R.Kessel,4,-0.034,1.0,14,target
+401874421,Prairie View A&M,b.finney,B.Finney,1,1.0272,1.0,12,target
+401874421,Prairie View A&M,c.bingmon,C.Bingmon,4,5.0852,1.0,58,target
+401874421,Prairie View A&M,c.fitzgerald,C.Fitzgerald,5,-1.9488,1.0,5,target
+401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,5,15.9626,4.0,135,target
+401874421,Prairie View A&M,e.john,E.John,1,-0.0371,0.0,4,target
+401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,1,-0.224,0.0,0,target
+401874421,Prairie View A&M,r.ojo,R.Ojo,7,7.5952,4.0,103,target
+401874421,Prairie View A&M,t.jones,T.Jones,2,1.7825,1.0,31,target
+401874421,South Carolina State,d.maultsby,D.Maultsby,6,5.9814,3.0,110,target
+401874421,South Carolina State,k.fields,K.Fields,1,-0.3013,0.0,3,target
+401874421,South Carolina State,m.brightwell,M.Brightwell,4,3.6656,3.0,37,target
+401874421,South Carolina State,m.collins,M.Collins,3,3.7956,3.0,41,target
+401874421,South Carolina State,m.jones,M.Jones,3,-1.0137,0.0,9,target
+401874421,South Carolina State,n.brown,N.Brown,3,-0.2813,1.0,13,target
+401874421,South Carolina State,r.brown,R.Brown,4,-3.4445,0.0,-1,target
+401874421,South Carolina State,s.burgess,S.Burgess,3,3.4858,2.0,44,target
+401874421,South Carolina State,t.hillman,T.Hillman,6,-3.0545,0.0,14,target
+401874421,South Carolina State,t.smith,T.Smith,2,-0.7664,0.0,2,target
 401891330,Chicago State,a.powell,A.Powell,1,-0.8515,0.0,0,target
 401891330,Chicago State,a.winston,A.Winston Jr.,1,-0.1253,0.0,0,target
 401891330,Chicago State,c.lee,C.Lee,2,-0.6146,0.0,-1,target
@@ -41951,7 +42031,7 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934107,Weber State,t.kjar,T.Kjar,10,-3.0255,4.0,47,target
 401934108,Austin Peay,b.marshall,Ben Marshall,1,2.0679,1.0,2,target
 401934108,Austin Peay,c.fitzgerald,C.Fitzgerald,1,0.6476,1.0,19,target
-401934108,Austin Peay,c.simmons,Courtland Simmons,3,3.7093,2.0,10,target
+401934108,Austin Peay,c.simmons,C.Simmons,3,3.7093,2.0,10,target
 401934108,Austin Peay,d.harper,D.Harper,2,-0.213,1.0,7,target
 401934108,Austin Peay,j.head,J.Head,2,-0.6193,0.0,4,target
 401934108,Austin Peay,j.robinson,J.Robinson,4,2.4768,2.0,58,target
@@ -42009,6 +42089,61 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934111,Montana State,msu24,MSU24,1,-0.2368,0.0,0,target
 401934111,Montana State,p.mady,P.Mady,2,0.1656,1.0,10,target
 401934111,Montana State,r.lencioni,R.Lencioni,6,8.1024,5.0,97,target
+401934112,South Dakota State,a.gustad,A.Gustad,2,1.4975,2.0,22,target
+401934112,South Dakota State,b.delahoyde,B.Delahoyde,3,0.6078,2.0,24,target
+401934112,South Dakota State,c.blair,C.Blair,2,-0.4674,0.0,8,target
+401934112,South Dakota State,c.kuntz,C.Kuntz,1,0.4848,1.0,11,target
+401934112,South Dakota State,g.gannon,G.Gannon,1,0.0623,0.0,5,target
+401934112,South Dakota State,g.goering,G.Goering,2,-1.3786,0.0,0,target
+401934112,South Dakota State,j.smith,J.Smith,6,0.6845,2.0,19,target
+401934112,South Dakota State,l.dulaney,L.Dulaney,1,0.1666,1.0,6,target
+401934112,South Dakota State,l.o'groske,L.O'Groske,5,-1.4127,2.0,19,target
+401934112,Youngstown State,a.bray,A.Bray,2,0.1595,1.0,24,target
+401934112,Youngstown State,a.gardner,A.Gardner,1,-0.1268,0.0,4,target
+401934112,Youngstown State,b.hunt,B.Hunt,3,-1.5642,0.0,3,target
+401934112,Youngstown State,d.williams,D.Williams,4,-2.4466,0.0,0,target
+401934112,Youngstown State,f.walters,F.Walters,3,0.9533,2.0,44,target
+401934112,Youngstown State,j.gilbert,J.Gilbert,3,1.1471,2.0,21,target
+401934112,Youngstown State,l.wyche-el,L.Wyche-El,9,7.1868,6.0,116,target
+401934112,Youngstown State,m.welter,M.Welter,1,2.0547,1.0,19,target
+401934113,South Dakota,b.cohoon,B.Cohoon,1,-0.0951,0.0,0,target
+401934113,South Dakota,b.white,B.White,10,3.2007,4.0,69,target
+401934113,South Dakota,c.fletcher,C.Fletcher,2,0.089,1.0,10,target
+401934113,South Dakota,c.herrin,C.Herrin,2,-0.2741,0.0,5,target
+401934113,South Dakota,c.rivers,C.Rivers,3,-1.075,1.0,4,target
+401934113,South Dakota,j.miller,J.Miller,5,5.6395,4.0,47,target
+401934113,South Dakota,k.jones-logan,K.Jones-Logan,2,-0.1695,1.0,10,target
+401934113,South Dakota,r.watkins,R.Watkins,2,0.8853,0.0,13,target
+401934113,South Dakota,t.boze,T.Boze,5,2.2283,2.0,38,target
+401934113,South Dakota,t.bryant,T.Bryant,2,4.3463,2.0,35,target
+401934113,Tarleton State,b.fleming,B.Fleming,8,8.4256,5.0,134,target
+401934113,Tarleton State,b.green,B.Green,1,2.6071,1.0,7,target
+401934113,Tarleton State,b.parker,B.Parker,3,-0.6228,1.0,9,target
+401934113,Tarleton State,d.joiner,D.Joiner,2,2.8778,2.0,25,target
+401934113,Tarleton State,k.essler,K.Essler,2,1.2553,1.0,19,target
+401934113,Tarleton State,m.brock,M.Brock,1,-2.5322,0.0,-7,target
+401934113,Tarleton State,m.hodge,M.Hodge,4,0.69,2.0,16,target
+401934113,Tarleton State,m.willis,M.Willis,12,-1.7138,4.0,63,target
+401934113,Tarleton State,t.schmidt,T.Schmidt,11,4.5492,4.0,68,target
+401934113,Tarleton State,usd35,USD35,1,-0.9978,0.0,0,target
+401934114,Austin Peay,c.parson,C.Parson,1,1.5921,1.0,11,target
+401934114,Austin Peay,c.richardson,C.Richardson,1,0.9508,1.0,16,target
+401934114,Austin Peay,c.simmons,C.Simmons,3,-1.6428,0.0,2,target
+401934114,Austin Peay,d.harper,D.Harper,1,1.4624,1.0,25,target
+401934114,Austin Peay,i.groves,I.Groves,1,1.8011,1.0,20,target
+401934114,Austin Peay,j.head,J.Head,3,2.4812,2.0,20,target
+401934114,Austin Peay,j.robinson,J.Robinson,9,-3.0685,1.0,22,target
+401934114,Austin Peay,k.williams,K.Williams,3,0.5022,1.0,16,target
+401934114,Austin Peay,m.sims,M.Sims,10,0.5193,3.0,51,target
+401934114,Austin Peay,x.webber,X.Webber,1,-0.0622,0.0,4,target
+401934114,Stephen F. Austin,b.mortimer,B.Mortimer,6,4.7245,4.0,79,target
+401934114,Stephen F. Austin,c.kelley,C.Kelley,1,0.5703,0.0,9,target
+401934114,Stephen F. Austin,c.wayland,C.Wayland,12,12.7721,8.0,157,target
+401934114,Stephen F. Austin,d.bohler,D.Bohler,6,4.3024,4.0,39,target
+401934114,Stephen F. Austin,j.jenkins,J.Jenkins,1,-0.1287,0.0,1,target
+401934114,Stephen F. Austin,k.harris,K.Harris,4,-0.257,2.0,14,target
+401934114,Stephen F. Austin,r.ellefson,R.Ellefson,1,-0.707,0.0,0,target
+401934114,Stephen F. Austin,s.sarratt,S.Sarratt,1,0.4104,1.0,7,target
 401856634,Alabama,k.russell,Keelon Russell,26,7.7663,10.0,215,pass
 401856634,East Carolina,m.griffis,Mitch Griffis,14,0.9233,6.0,157,pass
 401856635,Arkansas,k.jackson,K.Jackson,38,13.3174,23.0,260,pass
@@ -43615,6 +43750,9 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401862842,Navy,j.gutierrez,J.Gutierrez,12,2.8829,5.0,89,pass
 401862843,North Texas,j.tyre,J.Tyre,10,5.8573,7.0,122,pass
 401862843,UAB,r.burton,R.Burton,21,-2.6037,6.0,98,pass
+401862844,Army,b.luter,B.Luter,2,1.1805,1.0,11,pass
+401862844,Army,c.hellums,C.Hellums,4,6.0063,3.0,55,pass
+401862844,Navy,j.gutierrez,J.Gutierrez,21,12.9123,10.0,173,pass
 401864424,Delaware,n.minicucci,N.Minicucci,29,17.6639,17.0,294,pass
 401864424,Merrimack,a.hairston,A.Hairston,22,0.8949,6.0,68,pass
 401864424,Merrimack,c.meehan,C.Meehan,2,-0.2067,0.0,0,pass
@@ -46398,6 +46536,8 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,New Mexico,b.george,B.George,1,0.0807,1.0,8,pass
 401874049,New Mexico,l.moga,L.Moga,45,4.0221,17.0,228,pass
 401874049,North Dakota State,n.hayes,N.Hayes,39,-9.6221,9.0,198,pass
+401874421,Prairie View A&M,t.carter,T.Carter,31,25.4473,12.0,343,pass
+401874421,South Carolina State,k.watson,K.Watson,42,-13.6759,13.0,269,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
 401891330,Southern Utah,j.stevens,J.Stevens,2,3.6471,2.0,27,pass
 401891330,Southern Utah,w.burns,W.Burns,10,4.8377,5.0,91,pass
@@ -46464,3 +46604,11 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934111,Mercer,j.king,J.King,11,-1.4332,3.0,56,pass
 401934111,Mercer,j.pickles,J.Pickles,16,3.5759,5.0,154,pass
 401934111,Montana State,j.lamson,J.Lamson,21,14.7203,13.0,211,pass
+401934112,South Dakota State,c.mason,C.Mason,23,0.2448,10.0,114,pass
+401934112,Youngstown State,b.brungard,B.Brungard,27,0.8507,13.0,236,pass
+401934112,Youngstown State,l.wyche-el,L.Wyche-El,1,-1.0412,0.0,0,pass
+401934113,South Dakota,a.modrzewski,A.Modrzewski,37,9.7347,15.0,224,pass
+401934113,Tarleton State,k.anderson,K.Anderson,48,7.3402,20.0,329,pass
+401934114,Austin Peay,c.parson,C.Parson,35,-1.4278,10.0,161,pass
+401934114,Austin Peay,m.sims,M.Sims,1,1.5921,1.0,11,pass
+401934114,Stephen F. Austin,g.rutherford,G.Rutherford,34,13.3014,20.0,327,pass
