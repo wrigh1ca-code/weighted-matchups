@@ -1,7 +1,7 @@
 """Export JSON for the basketball site (site/cbb/).
 
 Writes to site/cbb/data/:
-  slate.json             today's and tomorrow's D-I vs D-I games (US days) with projections
+  slate.json             D-I vs D-I games from yesterday through the next five days (US days) with projections
   games/<gameId>.json    everything the matchup page needs to reweight live
   league.json, teams/    for build-a-matchup (any two D-I teams)
   rankings.json          every D-I team vs every other on a neutral floor
@@ -29,6 +29,7 @@ from cbb.model import (COUNT_COL, LABELS, METRICS, PROFILE_COLS, SIM_FEATURES, S
 ROOT = Path(__file__).resolve().parents[1]
 SITE_DATA = ROOT / "site" / "cbb" / "data"
 RESULTS = ROOT / "data" / "cbb" / "backtest.json"
+DAYS_AHEAD = 5   # days of upcoming games on the front page, today included
 COUNTS = ["poss", "fga", "fg2a", "fg3a", "fta", "orb_ch", "minutes"]
 
 
@@ -228,12 +229,17 @@ def main(argv):
     p, pm, bl, results = load_tuned()   # first: it sets the tuned data settings used by every rating below
     _, g = load()
     now = pd.Timestamp(argv[0] + "T15:00:00Z") if argv else pd.Timestamp.now("UTC")
-    today = pd.Timestamp(asof_key(now))
+    # "Today" is the calendar date in US Eastern time, so a run just after midnight (Mountain) already
+    # treats the new day as today and includes last night's games in every profile. As in asof_key,
+    # each US day's games run from 10:00 UTC to 10:00 UTC the next day.
+    today = pd.Timestamp(now.tz_convert("America/New_York").strftime("%Y-%m-%d") + "T10:00:00Z")
     season = int(g[g.date <= now + pd.Timedelta(days=1)].season.max())
     d1 = d1_teams(season)
     day_of = lambda d: pd.Timestamp(asof_key(d))
+    # Yesterday (final scores), today and the next four days
     window = g[(g.season == season) & g.homeTeam.isin(d1) & g.awayTeam.isin(d1) &
-               (g.date >= today) & (g.date < today + pd.Timedelta(days=2)) & ~g.status.isin(["cancelled", "postponed"])]
+               (g.date >= today - pd.Timedelta(days=1)) & (g.date < today + pd.Timedelta(days=DAYS_AHEAD)) &
+               ~g.status.isin(["cancelled", "postponed"])]
     window = window.sort_values("date")
     (SITE_DATA / "games").mkdir(parents=True, exist_ok=True)
     index = []
@@ -260,7 +266,7 @@ def main(argv):
     for f in (SITE_DATA / "games").glob("*.json"):
         if f.name not in keep:
             f.unlink()
-    print(f"exported {len(index)} games for {today:%Y-%m-%d} and the next day")
+    print(f"exported {len(index)} games: yesterday, {today:%Y-%m-%d} and the next {DAYS_AHEAD - 1} days")
     export_teams(season, today, p, pm, bl, results)
     export_colors(season)
     export_rankings(season, today, p, pm, bl)

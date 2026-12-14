@@ -14,7 +14,7 @@
     ]);
   } catch (e) {
     document.getElementById('app').innerHTML = `<div class="topbar"><a class="brand" href="./">Weighted <span>Matchups</span> <span class="sport">Hoops</span></a></div>
-      <div class="note">Couldn't load this matchup${CUSTOM ? ' (check the team names)' : ' (it may have dropped off today’s slate)'}. <a href="build.html">Build a matchup</a> or go back to <a href="./">today's games</a>.</div>`;
+      <div class="note">Couldn't load this matchup${CUSTOM ? ' (check the team names)' : ' (it may have dropped off the schedule)'}. <a href="build.html">Build a matchup</a> or go back to <a href="./">the games list</a>.</div>`;
     return;
   }
   if (CUSTOM) HM.remember(G.game);

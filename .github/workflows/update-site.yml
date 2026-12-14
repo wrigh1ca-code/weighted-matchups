@@ -2,7 +2,7 @@ name: Update data and deploy site
 
 on:
   schedule:
-    - cron: "17 13 * * *"     # daily, ~6:17 AM Mountain: new results, lines and forecasts
+    - cron: "1 7 * * *"       # daily, 12:01 AM Mountain (07:01 UTC; 1:01 AM during daylight time): new results, lines and forecasts
   workflow_dispatch:
   push:
     branches: [main]

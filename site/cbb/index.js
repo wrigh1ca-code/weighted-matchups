@@ -6,14 +6,16 @@
   const list = document.getElementById('list'), q = document.getElementById('q');
   const params = new URLSearchParams(location.search);
 
-  // Day tabs: today and tomorrow (US days, as exported)
+  // Day tabs: yesterday (finals), today and the next few days (US days, as exported)
   const days = [...new Set(data.games.map(g => g.day))].sort();
+  const offset = d => Math.round((new Date(d + 'T12:00:00Z') - new Date(meta.today + 'T12:00:00Z')) / 864e5);
   const dayLabel = d => {
     const dt = new Date(d + 'T12:00:00');
-    const rel = d === meta.today ? 'Today' : (days.indexOf(d) === days.indexOf(meta.today) + 1 ? 'Tomorrow' : '');
+    const rel = { '-1': 'Yesterday', 0: 'Today', 1: 'Tomorrow' }[offset(d)] || '';
     return `${rel ? rel + ' · ' : ''}${dt.toLocaleDateString([], { weekday: 'short', month: 'short', day: 'numeric' })}`;
   };
-  let day = days.includes(params.get('day')) ? params.get('day') : (days.find(d => data.games.some(g => g.day === d && !g.final)) || days[0]);
+  let day = days.includes(params.get('day')) ? params.get('day')
+    : (days.find(d => offset(d) >= 0 && data.games.some(g => g.day === d && !g.final)) || days.find(d => offset(d) >= 0) || days[0]);
 
   const SHORT = { 'Atlantic 10': 'A-10', 'Mountain West': 'MWC', 'West Coast': 'WCC', 'Missouri Valley': 'MVC', 'Conference USA': 'C-USA', 'Mid-American': 'MAC', 'American Athletic': 'American' };
   const POWER = ['ACC', 'Big 12', 'Big East', 'Big Ten', 'SEC'];
