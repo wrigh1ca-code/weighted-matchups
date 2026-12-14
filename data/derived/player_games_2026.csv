@@ -25368,7 +25368,7 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401862844,Navy,c.smith,C.Smith,5,8.4974,3.0,84,target
 401862844,Navy,j.collins,J.Collins,3,-1.9642,0.0,5,target
 401862844,Navy,l.walker,L.Walker,1,0.6477,1.0,9,target
-401862844,Navy,m.barlow,M.Barlow,3,1.3985,1.0,6,target
+401862844,Navy,m.barlow,M.Barlow,4,2.7579,2.0,26,target
 401862844,Navy,m.barrow,M.Barrow,3,3.8953,2.0,26,target
 401864424,Delaware,b.graves,B.Graves,4,3.2073,3.0,59,target
 401864424,Delaware,d.lewis,D.Lewis,4,4.7034,3.0,46,target
@@ -42103,8 +42103,8 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934112,Youngstown State,b.hunt,B.Hunt,3,-1.5642,0.0,3,target
 401934112,Youngstown State,d.williams,D.Williams,4,-2.4466,0.0,0,target
 401934112,Youngstown State,f.walters,F.Walters,3,0.9533,2.0,44,target
-401934112,Youngstown State,j.gilbert,J.Gilbert,3,1.1471,2.0,21,target
-401934112,Youngstown State,l.wyche-el,L.Wyche-El,9,7.1868,6.0,116,target
+401934112,Youngstown State,j.gilbert,J.Gilbert,4,2.072,3.0,26,target
+401934112,Youngstown State,l.wyche-el,L.Wyche-El,10,6.4039,6.0,116,target
 401934112,Youngstown State,m.welter,M.Welter,1,2.0547,1.0,19,target
 401934113,South Dakota,b.cohoon,B.Cohoon,1,-0.0951,0.0,0,target
 401934113,South Dakota,b.white,B.White,10,3.2007,4.0,69,target
@@ -42116,25 +42116,23 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934113,South Dakota,r.watkins,R.Watkins,2,0.8853,0.0,13,target
 401934113,South Dakota,t.boze,T.Boze,5,2.2283,2.0,38,target
 401934113,South Dakota,t.bryant,T.Bryant,2,4.3463,2.0,35,target
-401934113,Tarleton State,b.fleming,B.Fleming,8,8.4256,5.0,134,target
-401934113,Tarleton State,b.green,B.Green,1,2.6071,1.0,7,target
+401934113,Tarleton State,b.fleming,B.Fleming,7,4.1642,4.0,83,target
+401934113,Tarleton State,b.green,Bryce Green,1,2.6071,1.0,7,target
 401934113,Tarleton State,b.parker,B.Parker,3,-0.6228,1.0,9,target
 401934113,Tarleton State,d.joiner,D.Joiner,2,2.8778,2.0,25,target
 401934113,Tarleton State,k.essler,K.Essler,2,1.2553,1.0,19,target
 401934113,Tarleton State,m.brock,M.Brock,1,-2.5322,0.0,-7,target
 401934113,Tarleton State,m.hodge,M.Hodge,4,0.69,2.0,16,target
 401934113,Tarleton State,m.willis,M.Willis,12,-1.7138,4.0,63,target
-401934113,Tarleton State,t.schmidt,T.Schmidt,11,4.5492,4.0,68,target
+401934113,Tarleton State,t.schmidt,T.Schmidt,10,1.3969,3.0,43,target
 401934113,Tarleton State,usd35,USD35,1,-0.9978,0.0,0,target
 401934114,Austin Peay,c.parson,C.Parson,1,1.5921,1.0,11,target
 401934114,Austin Peay,c.richardson,C.Richardson,1,0.9508,1.0,16,target
 401934114,Austin Peay,c.simmons,C.Simmons,3,-1.6428,0.0,2,target
-401934114,Austin Peay,d.harper,D.Harper,1,1.4624,1.0,25,target
-401934114,Austin Peay,i.groves,I.Groves,1,1.8011,1.0,20,target
 401934114,Austin Peay,j.head,J.Head,3,2.4812,2.0,20,target
 401934114,Austin Peay,j.robinson,J.Robinson,9,-3.0685,1.0,22,target
 401934114,Austin Peay,k.williams,K.Williams,3,0.5022,1.0,16,target
-401934114,Austin Peay,m.sims,M.Sims,10,0.5193,3.0,51,target
+401934114,Austin Peay,m.sims,M.Sims,12,3.7828,5.0,96,target
 401934114,Austin Peay,x.webber,X.Webber,1,-0.0622,0.0,4,target
 401934114,Stephen F. Austin,b.mortimer,B.Mortimer,6,4.7245,4.0,79,target
 401934114,Stephen F. Austin,c.kelley,C.Kelley,1,0.5703,0.0,9,target
@@ -43750,8 +43748,8 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401862842,Navy,j.gutierrez,J.Gutierrez,12,2.8829,5.0,89,pass
 401862843,North Texas,j.tyre,J.Tyre,10,5.8573,7.0,122,pass
 401862843,UAB,r.burton,R.Burton,21,-2.6037,6.0,98,pass
-401862844,Army,b.luter,B.Luter,2,1.1805,1.0,11,pass
-401862844,Army,c.hellums,C.Hellums,4,6.0063,3.0,55,pass
+401862844,Army,b.luter,B.Luter,1,-0.9085,0.0,0,pass
+401862844,Army,c.hellums,C.Hellums,5,8.0952,4.0,66,pass
 401862844,Navy,j.gutierrez,J.Gutierrez,21,12.9123,10.0,173,pass
 401864424,Delaware,n.minicucci,N.Minicucci,29,17.6639,17.0,294,pass
 401864424,Merrimack,a.hairston,A.Hairston,22,0.8949,6.0,68,pass
@@ -46605,7 +46603,7 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934111,Mercer,j.pickles,J.Pickles,16,3.5759,5.0,154,pass
 401934111,Montana State,j.lamson,J.Lamson,21,14.7203,13.0,211,pass
 401934112,South Dakota State,c.mason,C.Mason,23,0.2448,10.0,114,pass
-401934112,Youngstown State,b.brungard,B.Brungard,27,0.8507,13.0,236,pass
+401934112,Youngstown State,b.brungard,B.Brungard,28,0.0679,13.0,236,pass
 401934112,Youngstown State,l.wyche-el,L.Wyche-El,1,-1.0412,0.0,0,pass
 401934113,South Dakota,a.modrzewski,A.Modrzewski,37,9.7347,15.0,224,pass
 401934113,Tarleton State,k.anderson,K.Anderson,48,7.3402,20.0,329,pass

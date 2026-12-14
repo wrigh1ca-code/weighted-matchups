@@ -99,7 +99,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401856753,-6.506,0.3211,-28.0,164,1.0,South Carolina,Georgia
 401856754,0.895,0.555,14.0,222,1.0,Tennessee,LSU
 401856755,23.435,0.9048,42.0,163,1.0,Texas,Arkansas
-401856756,-6.65,0.2382,-10.0,175,1.0,Texas A&M,Texas
+401856756,-6.65,0.2381,-10.0,175,1.0,Texas A&M,Texas
 401856757,-5.206,0.3246,-7.0,194,1.0,Alabama,Auburn
 401856758,-7.281,0.2506,-15.0,199,1.0,Arkansas,LSU
 401856759,-7.071,0.2424,-16.0,170,1.0,Florida State,Florida
@@ -276,7 +276,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401858245,3.094,0.5695,-2.0,184,1.0,Virginia Tech,Pittsburgh
 401858246,4.841,0.6897,9.0,179,1.0,SMU,Boston College
 401858247,6.009,0.7068,8.0,201,0.998,UNLV,California
-401858248,5.094,0.7057,3.0,180,1.0,NC State,Louisville
+401858248,5.094,0.7058,3.0,180,1.0,NC State,Louisville
 401858249,-12.758,0.1353,-28.0,184,0.998,Clemson,Miami
 401858250,-8.276,0.2245,-11.0,158,1.0,North Carolina,Notre Dame
 401858251,24.334,0.8919,54.0,190,1.0,Wake Forest,Stanford
@@ -596,7 +596,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401862817,14.426,0.8524,31.0,197,0.999,Florida Atlantic,UTSA
 401862818,-1.124,0.4752,3.0,179,1.0,East Carolina,South Florida
 401862819,1.021,0.5447,11.0,179,1.0,UAB,Charlotte
-401862820,13.475,0.8717,7.0,171,0.999,Navy,Temple
+401862820,13.475,0.8718,7.0,171,0.999,Navy,Temple
 401862821,10.578,0.7702,29.0,178,1.0,North Texas,Rice
 401862822,-27.045,0.1181,-50.0,179,1.0,Tulane,Tulsa
 401862823,-4.023,0.3273,-3.0,142,0.999,Army,Air Force
@@ -620,7 +620,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401862841,-6.676,0.2737,-18.0,155,1.0,Rice,Army
 401862842,0.643,0.4916,-2.0,151,1.0,Charlotte,Navy
 401862843,9.243,0.7561,15.0,174,1.0,North Texas,UAB
-401862844,0.527,0.5278,3.0,143,1.0,Army,Navy
+401862844,0.549,0.5286,3.0,143,1.0,Army,Navy
 401864424,19.339,0.8484,35.0,174,0.999,Delaware,Merrimack
 401864425,30.568,0.9181,47.0,179,1.0,Kennesaw State,West Georgia
 401864432,18.902,0.8909,35.0,176,1.0,Nevada,Western Kentucky
@@ -642,7 +642,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401864509,0.039,0.483,-3.0,176,1.0,Nevada,Air Force
 401864510,6.621,0.7381,17.0,169,1.0,Wyoming,Hawai'i
 401864511,10.916,0.8047,21.0,167,0.997,Georgia State,Northern Illinois
-401864512,-9.691,0.2699,-28.0,158,1.0,Akron,UNLV
+401864512,-9.691,0.2698,-28.0,158,1.0,Akron,UNLV
 401864513,-4.886,0.3167,-4.0,189,1.0,Hawai'i,San José State
 401864514,21.836,0.8607,54.0,153,1.0,New Mexico,UTEP
 401864515,15.337,0.8771,28.0,166,1.0,North Dakota State,Wyoming
@@ -676,7 +676,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401864543,13.844,0.8492,6.0,177,1.0,North Dakota State,Northern Illinois
 401864544,-3.451,0.3472,-2.0,190,1.0,San José State,UNLV
 401864545,25.078,0.8925,49.0,154,1.0,Air Force,UTEP
-401864546,6.444,0.7071,23.0,163,1.0,New Mexico,Air Force
+401864546,6.444,0.7072,23.0,163,1.0,New Mexico,Air Force
 401864547,-1.556,0.4528,3.0,178,1.0,Hawai'i,Sacramento State
 401864548,8.039,0.7526,20.0,154,1.0,UNLV,Nevada
 401864549,-9.859,0.1802,-7.0,216,1.0,San José State,North Dakota State
@@ -725,7 +725,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401866439,14.458,0.872,31.0,170,1.0,Western Michigan,Kent State
 401866440,-3.975,0.3188,-1.0,174,1.0,Massachusetts,Miami (OH)
 401866441,-2.788,0.388,-1.0,146,1.0,Bowling Green,Ball State
-401866442,-2.066,0.4223,7.0,191,1.0,Buffalo,Massachusetts
+401866442,-2.066,0.4222,7.0,191,1.0,Buffalo,Massachusetts
 401866443,-10.599,0.1816,-7.0,175,1.0,Central Michigan,Western Michigan
 401866444,-16.274,0.1134,-20.0,201,1.0,Eastern Michigan,Toledo
 401866445,-22.382,0.1234,-41.0,158,1.0,Sacramento State,Ohio
@@ -762,7 +762,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401866476,0.309,0.5333,-1.0,187,1.0,Central Michigan,Miami (OH)
 401866477,-1.888,0.4316,-4.0,166,0.999,Miami (OH),Bowling Green
 401866478,7.573,0.7092,20.0,167,0.998,Miami (OH),Akron
-401866532,-4.902,0.3236,-3.0,165,1.0,Towson,Maine
+401866532,-4.902,0.3235,-3.0,165,1.0,Towson,Maine
 401866613,21.138,0.8433,45.0,191,1.0,Hampton,Virginia Lynchburg
 401866614,16.742,0.8752,35.0,181,0.969,Elon,Glenville State
 401866615,7.097,0.7283,7.0,211,1.0,Delaware State,Stony Brook
@@ -770,7 +770,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401866617,-11.397,0.2065,-27.0,178,1.0,Merrimack,Rhode Island
 401866618,2.02,0.5767,-10.0,153,1.0,North Carolina A&T,Morgan State
 401866619,-5.812,0.2956,-18.0,170,1.0,Stonehill,Bryant
-401866620,-3.689,0.3569,-12.0,194,1.0,East Tennessee State,Campbell
+401866620,-3.689,0.3568,-12.0,194,1.0,East Tennessee State,Campbell
 401866621,12.459,0.8227,24.0,181,1.0,Tennessee Tech,Monmouth
 401866622,-6.581,0.3065,4.0,194,0.998,Stony Brook,Lindenwood
 401866623,27.188,0.8825,49.0,168,0.998,Georgia State,North Carolina A&T
@@ -797,7 +797,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401866645,-8.397,0.315,-24.0,186,1.0,Hampton,Campbell
 401866646,11.202,0.7726,22.0,154,1.0,Princeton,UAlbany
 401866647,-1.127,0.4625,-3.0,205,1.0,Dartmouth,Monmouth
-401866648,-5.708,0.2908,-15.0,184,1.0,Fordham,Stony Brook
+401866648,-5.708,0.2907,-15.0,184,1.0,Fordham,Stony Brook
 401866649,5.742,0.6992,5.0,172,1.0,Delaware State,Towson
 401866650,6.257,0.7406,7.0,185,1.0,New Hampshire,Elon
 401866651,0.631,0.5159,1.0,181,1.0,Monmouth,Towson
@@ -903,7 +903,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401867850,4.848,0.6852,7.0,191,1.0,Illinois State,Indiana State
 401867851,7.727,0.7541,21.0,170,1.0,Illinois State,Murray State
 401867852,17.241,0.8611,28.0,188,1.0,North Dakota,Illinois State
-401867853,2.511,0.6076,-1.0,177,1.0,Youngstown State,Illinois State
+401867853,2.511,0.6077,-1.0,177,1.0,Youngstown State,Illinois State
 401867854,-0.564,0.4695,-7.0,175,1.0,Illinois State,South Dakota
 401867855,-2.981,0.3843,-2.0,178,1.0,Indiana State,Southeast Missouri State
 401867856,-12.188,0.1712,-7.0,201,1.0,Eastern Illinois,Indiana State
@@ -912,11 +912,11 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401867859,21.225,0.904,30.0,169,1.0,South Dakota,Indiana State
 401867860,-17.08,0.1623,-33.0,179,1.0,Indiana State,Youngstown State
 401867861,5.985,0.7008,22.0,190,1.0,Northern Iowa,Indiana State
-401867862,-11.624,0.1914,-17.0,185,1.0,Indiana State,Southern Illinois
+401867862,-11.624,0.1913,-17.0,185,1.0,Indiana State,Southern Illinois
 401867863,-11.143,0.2083,-30.0,176,1.0,Indiana State,Murray State
 401867864,22.501,0.9408,39.0,196,1.0,South Dakota State,Indiana State
 401867865,-3.576,0.363,-14.0,173,1.0,Murray State,Eastern Illinois
-401867866,13.142,0.8459,24.0,128,0.998,Middle Tennessee,Murray State
+401867866,13.142,0.846,24.0,128,0.998,Middle Tennessee,Murray State
 401867867,5.092,0.7121,9.0,175,1.0,Murray State,Valparaiso
 401867868,-18.009,0.2094,-40.0,164,1.0,Murray State,Southern Illinois
 401867869,6.99,0.5923,27.0,170,1.0,North Dakota,Murray State
@@ -1028,7 +1028,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401867992,0.76,0.5676,7.0,166,1.0,Georgetown,Bucknell
 401867993,-4.487,0.3175,-13.0,172,1.0,Bucknell,Lafayette
 401867994,15.435,0.8492,31.0,145,1.0,Holy Cross,Bucknell
-401867995,-1.749,0.4507,1.0,181,1.0,Lehigh,Bucknell
+401867995,-1.749,0.4508,1.0,181,1.0,Lehigh,Bucknell
 401867996,-15.35,0.1702,-25.0,165,1.0,Bucknell,Fordham
 401867997,12.24,0.8417,17.0,181,1.0,William & Mary,Bucknell
 401867998,6.292,0.6981,-1.0,161,1.0,Bucknell,Colgate
@@ -1037,14 +1037,14 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401868002,4.381,0.6191,-10.0,176,1.0,Colgate,Georgetown
 401868003,3.425,0.6411,7.0,166,1.0,Richmond,Colgate
 401868004,16.657,0.8168,37.0,162,1.0,Colgate,William & Mary
-401868005,17.578,0.8593,26.0,160,0.998,Lehigh,Colgate
+401868005,17.578,0.8594,26.0,160,0.998,Lehigh,Colgate
 401868006,4.547,0.6723,12.0,160,1.0,Colgate,Lafayette
 401868007,-4.497,0.3225,-10.0,169,0.999,Fordham,Colgate
 401868008,18.735,0.8495,38.0,173,1.0,Coastal Carolina,Fordham
 401868009,-16.332,0.1258,-25.0,169,1.0,William & Mary,Fordham
 401868010,18.718,0.8161,34.0,165,1.0,Lehigh,Fordham
 401868011,0.769,0.5429,6.0,168,0.998,Fordham,Richmond
-401868012,-15.718,0.1404,-21.0,176,0.999,Fordham,Villanova
+401868012,-15.718,0.1403,-21.0,176,0.999,Fordham,Villanova
 401868013,-2.276,0.4148,-14.0,167,1.0,Fordham,Lafayette
 401868014,10.317,0.7719,22.0,188,0.998,Fordham,Georgetown
 401868015,8.266,0.781,10.0,163,1.0,Holy Cross,Fordham
@@ -1303,7 +1303,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401868280,21.309,0.9007,42.0,183,1.0,St. Thomas (MN),Northern Michigan
 401868281,23.387,0.9249,33.0,181,0.997,St. Thomas (MN),San Diego
 401868282,27.532,0.8737,43.0,181,1.0,St. Thomas (MN),Stetson
-401868283,-0.152,0.4443,-6.0,163,1.0,Valparaiso,St. Thomas (MN)
+401868283,-0.152,0.4442,-6.0,163,1.0,Valparaiso,St. Thomas (MN)
 401868285,10.027,0.7863,25.0,174,1.0,Bethune-Cookman,Stetson
 401868286,0.328,0.4909,-3.0,183,1.0,Stetson,Valparaiso
 401868287,17.959,0.8384,38.0,185,1.0,San Diego,Stetson
@@ -1320,7 +1320,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401868302,6.731,0.7272,21.0,178,0.996,Prairie View A&M,Alabama A&M
 401868303,23.218,0.9123,29.0,166,1.0,Alabama A&M,Texas Southern
 401868304,-7.972,0.2916,-32.0,181,1.0,Mississippi Valley State,Alabama A&M
-401868305,-11.243,0.1776,-11.0,172,1.0,McNeese,Stephen F. Austin
+401868305,-11.243,0.1775,-11.0,172,1.0,McNeese,Stephen F. Austin
 401868306,16.05,0.8521,37.0,168,1.0,Stephen F. Austin,East Texas A&M
 401868307,-17.626,0.1003,-21.0,193,1.0,Prairie View A&M,Stephen F. Austin
 401868308,31.739,0.9392,49.0,192,1.0,Stephen F. Austin,Northeastern State
@@ -1475,7 +1475,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401869155,5.66,0.7139,10.0,187,1.0,Duquesne,Mercyhurst
 401869156,-12.431,0.1888,-16.0,177,1.0,Chicago State,Roosevelt
 401869532,0.424,0.4989,1.0,174,1.0,UTSA,North Texas
-401869533,-6.831,0.2558,1.0,198,1.0,Utah,Texas Tech
+401869533,-6.831,0.2557,1.0,198,1.0,Utah,Texas Tech
 401869534,2.826,0.6326,10.0,184,1.0,Indiana,UCLA
 401869535,3.846,0.6221,-3.0,168,1.0,Liberty,Jacksonville State
 401869536,-3.746,0.3671,-1.0,191,0.999,Buffalo,Toledo
@@ -1508,7 +1508,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401869945,-11.263,0.1529,-13.0,184,1.0,Coastal Carolina,Old Dominion
 401869946,14.361,0.9015,14.0,166,1.0,Louisiana,Coastal Carolina
 401869947,22.229,0.8787,56.0,170,0.999,James Madison,Coastal Carolina
-401869948,-5.754,0.3109,4.0,163,1.0,Jacksonville State,Georgia Southern
+401869948,-5.754,0.3108,4.0,163,1.0,Jacksonville State,Georgia Southern
 401869949,-0.221,0.4647,-3.0,192,1.0,Georgia Southern,James Madison
 401869950,-5.445,0.2842,-8.0,178,1.0,Old Dominion,Georgia Southern
 401869951,14.686,0.8029,36.0,172,1.0,Georgia Southern,Marshall
@@ -1636,7 +1636,7 @@ gameId,avg_lead,control,final_margin,plays,coverage,homeTeam,awayTeam
 401934108,-0.502,0.4862,-6.0,161,1.0,Lamar,Austin Peay
 401934109,26.678,0.8542,45.0,170,1.0,Stephen F. Austin,Lehigh
 401934110,-0.726,0.4793,3.0,161,0.999,Youngstown State,Tennessee Tech
-401934111,21.401,0.8782,42.0,166,1.0,Montana State,Mercer
-401934112,7.33,0.7676,10.0,182,1.0,South Dakota State,Youngstown State
-401934113,1.439,0.534,-7.0,180,1.0,Tarleton State,South Dakota
-401934114,15.75,0.8747,24.0,181,1.0,Stephen F. Austin,Austin Peay
+401934111,21.401,0.8782,42.0,165,1.0,Montana State,Mercer
+401934112,7.332,0.7676,10.0,185,1.0,South Dakota State,Youngstown State
+401934113,1.066,0.5208,-7.0,181,1.0,Tarleton State,South Dakota
+401934114,15.021,0.8717,24.0,185,1.0,Stephen F. Austin,Austin Peay
