@@ -14993,6 +14993,14 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874403,Tulsa,j.ross,J.Ross,2,0.5067,1.0,12,rush
 401874403,Tulsa,o.singleton,O.Singleton,1,1.8556,1.0,12,rush
 401874403,Tulsa,t.jones,T.Jones,12,-0.1801,3.0,41,rush
+401874404,Buffalo,j.wright,J.Wright,14,4.3087,7.0,114,rush
+401874404,Buffalo,n.hill,N.Hill,3,-0.5828,0.0,9,rush
+401874404,North Texas,b.haygood,B.Haygood,5,2.4088,2.0,7,rush
+401874404,North Texas,c.milliner,C.Milliner,1,2.7377,1.0,13,rush
+401874404,North Texas,j.tyre,J.Tyre,2,-1.5628,0.0,-2,rush
+401874404,North Texas,j.white,J.White,16,9.666,6.0,152,rush
+401874404,North Texas,l.latiolais,L.Latiolais,1,-0.1808,0.0,3,rush
+401874404,North Texas,t.jackson,T.Jackson,2,-1.2085,0.0,1,rush
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,12,-0.4769,3.0,26,rush
 401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,2,-2.1637,0.0,-4,rush
 401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-2.5485,1.0,19,rush
@@ -41711,6 +41719,23 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874403,Tulsa,o.singleton,O.Singleton,12,3.571,6.0,88,target
 401874403,Tulsa,t.jones,T.Jones,1,-1.0956,0.0,0,target
 401874403,Tulsa,tulsa30,TULSA30,1,-0.1587,0.0,0,target
+401874404,Buffalo,c.morrow,C.Morrow,4,1.507,1.0,4,target
+401874404,Buffalo,c.walker,C.Walker,4,-0.5524,2.0,38,target
+401874404,Buffalo,d.early,D.Early,4,2.9757,1.0,48,target
+401874404,Buffalo,j.andrews,J.Andrews,4,-3.5059,0.0,0,target
+401874404,Buffalo,j.gathings,J.Gathings,1,6.8671,1.0,49,target
+401874404,Buffalo,n.hill,N.Hill,1,-0.122,0.0,3,target
+401874404,Buffalo,p.folmar,P.Folmar,5,7.1172,3.0,80,target
+401874404,Buffalo,t.shelton,T.Shelton,4,4.5894,3.0,28,target
+401874404,North Texas,b.tipton,B.Tipton,8,13.0615,6.0,138,target
+401874404,North Texas,c.milliner,C.Milliner,1,0.0437,0.0,5,target
+401874404,North Texas,d.carnes,D.Carnes,2,0.4831,2.0,12,target
+401874404,North Texas,j.tyre,J.Tyre,1,0.9552,1.0,21,target
+401874404,North Texas,j.white,J.White,1,-0.703,0.0,0,target
+401874404,North Texas,k.koch,K.Koch,12,5.8554,6.0,92,target
+401874404,North Texas,l.latiolais,L.Latiolais,1,-0.703,0.0,0,target
+401874404,North Texas,m.reese,M.Reese,9,1.8043,4.0,63,target
+401874404,North Texas,unt16,UNT16,1,-0.2378,0.0,0,target
 401874421,Prairie View A&M,b.finney,B.Finney,1,1.0272,1.0,12,target
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,4,5.0852,1.0,58,target
 401874421,Prairie View A&M,c.fitzgerald,C.Fitzgerald,5,-1.9488,1.0,5,target
@@ -46564,6 +46589,8 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874403,Kennesaw State,l.varnes,L.Varnes,49,26.0487,26.0,367,pass
 401874403,Tulsa,d.williams,D.Williams II,32,9.5291,15.0,246,pass
 401874403,Tulsa,o.singleton,O.Singleton,1,-1.1388,0.0,0,pass
+401874404,Buffalo,j.wright,J.Wright,34,-3.7465,13.0,246,pass
+401874404,North Texas,t.jackson,T.Jackson,38,9.1466,21.0,345,pass
 401874421,Prairie View A&M,t.carter,T.Carter,31,25.4473,12.0,343,pass
 401874421,South Carolina State,k.watson,K.Watson,42,-13.6759,13.0,269,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
