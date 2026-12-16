@@ -14982,6 +14982,17 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,North Dakota State,j.williams,J.Williams,1,-0.2162,0.0,3,rush
 401874049,North Dakota State,m.mitchell,M.Mitchell,11,-1.3614,1.0,64,rush
 401874049,North Dakota State,n.hayes,N.Hayes,12,12.044,6.0,95,rush
+401874403,Kennesaw State,b.woods,B.Woods III,13,-2.783,2.0,34,rush
+401874403,Kennesaw State,d.bryson,D.Bryson,2,-1.6941,0.0,2,rush
+401874403,Kennesaw State,l.murrell,L.Murrell,3,-0.4097,0.0,12,rush
+401874403,Kennesaw State,l.varnes,L.Varnes,2,2.2522,2.0,23,rush
+401874403,Tulsa,d.alston,D.Alston,14,9.4035,12.0,78,rush
+401874403,Tulsa,d.wells,D.Wells Jr.,1,-1.1307,0.0,-1,rush
+401874403,Tulsa,d.williams,D.Williams II,7,-1.9621,2.0,12,rush
+401874403,Tulsa,j.calloway,J.Calloway,1,-0.9765,0.0,0,rush
+401874403,Tulsa,j.ross,J.Ross,2,0.5067,1.0,12,rush
+401874403,Tulsa,o.singleton,O.Singleton,1,1.8556,1.0,12,rush
+401874403,Tulsa,t.jones,T.Jones,12,-0.1801,3.0,41,rush
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,12,-0.4769,3.0,26,rush
 401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,2,-2.1637,0.0,-4,rush
 401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-2.5485,1.0,19,rush
@@ -41684,6 +41695,22 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,North Dakota State,m.collins,M.Collins,11,8.6146,6.0,158,target
 401874049,North Dakota State,m.mitchell,M.Mitchell,2,-0.9324,0.0,4,target
 401874049,North Dakota State,r.kessel,R.Kessel,4,-0.034,1.0,14,target
+401874403,Kennesaw State,b.munroe,B.Munroe,7,4.4641,3.0,57,target
+401874403,Kennesaw State,b.woods,B.Woods III,6,3.2971,4.0,45,target
+401874403,Kennesaw State,d.bryson,D.Bryson,9,5.9327,5.0,62,target
+401874403,Kennesaw State,d.gary,D.Gary,13,11.4691,8.0,118,target
+401874403,Kennesaw State,l.murrell,L.Murrell,1,-0.0428,0.0,4,target
+401874403,Kennesaw State,n.dean,N.Dean,4,3.4882,3.0,63,target
+401874403,Kennesaw State,r.jesiolowski,R.Jesiolowski,4,2.8008,3.0,33,target
+401874403,Tulsa,c.gacayan,C.Gacayan,1,0.1717,1.0,12,target
+401874403,Tulsa,d.alston,D.Alston,1,0.9498,1.0,8,target
+401874403,Tulsa,d.wells,D.Wells Jr.,1,-0.6919,0.0,0,target
+401874403,Tulsa,j.calloway,J.Calloway,10,5.438,4.0,100,target
+401874403,Tulsa,j.ross,J.Ross,4,0.1607,2.0,29,target
+401874403,Tulsa,j.shockley,J.Shockley,1,1.0927,1.0,12,target
+401874403,Tulsa,o.singleton,O.Singleton,12,3.571,6.0,88,target
+401874403,Tulsa,t.jones,T.Jones,1,-1.0956,0.0,0,target
+401874403,Tulsa,tulsa30,TULSA30,1,-0.1587,0.0,0,target
 401874421,Prairie View A&M,b.finney,B.Finney,1,1.0272,1.0,12,target
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,4,5.0852,1.0,58,target
 401874421,Prairie View A&M,c.fitzgerald,C.Fitzgerald,5,-1.9488,1.0,5,target
@@ -46534,6 +46561,9 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,New Mexico,b.george,B.George,1,0.0807,1.0,8,pass
 401874049,New Mexico,l.moga,L.Moga,45,4.0221,17.0,228,pass
 401874049,North Dakota State,n.hayes,N.Hayes,39,-9.6221,9.0,198,pass
+401874403,Kennesaw State,l.varnes,L.Varnes,49,26.0487,26.0,367,pass
+401874403,Tulsa,d.williams,D.Williams II,32,9.5291,15.0,246,pass
+401874403,Tulsa,o.singleton,O.Singleton,1,-1.1388,0.0,0,pass
 401874421,Prairie View A&M,t.carter,T.Carter,31,25.4473,12.0,343,pass
 401874421,South Carolina State,k.watson,K.Watson,42,-13.6759,13.0,269,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
