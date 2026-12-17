@@ -15076,6 +15076,13 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401917058,Western Carolina,j.perry,J.Perry,4,-2.3325,1.0,1,rush
 401917058,Western Carolina,l.thomas,L.Thomas,5,-0.6819,2.0,12,rush
 401917058,Western Carolina,m.cochran,M.Cochran,3,-0.5614,1.0,5,rush
+401932016,Fresno State,b.donelson,B.Donelson,17,6.0405,9.0,93,rush
+401932016,Fresno State,k.martin,K.Martin,7,3.7746,4.0,30,rush
+401932016,Fresno State,r.luke,R.Luke,13,-0.171,3.0,47,rush
+401932016,South Alabama,b.davenport,B.Davenport,7,-6.3543,2.0,31,rush
+401932016,South Alabama,k.phillips,K.Phillips,4,-5.6554,0.0,-26,rush
+401932016,South Alabama,p.martin,P.Martin,3,-0.9063,0.0,10,rush
+401932016,South Alabama,t.dunbar,T.Dunbar,1,-0.1351,0.0,4,rush
 401934095,Harvard,c.allen,C.Allen,21,3.1776,9.0,163,rush
 401934095,Harvard,c.smith,C.Smith,5,2.0985,2.0,26,rush
 401934095,Harvard,d.gordon,D.Gordon,18,-2.0567,6.0,56,rush
@@ -41885,6 +41892,18 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401917058,Western Carolina,m.rossin,M.Rossin,6,-0.8319,1.0,20,target
 401917058,Western Carolina,m.striggles,M.Striggles,1,1.8683,1.0,21,target
 401917058,Western Carolina,s.carlos,S.Carlos,2,0.8339,1.0,15,target
+401932016,Fresno State,b.donelson,B.Donelson,2,1.6669,1.0,6,target
+401932016,Fresno State,b.lium,B.Lium,1,-0.1604,0.0,3,target
+401932016,Fresno State,h.duvall,H.Duvall,2,3.8728,2.0,46,target
+401932016,Fresno State,j.appleget,J.Appleget,1,-0.0699,0.0,4,target
+401932016,Fresno State,j.freeman,J.Freeman,9,5.3673,5.0,65,target
+401932016,Fresno State,r.luke,R.Luke,3,0.1749,2.0,35,target
+401932016,South Alabama,a.eager,A.Eager,5,7.3566,2.0,107,target
+401932016,South Alabama,b.jenkins,B.Jenkins,4,0.5745,2.0,17,target
+401932016,South Alabama,j.mathis,J.Mathis,1,-0.3471,0.0,0,target
+401932016,South Alabama,k.phillips,K.Phillips,3,1.0279,2.0,18,target
+401932016,South Alabama,r.gibbs,R.Gibbs,2,-0.3011,0.0,4,target
+401932016,South Alabama,t.stevenson,T.Stevenson,7,1.1294,3.0,72,target
 401934095,Harvard,b.blackburn,B.Blackburn,1,-1.1388,0.0,0,target
 401934095,Harvard,c.allen,C.Allen,2,1.6778,1.0,13,target
 401934095,Harvard,n.bailey,N.Bailey,12,11.2065,9.0,90,target
@@ -46612,6 +46631,8 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401915931,Virginia Lynchburg,j.carney,J.Carney III,20,-7.3055,9.0,92,pass
 401917058,Campbell,k.sixkiller,K.Sixkiller,46,-7.9054,22.0,363,pass
 401917058,Western Carolina,l.thomas,L.Thomas,47,7.0456,20.0,303,pass
+401932016,Fresno State,k.martin,K.Martin,18,10.8517,10.0,159,pass
+401932016,South Alabama,b.davenport,B.Davenport,26,3.6027,9.0,200,pass
 401934095,Harvard,c.smith,C.Smith,24,17.5318,13.0,176,pass
 401934095,Monmouth,f.weaver,F.Weaver,48,6.4846,22.0,228,pass
 401934095,Monmouth,k.mister,K.Mister,1,2.7413,1.0,27,pass
