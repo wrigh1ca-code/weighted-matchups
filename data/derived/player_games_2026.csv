@@ -14982,6 +14982,13 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,North Dakota State,j.williams,J.Williams,1,-0.2162,0.0,3,rush
 401874049,North Dakota State,m.mitchell,M.Mitchell,11,-1.3614,1.0,64,rush
 401874049,North Dakota State,n.hayes,N.Hayes,12,12.044,6.0,95,rush
+401874295,BYU,b.bachmeier,B.Bachmeier,18,6.5657,10.0,106,rush
+401874295,BYU,l.glasker,L.Glasker,2,1.521,2.0,41,rush
+401874295,BYU,l.martin,L.Martin,17,-5.674,6.0,43,rush
+401874295,BYU,p.rex,P.Rex,3,-1.2269,0.0,8,rush
+401874295,Indiana,k.martin,K.Martin,10,-1.2908,5.0,41,rush
+401874295,Indiana,l.beebe,L.Beebe Jr.,16,4.7733,8.0,81,rush
+401874295,Indiana,t.richard,T.Richard,4,-0.3434,1.0,17,rush
 401874403,Kennesaw State,b.woods,B.Woods III,13,-2.783,2.0,34,rush
 401874403,Kennesaw State,d.bryson,D.Bryson,2,-1.6941,0.0,2,rush
 401874403,Kennesaw State,l.murrell,L.Murrell,3,-0.4097,0.0,12,rush
@@ -15001,6 +15008,25 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874404,North Texas,j.white,J.White,16,9.666,6.0,152,rush
 401874404,North Texas,l.latiolais,L.Latiolais,1,-0.1808,0.0,3,rush
 401874404,North Texas,t.jackson,T.Jackson,2,-1.2085,0.0,1,rush
+401874405,Florida Atlantic,b.tillman,B.Tillman,3,0.6609,2.0,9,rush
+401874405,Florida Atlantic,c.veltkamp,C.Veltkamp,2,0.2785,1.0,13,rush
+401874405,Florida Atlantic,e.ervin,E.Ervin,4,-6.6217,0.0,3,rush
+401874405,Florida Atlantic,g.marcelin,G.Marcelin,1,-3.4955,0.0,7,rush
+401874405,Florida Atlantic,l.farrow,L.Farrow,7,-6.6886,2.0,17,rush
+401874405,UConn,c.bowers,C.Bowers,12,-4.5478,2.0,26,rush
+401874405,UConn,k.christian,K.Christian,9,2.5997,4.0,46,rush
+401874405,UConn,k.osborne,K.Osborne,8,2.0154,4.0,33,rush
+401874405,UConn,t.cornist,T.Cornist,2,0.0095,2.0,9,rush
+401874406,Alabama,c.morgan,C.Morgan,1,0.3609,1.0,6,rush
+401874406,Alabama,d.hill,D.Hill,4,3.2921,3.0,19,rush
+401874406,Alabama,k.russell,K.Russell,6,0.5184,3.0,42,rush
+401874406,Alabama,r.scott,R.Scott,2,0.4834,2.0,12,rush
+401874406,Alabama,t.brown,T.Brown,21,1.5877,7.0,112,rush
+401874406,Cincinnati,c.tabb,C.Tabb,19,8.3923,10.0,143,rush
+401874406,Cincinnati,e.jones,E.Jones,1,-0.8122,0.0,1,rush
+401874406,Cincinnati,j.french,J.French IV,2,-0.6853,0.0,4,rush
+401874406,Cincinnati,z.johnson,Z.Johnson,1,5.1472,1.0,64,rush
+401874406,Cincinnati,z.perry,Z.Perry,4,3.9584,1.0,58,rush
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,12,-0.4769,3.0,26,rush
 401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,2,-2.1637,0.0,-4,rush
 401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-2.5485,1.0,19,rush
@@ -41710,6 +41736,21 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,North Dakota State,m.collins,M.Collins,11,8.6146,6.0,158,target
 401874049,North Dakota State,m.mitchell,M.Mitchell,2,-0.9324,0.0,4,target
 401874049,North Dakota State,r.kessel,R.Kessel,4,-0.034,1.0,14,target
+401874295,BYU,c.uluave,C.Uluave,1,1.3367,1.0,19,target
+401874295,BYU,j.phillips,J.Phillips,2,4.883,2.0,24,target
+401874295,BYU,k.kasper,K.Kasper,5,2.0862,2.0,58,target
+401874295,BYU,l.glasker,L.Glasker,2,0.0326,1.0,6,target
+401874295,BYU,l.martin,L.Martin,1,1.9004,1.0,1,target
+401874295,BYU,n.moeaki,N.Moeaki,1,2.454,1.0,1,target
+401874295,BYU,p.rex,P.Rex,1,-0.7023,0.0,1,target
+401874295,BYU,w.lyons,W.Lyons,5,3.4277,3.0,46,target
+401874295,Indiana,b.schott,B.Schott,2,0.8985,1.0,15,target
+401874295,Indiana,c.becker,C.Becker,7,5.3345,3.0,55,target
+401874295,Indiana,l.beebe,L.Beebe Jr.,1,-0.6159,0.0,2,target
+401874295,Indiana,n.marsh,N.Marsh,4,-2.4527,0.0,3,target
+401874295,Indiana,s.preston,S.Preston,2,-0.2517,1.0,12,target
+401874295,Indiana,t.gibbs,T.Gibbs,2,-0.0552,1.0,8,target
+401874295,Indiana,t.morris,T.Morris,3,7.1035,3.0,68,target
 401874403,Kennesaw State,b.munroe,B.Munroe,7,4.4641,3.0,57,target
 401874403,Kennesaw State,b.woods,B.Woods III,6,3.2971,4.0,45,target
 401874403,Kennesaw State,d.bryson,D.Bryson,9,5.9327,5.0,62,target
@@ -41743,6 +41784,42 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874404,North Texas,l.latiolais,L.Latiolais,1,-0.703,0.0,0,target
 401874404,North Texas,m.reese,M.Reese,9,1.8043,4.0,63,target
 401874404,North Texas,unt16,UNT16,1,-0.2378,0.0,0,target
+401874405,Florida Atlantic,a.johnson,A.Johnson,3,0.2985,2.0,13,target
+401874405,Florida Atlantic,a.woody,A.Woody,7,9.0898,4.0,112,target
+401874405,Florida Atlantic,b.hoch,B.Hoch,7,-3.6464,3.0,25,target
+401874405,Florida Atlantic,e.ervin,E.Ervin,2,-0.5591,0.0,2,target
+401874405,Florida Atlantic,fau42,FAU42,1,-1.1835,0.0,0,target
+401874405,Florida Atlantic,l.farrow,L.Farrow,3,1.4979,2.0,20,target
+401874405,Florida Atlantic,m.vinson,M.Vinson,2,2.956,1.0,21,target
+401874405,Florida Atlantic,t.holloway,T.Holloway,9,3.8865,4.0,89,target
+401874405,UConn,c.abshire,C.Abshire,1,-0.1892,0.0,0,target
+401874405,UConn,c.bowers,C.Bowers,2,-1.3144,0.0,0,target
+401874405,UConn,con31,CON31,1,-0.5342,0.0,0,target
+401874405,UConn,fau00,FAU00,1,-0.7937,0.0,0,target
+401874405,UConn,j.allen,J.Allen,6,7.7547,3.0,68,target
+401874405,UConn,j.willoughby,J.Willoughby,3,4.085,2.0,24,target
+401874405,UConn,k.wilson,K.Wilson,3,-1.7465,0.0,5,target
+401874405,UConn,r.treadway,R.Treadway,3,1.685,1.0,23,target
+401874405,UConn,s.porter,S.Porter,2,4.5367,2.0,42,target
+401874406,Alabama,c.morgan,C.Morgan,5,1.5731,2.0,28,target
+401874406,Alabama,d.hill,D.Hill,2,0.8591,1.0,18,target
+401874406,Alabama,d.lewis,D.Lewis Jr.,1,1.2132,1.0,2,target
+401874406,Alabama,d.meadows,D.Meadows,2,1.6629,1.0,11,target
+401874406,Alabama,k.edwards,K.Edwards,4,-2.0412,2.0,-64,target
+401874406,Alabama,m.pritchett,M.Pritchett,2,2.0154,2.0,22,target
+401874406,Alabama,n.rogers,N.Rogers,1,0.9332,1.0,12,target
+401874406,Alabama,r.scott,R.Scott,10,9.6011,8.0,142,target
+401874406,Alabama,t.brown,T.Brown,4,2.7708,2.0,20,target
+401874406,Cincinnati,ala10,ALA10,1,-0.4523,0.0,0,target
+401874406,Cincinnati,c.tabb,C.Tabb,3,0.0612,1.0,18,target
+401874406,Cincinnati,e.jones,E.Jones,2,0.2118,1.0,13,target
+401874406,Cincinnati,g.grover,G.Grover,4,2.3364,3.0,34,target
+401874406,Cincinnati,i.johnson,I.Johnson,3,0.0199,2.0,9,target
+401874406,Cincinnati,j.gibson,J.Gibson,5,-0.4285,1.0,20,target
+401874406,Cincinnati,j.smith,J.Smith,2,-0.1973,1.0,8,target
+401874406,Cincinnati,j.williams,J.Williams,1,2.5278,1.0,18,target
+401874406,Cincinnati,l.fenner,L.Fenner,7,-3.3436,3.0,45,target
+401874406,Cincinnati,z.perry,Z.Perry,2,-1.0315,0.0,1,target
 401874421,Prairie View A&M,b.finney,B.Finney,1,1.0272,1.0,12,target
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,4,5.0852,1.0,58,target
 401874421,Prairie View A&M,c.fitzgerald,C.Fitzgerald,5,-1.9488,1.0,5,target
@@ -46605,11 +46682,18 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,New Mexico,b.george,B.George,1,0.0807,1.0,8,pass
 401874049,New Mexico,l.moga,L.Moga,45,4.0221,17.0,228,pass
 401874049,North Dakota State,n.hayes,N.Hayes,39,-9.6221,9.0,198,pass
+401874295,BYU,b.bachmeier,B.Bachmeier,23,9.4964,13.0,160,pass
+401874295,Indiana,j.hoover,J.Hoover,24,2.8852,11.0,314,pass
 401874403,Kennesaw State,l.varnes,L.Varnes,49,26.0487,26.0,367,pass
 401874403,Tulsa,d.williams,D.Williams II,32,9.5291,15.0,246,pass
 401874403,Tulsa,o.singleton,O.Singleton,1,-1.1388,0.0,0,pass
 401874404,Buffalo,j.wright,J.Wright,34,-3.7465,13.0,246,pass
 401874404,North Texas,t.jackson,T.Jackson,38,9.1466,21.0,345,pass
+401874405,Florida Atlantic,c.veltkamp,C.Veltkamp,38,3.3138,17.0,300,pass
+401874405,UConn,k.osborne,K.Osborne,26,4.2296,8.0,138,pass
+401874406,Alabama,k.russell,K.Russell,35,16.2927,20.0,178,pass
+401874406,Cincinnati,j.french,J.French IV,31,0.09,13.0,166,pass
+401874406,Cincinnati,j.smith,J.Smith,1,-0.8737,0.0,0,pass
 401874421,Prairie View A&M,t.carter,T.Carter,31,25.4473,12.0,343,pass
 401874421,South Carolina State,k.watson,K.Watson,42,-13.6759,13.0,269,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
