@@ -14989,6 +14989,33 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874295,Indiana,k.martin,K.Martin,10,-1.2908,5.0,41,rush
 401874295,Indiana,l.beebe,L.Beebe Jr.,16,4.7733,8.0,81,rush
 401874295,Indiana,t.richard,T.Richard,4,-0.3434,1.0,17,rush
+401874296,Iowa,b.jackson,B.Jackson,3,-0.9483,1.0,2,rush
+401874296,Iowa,e.james,E.James,2,0.3388,1.0,11,rush
+401874296,Iowa,h.brown,H.Brown,5,2.3535,3.0,15,rush
+401874296,Iowa,l.phillips,L.Phillips Jr.,22,-4.8023,5.0,112,rush
+401874296,Iowa,t.diaz,T.Diaz,2,-0.9029,0.0,1,rush
+401874296,Iowa,x.williams,X.Williams,1,-0.2928,0.0,1,rush
+401874296,Tennessee,b.staley,B.Staley,1,-0.3928,0.0,-1,rush
+401874296,Tennessee,d.bishop,D.Bishop,3,-0.4331,1.0,19,rush
+401874296,Tennessee,g.macintyre,G.MacIntyre,1,-4.7682,0.0,0,rush
+401874296,Tennessee,h.barnes,H.Barnes,3,0.0246,1.0,13,rush
+401874296,Tennessee,j.gordon,J.Gordon,23,7.5115,16.0,114,rush
+401874297,Boise State,d.riley,D.Riley,5,-2.3139,0.0,12,rush
+401874297,Boise State,r.jones,R.Jones,1,0.1933,1.0,6,rush
+401874297,Boise State,s.gaines,S.Gaines,8,-3.1692,1.0,16,rush
+401874297,Texas,a.manning,A.Manning,1,1.5958,1.0,12,rush
+401874297,Texas,d.cooper,D.Cooper,20,6.1772,13.0,143,rush
+401874297,Texas,j.bishop,J.Bishop Jr.,1,-0.1889,0.0,3,rush
+401874297,Texas,m.terry,M.Terry III,2,2.1731,1.0,12,rush
+401874297,Texas,r.brown,R.Brown,4,-10.893,2.0,65,rush
+401874297,Texas,r.wingo,R.Wingo,2,0.7918,2.0,22,rush
+401874298,Miami,d.mensah,D.Mensah,8,-0.1291,3.0,21,rush
+401874298,Miami,j.mallory,J.Mallory,7,-1.298,1.0,15,rush
+401874298,Miami,m.fletcher,M.Fletcher Jr.,12,-4.8696,2.0,28,rush
+401874298,Miami,m.toney,M.Toney,1,-1.0285,0.0,-1,rush
+401874298,Texas Tech,c.dickey,C.Dickey,13,-0.538,6.0,69,rush
+401874298,Texas Tech,j.williams,J.Williams,5,-0.0666,1.0,30,rush
+401874298,Texas Tech,t.castellanos,T.Castellanos,13,7.1756,6.0,101,rush
 401874403,Kennesaw State,b.woods,B.Woods III,13,-2.783,2.0,34,rush
 401874403,Kennesaw State,d.bryson,D.Bryson,2,-1.6941,0.0,2,rush
 401874403,Kennesaw State,l.murrell,L.Murrell,3,-0.4097,0.0,12,rush
@@ -15290,6 +15317,21 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934114,Stephen F. Austin,j.jenkins,J.Jenkins,15,2.1888,7.0,102,rush
 401934114,Stephen F. Austin,j.jones,J.Jones,7,1.8715,4.0,29,rush
 401934114,Stephen F. Austin,p.alford,P.Alford,5,-0.6043,2.0,20,rush
+401935634,South Dakota,a.modrzewski,A.Modrzewski,2,1.8187,1.0,18,rush
+401935634,South Dakota,c.fletcher,C.Fletcher,3,3.4136,2.0,28,rush
+401935634,South Dakota,c.rivers,C.Rivers,7,-0.2936,3.0,40,rush
+401935634,South Dakota,k.jones-logan,K.Jones-Logan,5,-3.2869,1.0,7,rush
+401935634,South Dakota State,c.mason,C.Mason,3,1.815,1.0,7,rush
+401935634,South Dakota State,j.basinger,J.Basinger,13,2.8878,6.0,54,rush
+401935634,South Dakota State,j.johnson,J.Johnson,14,1.4913,12.0,58,rush
+401935635,Montana State,a.jones,A.Jones,22,0.7707,10.0,100,rush
+401935635,Montana State,j.lamson,J.Lamson,6,-0.2877,2.0,27,rush
+401935635,Montana State,j.white,J.White,3,-2.2186,1.0,5,rush
+401935635,Stephen F. Austin,g.rutherford,G.Rutherford,7,5.5915,5.0,42,rush
+401935635,Stephen F. Austin,j.jenkins,J.Jenkins,18,-2.6665,7.0,115,rush
+401935635,Stephen F. Austin,j.jones,J.Jones,2,2.353,2.0,16,rush
+401935635,Stephen F. Austin,j.kitna,J.Kitna,2,3.9269,2.0,3,rush
+401935635,Stephen F. Austin,p.alford,P.Alford,3,-2.0643,1.0,4,rush
 401856634,Alabama,d.hill,Daniel Hill,1,0.457,0.0,7,target
 401856634,Alabama,d.meadows,Derek Meadows,2,2.62,2.0,37,target
 401856634,Alabama,e.crowell,EJ Crowell,1,0.2196,1.0,13,target
@@ -41751,6 +41793,53 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874295,Indiana,s.preston,S.Preston,2,-0.2517,1.0,12,target
 401874295,Indiana,t.gibbs,T.Gibbs,2,-0.0552,1.0,8,target
 401874295,Indiana,t.morris,T.Morris,3,7.1035,3.0,68,target
+401874296,Iowa,b.jackson,B.Jackson,1,2.726,1.0,34,target
+401874296,Iowa,d.vonnahme,D.Vonnahme,6,-0.8685,2.0,39,target
+401874296,Iowa,r.zee,R.Vander Zee,7,1.3213,3.0,49,target
+401874296,Iowa,t.diaz,T.Diaz,5,5.4344,3.0,47,target
+401874296,Iowa,t.meyer,T.Meyer,2,-0.8651,0.0,0,target
+401874296,Iowa,x.williams,X.Williams,1,-0.5047,0.0,1,target
+401874296,Iowa,z.ortwerth,Z.Ortwerth,1,0.6608,1.0,7,target
+401874296,Tennessee,b.staley,B.Staley,11,6.1353,7.0,79,target
+401874296,Tennessee,d.brame,D.Brame,9,-3.1803,0.0,24,target
+401874296,Tennessee,j.gordon,J.Gordon,4,-2.3403,0.0,-2,target
+401874296,Tennessee,r.jackson,R.Jackson,9,0.6108,3.0,84,target
+401874296,Tennessee,t.keys,T.Keys,9,3.2558,4.0,56,target
+401874296,Tennessee,t.thomas,T.Thomas,2,-0.5794,0.0,4,target
+401874297,Boise State,a.wright,A.Wright,3,2.55,2.0,26,target
+401874297,Boise State,b.ford,B.Ford,1,0.9193,1.0,13,target
+401874297,Boise State,c.bates,C.Bates,1,-0.1118,0.0,0,target
+401874297,Boise State,d.riley,D.Riley,2,-0.8827,0.0,3,target
+401874297,Boise State,k.browne,K.Browne,4,1.0797,1.0,21,target
+401874297,Boise State,m.wagner,M.Wagner,6,3.8534,3.0,35,target
+401874297,Boise State,q.williams,Q.Williams Jr.,2,4.6414,2.0,48,target
+401874297,Boise State,r.jones,R.Jones,14,-1.6439,3.0,46,target
+401874297,Boise State,s.gaines,S.Gaines,2,-0.8783,0.0,0,target
+401874297,Boise State,t.favors,T.Favors,1,-0.6987,0.0,0,target
+401874297,Texas,c.coleman,C.Coleman,3,-0.8211,0.0,4,target
+401874297,Texas,d.cooper,D.Cooper,1,-0.9144,0.0,0,target
+401874297,Texas,e.mosley,E.Mosley V,7,1.7717,3.0,52,target
+401874297,Texas,e.winston,E.Winston,2,2.7145,2.0,40,target
+401874297,Texas,j.bishop,J.Bishop Jr.,5,-0.1408,2.0,18,target
+401874297,Texas,m.masunas,M.Masunas,2,1.9412,2.0,14,target
+401874297,Texas,m.terry,M.Terry III,2,-0.7981,0.0,5,target
+401874297,Texas,r.brown,R.Brown,2,0.0164,1.0,10,target
+401874297,Texas,r.wingo,R.Wingo,6,12.1355,5.0,102,target
+401874298,Miami,c.barkate,C.Barkate,7,5.6454,5.0,45,target
+401874298,Miami,e.lofton,E.Lofton,9,3.5288,6.0,42,target
+401874298,Miami,i.briggs,I.Briggs,1,1.0999,1.0,9,target
+401874298,Miami,j.lyle,J.Lyle,1,0.0623,1.0,5,target
+401874298,Miami,j.mallory,J.Mallory,5,3.0818,3.0,56,target
+401874298,Miami,m.fletcher,M.Fletcher Jr.,8,4.9732,5.0,58,target
+401874298,Miami,m.toney,M.Toney,15,1.4948,8.0,90,target
+401874298,Miami,v.jacobs,V.Jacobs,7,4.038,4.0,55,target
+401874298,Texas Tech,c.dickey,C.Dickey,4,-0.8426,0.0,7,target
+401874298,Texas Tech,c.eakin,C.Eakin,2,1.52,2.0,24,target
+401874298,Texas Tech,j.williams,J.Williams,3,-1.0784,0.0,-2,target
+401874298,Texas Tech,k.johnson,K.Johnson,13,5.2693,7.0,105,target
+401874298,Texas Tech,m.hudson,M.Hudson,3,6.3781,3.0,56,target
+401874298,Texas Tech,miami08,MIAMI08,1,-0.7829,0.0,0,target
+401874298,Texas Tech,t.carter,T.Carter Jr.,5,7.7211,4.0,50,target
 401874403,Kennesaw State,b.munroe,B.Munroe,7,4.4641,3.0,57,target
 401874403,Kennesaw State,b.woods,B.Woods III,6,3.2971,4.0,45,target
 401874403,Kennesaw State,d.bryson,D.Bryson,9,5.9327,5.0,62,target
@@ -42290,6 +42379,37 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934114,Stephen F. Austin,k.harris,K.Harris,4,-0.257,2.0,14,target
 401934114,Stephen F. Austin,r.ellefson,R.Ellefson,1,-0.707,0.0,0,target
 401934114,Stephen F. Austin,s.sarratt,S.Sarratt,1,0.4104,1.0,7,target
+401935634,South Dakota,b.cohoon,B.Cohoon,1,2.1233,1.0,13,target
+401935634,South Dakota,b.white,B.White,3,0.1803,1.0,16,target
+401935634,South Dakota,c.fletcher,C.Fletcher,1,0.0841,0.0,5,target
+401935634,South Dakota,c.herrin,C.Herrin,1,1.2263,1.0,10,target
+401935634,South Dakota,c.rivers,C.Rivers,2,0.1285,1.0,11,target
+401935634,South Dakota,k.jones-logan,K.Jones-Logan,3,-1.9051,0.0,0,target
+401935634,South Dakota,r.watkins,R.Watkins,2,1.074,2.0,15,target
+401935634,South Dakota,t.boze,T.Boze,2,1.807,2.0,22,target
+401935634,South Dakota,t.bryant,T.Bryant,2,2.3448,1.0,8,target
+401935634,South Dakota State,b.delahoyde,B.Delahoyde,9,3.0608,5.0,54,target
+401935634,South Dakota State,g.goering,G.Goering,2,1.0927,1.0,12,target
+401935634,South Dakota State,j.basinger,J.Basinger,1,-0.4788,0.0,0,target
+401935634,South Dakota State,j.smith,J.Smith,3,-1.172,0.0,0,target
+401935634,South Dakota State,l.o'groske,L.O'Groske,3,2.5266,2.0,23,target
+401935634,South Dakota State,s.dresie,S.Dresie,2,2.8367,1.0,39,target
+401935635,Montana State,a.jones,A.Jones,1,-0.7126,0.0,0,target
+401935635,Montana State,c.dahlke,C.Dahlke,7,4.2247,4.0,58,target
+401935635,Montana State,d.steel,D.Steel,7,2.2902,3.0,63,target
+401935635,Montana State,p.mady,P.Mady,2,4.5975,2.0,40,target
+401935635,Montana State,r.lencioni,R.Lencioni,7,7.0701,6.0,43,target
+401935635,Montana State,r.schlepp,R.Schlepp,1,0.5865,1.0,27,target
+401935635,Montana State,sfa48,SFA48,1,-1.1044,0.0,0,target
+401935635,Stephen F. Austin,b.mortimer,B.Mortimer,16,7.1461,7.0,96,target
+401935635,Stephen F. Austin,c.kelley,C.Kelley,4,0.714,3.0,30,target
+401935635,Stephen F. Austin,c.wayland,C.Wayland,6,6.0095,4.0,53,target
+401935635,Stephen F. Austin,d.bohler,D.Bohler,5,-3.281,1.0,7,target
+401935635,Stephen F. Austin,j.jenkins,J.Jenkins,3,2.9088,2.0,27,target
+401935635,Stephen F. Austin,j.jones,J.Jones,2,0.0274,1.0,13,target
+401935635,Stephen F. Austin,k.harris,K.Harris,2,-1.6033,0.0,0,target
+401935635,Stephen F. Austin,p.alford,P.Alford,2,-3.0472,1.0,5,target
+401935635,Stephen F. Austin,s.sarratt,S.Sarratt,2,0.0546,1.0,9,target
 401856634,Alabama,k.russell,Keelon Russell,26,7.7663,10.0,215,pass
 401856634,East Carolina,m.griffis,Mitch Griffis,14,0.9233,6.0,157,pass
 401856635,Arkansas,k.jackson,K.Jackson,38,13.3174,23.0,260,pass
@@ -46684,6 +46804,14 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874049,North Dakota State,n.hayes,N.Hayes,39,-9.6221,9.0,198,pass
 401874295,BYU,b.bachmeier,B.Bachmeier,23,9.4964,13.0,160,pass
 401874295,Indiana,j.hoover,J.Hoover,24,2.8852,11.0,314,pass
+401874296,Iowa,h.brown,H.Brown,24,3.9932,10.0,175,pass
+401874296,Tennessee,g.macintyre,G.MacIntyre,46,-1.3744,15.0,252,pass
+401874297,Boise State,m.cutforth,M.Cutforth,22,-3.4066,7.0,113,pass
+401874297,Boise State,m.madsen,M.Madsen,15,6.0926,6.0,100,pass
+401874297,Texas,a.manning,A.Manning,32,13.8404,15.0,230,pass
+401874298,Miami,d.mensah,D.Mensah,59,15.1343,33.0,326,pass
+401874298,Miami,m.toney,M.Toney,1,-0.7519,0.0,0,pass
+401874298,Texas Tech,t.castellanos,T.Castellanos,41,3.2324,16.0,208,pass
 401874403,Kennesaw State,l.varnes,L.Varnes,49,26.0487,26.0,367,pass
 401874403,Tulsa,d.williams,D.Williams II,32,9.5291,15.0,246,pass
 401874403,Tulsa,o.singleton,O.Singleton,1,-1.1388,0.0,0,pass
@@ -46772,3 +46900,7 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401934114,Austin Peay,c.parson,C.Parson,35,-1.4278,10.0,161,pass
 401934114,Austin Peay,m.sims,M.Sims,1,1.5921,1.0,11,pass
 401934114,Stephen F. Austin,g.rutherford,G.Rutherford,34,13.3014,20.0,327,pass
+401935634,South Dakota,a.modrzewski,A.Modrzewski,21,1.193,11.0,164,pass
+401935634,South Dakota State,c.mason,C.Mason,20,7.866,9.0,128,pass
+401935635,Montana State,j.lamson,J.Lamson,28,11.7141,16.0,231,pass
+401935635,Stephen F. Austin,g.rutherford,G.Rutherford,46,5.5881,20.0,231,pass
