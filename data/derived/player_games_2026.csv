@@ -15054,6 +15054,22 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874406,Cincinnati,j.french,J.French IV,1,-0.2525,0.0,1,rush
 401874406,Cincinnati,z.johnson,Z.Johnson,1,5.1472,1.0,64,rush
 401874406,Cincinnati,z.perry,Z.Perry,4,3.9584,1.0,58,rush
+401874407,App State,h.hasselbeck,H.Hasselbeck,5,1.634,2.0,53,rush
+401874407,App State,j.lewis,J.Lewis,15,0.7676,10.0,68,rush
+401874407,App State,m.singleton,M.Singleton,4,1.5929,2.0,16,rush
+401874407,App State,t.webb,T.Webb,1,4.166,1.0,52,rush
+401874407,Middle Tennessee,a.butts,A.Butts,1,3.0983,1.0,14,rush
+401874407,Middle Tennessee,a.martin,A.Martin Jr.,9,-1.2239,3.0,38,rush
+401874407,Middle Tennessee,t.brown,T.Brown Jr.,8,-2.1429,3.0,31,rush
+401874408,Texas State,b.jackson,B.Jackson,9,7.1502,7.0,78,rush
+401874408,Texas State,b.sparks,B.Sparks,1,-0.2426,0.0,2,rush
+401874408,Texas State,d.jackson,D.Jackson,2,1.5284,1.0,8,rush
+401874408,Texas State,t.burgess,T.Burgess Jr.,12,4.7366,8.0,81,rush
+401874408,Western Michigan,a.green,A.Green,2,-0.0411,2.0,9,rush
+401874408,Western Michigan,c.cabana,C.Cabana,7,-6.0975,0.0,-3,rush
+401874408,Western Michigan,c.dawkins,C.Dawkins,2,1.0557,2.0,8,rush
+401874408,Western Michigan,d.triplett,D.Triplett,6,-2.6488,2.0,15,rush
+401874408,Western Michigan,m.reynolds,M.Reynolds,5,-0.6331,1.0,7,rush
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,12,-0.4769,3.0,26,rush
 401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,2,-2.1637,0.0,-4,rush
 401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-2.5485,1.0,19,rush
@@ -41907,6 +41923,34 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874406,Cincinnati,j.williams,J.Williams,1,2.5278,1.0,18,target
 401874406,Cincinnati,l.fenner,L.Fenner,7,-3.3436,3.0,45,target
 401874406,Cincinnati,z.perry,Z.Perry,2,-1.0315,0.0,1,target
+401874407,App State,a.sanchez,A.Sanchez,1,1.962,1.0,10,target
+401874407,App State,c.lofton,C.Lofton,7,7.3524,4.0,103,target
+401874407,App State,d.fugitt,D.Fugitt,1,1.9294,1.0,37,target
+401874407,App State,j.grier,J.Grier,5,2.4362,3.0,37,target
+401874407,App State,j.lewis,J.Lewis,2,1.6778,2.0,26,target
+401874407,App State,l.douglas,L.Douglas,4,-1.4686,1.0,15,target
+401874407,App State,n.branch,N.Branch,3,0.123,1.0,15,target
+401874407,Middle Tennessee,a.jones,A.Jones,4,2.4811,1.0,21,target
+401874407,Middle Tennessee,a.martin,A.Martin Jr.,1,-1.1527,0.0,0,target
+401874407,Middle Tennessee,e.poticher,E.Poticher,1,1.0125,1.0,5,target
+401874407,Middle Tennessee,k.perdue,K.Perdue,2,1.9806,2.0,18,target
+401874407,Middle Tennessee,n.clifton,N.Clifton,5,-2.736,1.0,15,target
+401874407,Middle Tennessee,s.fleming,S.Fleming,1,-0.6509,0.0,0,target
+401874407,Middle Tennessee,t.brown,T.Brown Jr.,3,0.8457,1.0,11,target
+401874407,Middle Tennessee,z.butler,Z.Butler,5,3.9465,3.0,58,target
+401874408,Texas State,a.battle,A.Battle Jr,2,0.8442,1.0,1,target
+401874408,Texas State,b.smith,B.Smith,1,-0.9107,0.0,0,target
+401874408,Texas State,b.sparks,B.Sparks,6,-0.2553,2.0,29,target
+401874408,Texas State,d.crowe,D.Crowe,1,0.3949,1.0,6,target
+401874408,Texas State,t.burgess,T.Burgess Jr.,2,1.5338,1.0,21,target
+401874408,Texas State,t.cusano,T.Cusano,4,3.1043,3.0,61,target
+401874408,Texas State,txs40,TXS40,1,-0.6136,0.0,0,target
+401874408,Texas State,z.sample,Z.Sample,5,0.4983,2.0,53,target
+401874408,Western Michigan,b.brooks,B.Brooks,5,-1.0439,2.0,26,target
+401874408,Western Michigan,c.cabana,C.Cabana,2,3.196,2.0,19,target
+401874408,Western Michigan,e.nelson,E.Nelson,7,4.5036,4.0,50,target
+401874408,Western Michigan,n.levicki,N.Levicki,4,7.3743,2.0,82,target
+401874408,Western Michigan,t.marshall,T.Marshall,2,-5.05,0.0,0,target
 401874421,Prairie View A&M,b.finney,B.Finney,1,1.0272,1.0,12,target
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,4,5.0852,1.0,58,target
 401874421,Prairie View A&M,c.fitzgerald,C.Fitzgerald,5,-1.9488,1.0,5,target
@@ -46821,6 +46865,11 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874406,Alabama,k.russell,K.Russell,35,16.2927,20.0,178,pass
 401874406,Cincinnati,j.french,J.French IV,31,0.09,13.0,166,pass
 401874406,Cincinnati,j.smith,J.Smith,1,-0.8737,0.0,0,pass
+401874407,App State,h.hasselbeck,H.Hasselbeck,1,-0.969,0.0,0,pass
+401874407,App State,m.singleton,M.Singleton,23,14.4206,13.0,240,pass
+401874407,Middle Tennessee,r.williams,R.Williams,25,-3.2872,10.0,151,pass
+401874408,Texas State,b.jackson,B.Jackson,22,4.596,10.0,171,pass
+401874408,Western Michigan,m.reynolds,M.Reynolds,25,4.4535,10.0,155,pass
 401874421,Prairie View A&M,t.carter,T.Carter,31,25.4473,12.0,343,pass
 401874421,South Carolina State,k.watson,Keely Watson,42,-13.6759,13.0,269,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
