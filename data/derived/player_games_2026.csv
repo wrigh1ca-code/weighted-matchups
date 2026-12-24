@@ -15103,6 +15103,39 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874411,Washington,d.williams,D.Williams Jr.,6,6.2658,4.0,46,rush
 401874411,Washington,j.limar,J.Limar,5,-6.9034,0.0,-10,rush
 401874411,Washington,k.eldridge,K.Eldridge,2,2.0875,2.0,7,rush
+401874412,Jacksonville State,j.likely,J.Likely,1,0.6967,1.0,13,rush
+401874412,Jacksonville State,j.moran,J.Moran,1,1.9345,1.0,5,rush
+401874412,Jacksonville State,j.savage,J.Savage,6,-1.9079,1.0,11,rush
+401874412,Jacksonville State,k.lando,K.Lando,5,-0.0416,2.0,14,rush
+401874412,Louisiana,k.smith,K.Smith,14,-2.5136,3.0,49,rush
+401874412,Louisiana,l.winfield,L.Winfield,17,4.3092,9.0,64,rush
+401874412,Louisiana,s.blanco,S.Blanco,23,3.6734,8.0,114,rush
+401874412,Louisiana,t.chaney,T.Chaney,2,4.3514,2.0,35,rush
+401874413,Air Force,e.medders,E.Medders,10,6.038,5.0,77,rush
+401874413,Air Force,g.ladue,G.LaDue,5,3.8116,4.0,46,rush
+401874413,Air Force,k.sack,K.Sack,3,3.6799,2.0,13,rush
+401874413,Air Force,m.hayes,M.Hayes,2,1.0752,1.0,10,rush
+401874413,Air Force,m.long,M.Long,3,-0.7173,0.0,6,rush
+401874413,Air Force,m.quin,M.Quin,1,0.0909,1.0,5,rush
+401874413,Air Force,o.allen,O.Allen,4,2.391,2.0,22,rush
+401874413,Air Force,r.conti,R.Conti,5,1.5829,1.0,25,rush
+401874413,UTSA,b.high,B.High Jr.,2,-1.0405,0.0,5,rush
+401874413,UTSA,j.solitaire,J.Solitaire,3,-0.1031,1.0,12,rush
+401874413,UTSA,o.mccown,O.McCown,1,-4.5416,0.0,0,rush
+401874413,UTSA,w.henderson,W.Henderson III,3,-1.0943,0.0,5,rush
+401874414,Liberty,d.copeland,D.Copeland,1,0.1088,1.0,5,rush
+401874414,Liberty,d.purdie,D.Purdie,10,3.938,6.0,80,rush
+401874414,Liberty,e.vasko,E.Vasko,2,1.6764,1.0,6,rush
+401874414,Liberty,j.belford,J.Belford,1,-1.3101,0.0,-1,rush
+401874414,Liberty,j.coleman,J.Coleman,7,4.6845,5.0,59,rush
+401874414,Liberty,j.davis,J.Davis,1,0.11,1.0,5,rush
+401874414,Liberty,k.udoh,K.Udoh,2,0.005,1.0,8,rush
+401874414,Liberty,t.kellman,T.Kellman,9,0.7068,5.0,37,rush
+401874414,New Mexico,c.mathews,C.Mathews,3,2.6743,2.0,39,rush
+401874414,New Mexico,d.buchanan,D.Buchanan,4,0.658,1.0,17,rush
+401874414,New Mexico,k.sibley,K.Sibley,15,6.7808,7.0,162,rush
+401874414,New Mexico,l.moga,L.Moga,2,3.0886,1.0,37,rush
+401874414,New Mexico,t.fa'avae,T.Fa'avae,1,-0.8853,0.0,-2,rush
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,12,-0.4769,3.0,26,rush
 401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,2,-2.1637,0.0,-4,rush
 401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-2.5485,1.0,19,rush
@@ -15165,6 +15198,15 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401913104,Oklahoma Panhandle,j.cason,J.Cason,1,-0.8015,0.0,-1,rush
 401913104,Oklahoma Panhandle,j.hutcheson,J.Hutcheson,1,-0.2284,0.0,2,rush
 401913104,Oklahoma Panhandle,t.smith,T.Smith,2,0.6095,1.0,2,rush
+401915245,Oregon State,a.butler,A.Butler,2,0.0106,1.0,9,rush
+401915245,Oregon State,a.newberry,A.Newberry,2,-0.396,1.0,6,rush
+401915245,Oregon State,j.reichle,J.Reichle,12,6.4394,5.0,64,rush
+401915245,Oregon State,k.glass,K.Glass,10,-0.2385,5.0,37,rush
+401915245,Stanford,c.hampton,C.Hampton,5,-1.2018,1.0,16,rush
+401915245,Stanford,m.ford,M.Ford,23,-2.7529,12.0,74,rush
+401915245,Stanford,m.mitchell,M.Mitchell Jr.,1,2.8564,1.0,11,rush
+401915245,Stanford,s.irvin,S.Irvin,4,-0.3914,2.0,14,rush
+401915245,Stanford,t.altahir,T.Altahir,1,-0.3426,0.0,-1,rush
 401915931,Chicago State,c.lee,C.Lee,9,4.9162,6.0,34,rush
 401915931,Chicago State,j.tiberi,J.Tiberi,1,0.763,1.0,6,rush
 401915931,Chicago State,t.hartwell,Tre' Hartwell,2,2.715,2.0,17,rush
@@ -42043,6 +42085,48 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874411,Washington,j.limar,J.Limar,1,0.0743,1.0,5,target
 401874411,Washington,k.eldridge,K.Eldridge,1,1.0109,1.0,3,target
 401874411,Washington,t.davis,T.Davis,5,-1.0975,1.0,35,target
+401874412,Jacksonville State,c.nix,C.Nix,1,-0.2978,0.0,0,target
+401874412,Jacksonville State,d.cannon,D.Cannon,5,3.0749,3.0,54,target
+401874412,Jacksonville State,d.johnson,D.Johnson,9,4.5093,4.0,81,target
+401874412,Jacksonville State,j.likely,J.Likely,1,0.813,1.0,26,target
+401874412,Jacksonville State,j.savage,J.Savage,4,0.6933,2.0,19,target
+401874412,Jacksonville State,l.gilbert,L.Gilbert,4,-0.7672,1.0,17,target
+401874412,Jacksonville State,r.johnson,R.Johnson,4,3.2792,2.0,39,target
+401874412,Louisiana,k.smith,K.Smith,1,-0.1463,0.0,4,target
+401874412,Louisiana,k.wade,K.Wade,1,0.2392,1.0,11,target
+401874412,Louisiana,l.strother,L.Strother,1,1.8345,1.0,33,target
+401874412,Louisiana,s.blanco,S.Blanco,2,0.4984,1.0,17,target
+401874412,Louisiana,s.sampson,S.Sampson Jr.,7,0.9116,2.0,59,target
+401874412,Louisiana,t.chaney,T.Chaney,4,3.3213,3.0,47,target
+401874412,Louisiana,t.gawlik,T.Gawlik,1,1.7458,1.0,11,target
+401874413,Air Force,e.medders,E.Medders,2,2.2398,2.0,47,target
+401874413,Air Force,m.hayes,M.Hayes,1,0.4177,1.0,22,target
+401874413,UTSA,a.wilson,A.Wilson,3,-0.9067,0.0,0,target
+401874413,UTSA,b.young,B.Young Jr.,5,1.0622,2.0,33,target
+401874413,UTSA,c.dupree,C.Dupree,3,2.0515,2.0,24,target
+401874413,UTSA,j.hardy,J.Hardy,2,-0.9018,0.0,0,target
+401874413,UTSA,m.campbell,M.Campbell,1,1.4049,1.0,17,target
+401874413,UTSA,w.henderson,W.Henderson III,1,-0.5662,0.0,0,target
+401874414,Liberty,d.copeland,D.Copeland,5,-0.1623,1.0,8,target
+401874414,Liberty,j.coleman,J.Coleman,1,-0.3623,0.0,0,target
+401874414,Liberty,j.monteiro,J.Monteiro,1,0.9751,1.0,8,target
+401874414,Liberty,j.person,J.Person,5,4.2344,3.0,35,target
+401874414,Liberty,l.johnson,L.Johnson,3,-1.6009,1.0,5,target
+401874414,Liberty,lib30,LIB30,1,-0.3716,0.0,0,target
+401874414,Liberty,m.jackson,M.Jackson,16,6.7872,5.0,95,target
+401874414,Liberty,r.cunningham,R.Cunningham,5,-0.7047,2.0,26,target
+401874414,Liberty,t.kellman,T.Kellman,1,-0.7472,0.0,1,target
+401874414,Liberty,unm38,UNM38,1,-0.7829,0.0,0,target
+401874414,Liberty,z.wimbush,Z.Wimbush,1,-0.8948,0.0,0,target
+401874414,New Mexico,b.george,B.George,6,1.0462,3.0,29,target
+401874414,New Mexico,c.keith,C.Keith,4,-2.7365,0.0,0,target
+401874414,New Mexico,d.buchanan,D.Buchanan,3,1.3839,1.0,11,target
+401874414,New Mexico,d.darling,D.Darling,4,2.0547,3.0,43,target
+401874414,New Mexico,k.sibley,K.Sibley,2,0.3369,1.0,7,target
+401874414,New Mexico,m.williams,M.Williams,3,1.4447,1.0,41,target
+401874414,New Mexico,t.moore,T.Moore,1,-0.1553,0.0,2,target
+401874414,New Mexico,t.walsh,T.Walsh,3,1.8946,2.0,25,target
+401874414,New Mexico,z.smith,Z.Smith,2,2.921,2.0,29,target
 401874421,Prairie View A&M,b.finney,B.Finney,1,1.0272,1.0,12,target
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,4,5.0852,1.0,58,target
 401874421,Prairie View A&M,c.fitzgerald,C.Fitzgerald,5,-1.9488,1.0,5,target
@@ -42159,6 +42243,29 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401913104,Oklahoma Panhandle,j.hutcheson,J.Hutcheson,1,-0.1771,0.0,0,target
 401913104,Oklahoma Panhandle,j.lewis,J.Lewis,3,0.9916,1.0,15,target
 401913104,Oklahoma Panhandle,m.jackson,M.Jackson,1,0.3989,1.0,6,target
+401915245,Oregon State,a.butler,A.Butler,2,3.4056,1.0,47,target
+401915245,Oregon State,a.mcdaniel,A.McDaniel,5,0.0728,2.0,30,target
+401915245,Oregon State,a.newberry,A.Newberry,2,-0.2628,0.0,6,target
+401915245,Oregon State,b.hampton,B.Hampton,1,-0.4764,0.0,0,target
+401915245,Oregon State,c.thomas,C.Thomas,5,4.0237,3.0,60,target
+401915245,Oregon State,d.temple,D.Temple,5,3.3839,3.0,45,target
+401915245,Oregon State,e.olsen,E.Olsen,4,1.8149,3.0,23,target
+401915245,Oregon State,j.legree,J.Legree,4,1.6078,2.0,32,target
+401915245,Oregon State,j.powell,J.Powell,3,-1.1532,2.0,21,target
+401915245,Oregon State,j.reichle,J.Reichle,1,-0.1143,0.0,4,target
+401915245,Oregon State,k.glass,K.Glass,4,3.2633,2.0,19,target
+401915245,Stanford,a.black,A.Black,2,0.5578,1.0,11,target
+401915245,Stanford,a.joseph,A.Joseph,3,3.032,2.0,30,target
+401915245,Stanford,b.blackburn,B.Blackburn,3,-0.0786,1.0,11,target
+401915245,Stanford,c.high,C.High,3,4.5168,2.0,48,target
+401915245,Stanford,c.holt,C.Holt,3,-1.6014,0.0,3,target
+401915245,Stanford,j.butler,J.Butler,1,0.3376,1.0,7,target
+401915245,Stanford,j.hall,J.Hall,4,8.8443,3.0,99,target
+401915245,Stanford,j.onovughe,J.Onovughe,4,4.0999,2.0,64,target
+401915245,Stanford,m.ford,M.Ford,3,2.9598,1.0,47,target
+401915245,Stanford,n.brown,N.Brown,3,-0.1022,0.0,11,target
+401915245,Stanford,s.irvin,S.Irvin,3,-0.7586,0.0,8,target
+401915245,Stanford,w.lugolobi,W.Lugolobi,1,0.835,1.0,10,target
 401915931,Chicago State,a.powell,A.Powell,6,5.0973,4.0,61,target
 401915931,Chicago State,c.lee,C.Lee,3,-0.1542,1.0,15,target
 401915931,Chicago State,d.mathews,D.Mathews,1,-0.1829,0.0,2,target
@@ -46975,6 +47082,15 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874411,Washington,d.roebuck,D.Roebuck,1,1.6419,1.0,16,pass
 401874411,Washington,d.williams,D.Williams Jr.,37,5.988,15.0,253,pass
 401874411,Washington,e.brown,E.Brown,2,-0.3219,0.0,-3,pass
+401874412,Jacksonville State,c.nix,C.Nix,2,3.6548,2.0,25,pass
+401874412,Jacksonville State,j.moran,J.Moran,31,-7.3575,13.0,228,pass
+401874412,Louisiana,l.winfield,L.Winfield,19,-3.6434,10.0,264,pass
+401874413,Air Force,e.medders,E.Medders,3,2.2553,2.0,53,pass
+401874413,Air Force,m.hayes,M.Hayes,1,0.7115,1.0,22,pass
+401874413,UTSA,o.mccown,O.McCown,15,2.1439,5.0,74,pass
+401874414,Liberty,d.purdie,D.Purdie,40,-3.2769,12.0,163,pass
+401874414,Liberty,j.davis,J.Davis,5,-0.0964,2.0,29,pass
+401874414,New Mexico,l.moga,L.Moga,30,5.5806,13.0,180,pass
 401874421,Prairie View A&M,t.carter,T.Carter,31,25.4473,12.0,343,pass
 401874421,South Carolina State,k.watson,Keely Watson,42,-13.6759,13.0,269,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
@@ -46992,6 +47108,9 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401896385,Miles,b.vandiver,B.Vandiver,20,6.5687,7.0,137,pass
 401913104,Incarnate Word,e.brown,E.Brown,6,10.3084,3.0,127,pass
 401913104,Oklahoma Panhandle,t.smith,T.Smith,15,-2.8115,3.0,22,pass
+401915245,Oregon State,m.murphy,M.Murphy,39,1.505,20.0,352,pass
+401915245,Stanford,d.warren,D.Warren,34,16.4336,15.0,362,pass
+401915245,Stanford,m.mitchell,M.Mitchell Jr.,1,-0.5578,0.0,0,pass
 401915931,Chicago State,j.tiberi,J.Tiberi,25,10.9397,12.0,249,pass
 401915931,Virginia Lynchburg,j.carney,J.Carney III,20,-7.3055,9.0,92,pass
 401917058,Campbell,k.sixkiller,K.Sixkiller,46,-7.9054,22.0,363,pass
