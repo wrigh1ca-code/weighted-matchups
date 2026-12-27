@@ -15161,6 +15161,43 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874416,UNLV,j.thomas,J.Thomas,4,-0.6798,1.0,15,rush
 401874416,UNLV,k.mcgee,K.McGee,1,2.5483,1.0,14,rush
 401874416,UNLV,s.vann,S.Vann,1,-0.0486,0.0,4,rush
+401874417,Northwestern,c.komolafe,C.Komolafe,15,1.8515,5.0,105,rush
+401874417,Northwestern,j.himon,J.Himon II,6,-3.4107,1.0,-6,rush
+401874417,Northwestern,n.marchiol,N.Marchiol,6,3.8461,2.0,64,rush
+401874417,Virginia,b.pribula,B.Pribula,14,-1.9224,7.0,70,rush
+401874417,Virginia,j.middlebrook,J.Middlebrook,15,10.318,13.0,88,rush
+401874417,Virginia,k.courtney,K.Courtney,1,-0.312,1.0,4,rush
+401874417,Virginia,s.beebe,S.Beebe,2,-1.1353,0.0,3,rush
+401874417,Virginia,x.brown,X.Brown,9,4.1839,5.0,61,rush
+401874418,James Madison,j.evans,J.Evans,13,9.8207,9.0,99,rush
+401874418,James Madison,n.herman,N.Herman,2,0.9706,2.0,11,rush
+401874418,James Madison,s.cromwell,S.Cromwell,23,-11.8081,4.0,46,rush
+401874418,Pittsburgh,b.jackson,B.Jackson,8,-0.1817,4.0,26,rush
+401874418,Pittsburgh,c.dailey,C.Dailey,1,-0.0792,0.0,1,rush
+401874418,Pittsburgh,d.ferguson,D.Ferguson Jr.,8,-0.7553,4.0,31,rush
+401874418,Pittsburgh,j.turner,J.Turner,7,-3.3887,1.0,15,rush
+401874418,Pittsburgh,l.wright,L.Wright,4,-0.8135,1.0,6,rush
+401874419,Illinois,a.laughery,A.Laughery,5,2.6705,4.0,24,rush
+401874419,Illinois,c.boyd,C.Boyd,2,1.3768,2.0,16,rush
+401874419,Illinois,c.wyche,C.Wyche II,15,4.0304,9.0,101,rush
+401874419,Illinois,d.eisenmenger,D.Eisenmenger,4,0.2642,0.0,19,rush
+401874419,Illinois,j.anderson,J.Anderson,27,1.0907,14.0,103,rush
+401874419,North Carolina,b.hall,B.Hall,3,0.1826,1.0,11,rush
+401874419,North Carolina,d.june,D.June,6,-0.3839,2.0,30,rush
+401874419,North Carolina,j.jefferson,J.Jefferson,2,3.2018,2.0,31,rush
+401874419,North Carolina,j.troupe,J.Troupe,3,2.2537,2.0,27,rush
+401874419,North Carolina,t.burgess,T.Burgess,4,-2.8406,3.0,43,rush
+401874420,Central Michigan,b.townsend,B.Townsend,1,-0.4215,0.0,2,rush
+401874420,Central Michigan,j.clerveaux,J.Clerveaux,18,6.8715,7.0,114,rush
+401874420,Central Michigan,m.beamon,M.Beamon,4,5.1542,3.0,27,rush
+401874420,Central Michigan,n.woodford,N.Woodford,19,0.6355,10.0,97,rush
+401874420,Marshall,c.rio-wilson,C.Del Rio-Wilson,3,3.5694,2.0,12,rush
+401874420,Marshall,d.tamarez,D.Tamarez,1,-0.8305,0.0,0,rush
+401874420,Marshall,j.barbie,J.Barbie,7,-1.242,1.0,23,rush
+401874420,Marshall,j.price,J.Price,2,0.9935,1.0,26,rush
+401874420,Marshall,t.lester,T.Lester,10,10.0345,6.0,130,rush
+401874420,Marshall,x.turner-bradshaw,X.Turner-Bradshaw,1,0.6174,1.0,9,rush
+401874420,Marshall,z.turner,Z.Turner,7,-0.3066,2.0,38,rush
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,12,-0.4769,3.0,26,rush
 401874421,Prairie View A&M,d.mcdaniel,D.McDaniel,2,-2.1637,0.0,-4,rush
 401874421,Prairie View A&M,j.kuykendall,J.Kuykendall,6,-2.5485,1.0,19,rush
@@ -15174,6 +15211,18 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874421,South Carolina State,r.brown,R.Brown,14,0.7775,7.0,57,rush
 401874421,South Carolina State,r.robinson,R.Robinson,2,2.9506,2.0,4,rush
 401874421,South Carolina State,t.smith,T.Smith,5,-0.6851,2.0,20,rush
+401874422,Minnesota,d.taylor,D.Taylor,9,-4.3123,2.0,14,rush
+401874422,Minnesota,m.shikenjanski,M.Shikenjanski,4,-0.1503,1.0,18,rush
+401874422,Minnesota,q.hendryx,Q.Hendryx,1,-0.8,0.0,-4,rush
+401874422,Minnesota,r.voss,R.Voss,1,-0.5432,0.0,-1,rush
+401874422,Minnesota,t.thomas,T.Thomas,6,-1.2194,2.0,20,rush
+401874422,Minnesota,x.ford,X.Ford,6,2.3439,5.0,26,rush
+401874422,UCF,a.barnett,A.Barnett III,7,1.3007,3.0,44,rush
+401874422,UCF,d.thomas,D.Thomas Jr.,1,0.71,1.0,9,rush
+401874422,UCF,d.watson,D.Watson,12,0.2586,4.0,49,rush
+401874422,UCF,l.chambers,L.Chambers,5,-0.6598,2.0,5,rush
+401874422,UCF,r.marriott,R.Marriott,4,0.9064,1.0,20,rush
+401874422,UCF,t.swint,T.Swint,7,-1.9794,3.0,17,rush
 401891330,Chicago State,c.lee,C.Lee,1,-0.8015,0.0,-1,rush
 401891330,Chicago State,j.tiberi,J.Tiberi,2,1.1343,1.0,6,rush
 401891330,Chicago State,m.dabney,M.Dabney Jr,3,-0.6281,1.0,11,rush
@@ -42189,6 +42238,66 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874416,UNLV,t.lyons,T.Lyons,6,1.798,4.0,32,target
 401874416,UNLV,t.reddicks,T.Reddicks,3,2.0737,1.0,28,target
 401874416,UNLV,v.carner,V.Carner,2,1.6313,1.0,44,target
+401874417,Northwestern,c.komolafe,C.Komolafe,3,-1.1405,0.0,6,target
+401874417,Northwestern,d.wagner,D.Wagner,1,2.4386,1.0,5,target
+401874417,Northwestern,g.wilde,G.Wilde,11,7.0495,7.0,84,target
+401874417,Northwestern,h.eligon,H.Eligon II,1,-0.2989,0.0,0,target
+401874417,Northwestern,j.himon,J.Himon II,2,-0.1054,0.0,5,target
+401874417,Northwestern,l.dehnicke,L.Dehnicke,5,-0.7158,1.0,27,target
+401874417,Virginia,c.cox,C.Cox,1,0.4837,1.0,8,target
+401874417,Virginia,d.cope,D.Cope,1,-0.162,0.0,3,target
+401874417,Virginia,d.martin,D.Martin,3,5.1866,3.0,37,target
+401874417,Virginia,d.twitty,D.Twitty,2,1.8081,2.0,34,target
+401874417,Virginia,i.robinson,I.Robinson,4,-1.9156,1.0,7,target
+401874417,Virginia,j.gibson,J.Gibson,7,-2.3223,2.0,23,target
+401874417,Virginia,j.middlebrook,J.Middlebrook,6,0.2536,2.0,27,target
+401874417,Virginia,j.rogers,J.Rogers,1,-0.6247,0.0,0,target
+401874417,Virginia,k.courtney,K.Courtney,5,-4.3802,1.0,9,target
+401874418,James Madison,c.keller,C.Keller,1,-0.2066,0.0,3,target
+401874418,James Madison,c.scott,C.Scott,5,4.0622,3.0,69,target
+401874418,James Madison,j.harrison,J.Harrison,4,5.1193,2.0,70,target
+401874418,James Madison,n.grevious,N.Grevious,3,4.6545,2.0,35,target
+401874418,James Madison,n.herman,N.Herman,2,-1.121,0.0,5,target
+401874418,James Madison,s.cromwell,S.Cromwell,3,-0.8378,1.0,6,target
+401874418,James Madison,t.miller,T.Miller,1,1.8851,1.0,10,target
+401874418,James Madison,up,UP,1,-0.5536,0.0,0,target
+401874418,Pittsburgh,c.hicks,C.Hicks,5,-5.9663,0.0,0,target
+401874418,Pittsburgh,c.kent,C.Kent,8,2.9117,2.0,50,target
+401874418,Pittsburgh,c.lee,C.Lee,6,4.0196,3.0,84,target
+401874418,Pittsburgh,d.ferguson,D.Ferguson Jr.,3,-1.22,0.0,10,target
+401874418,Pittsburgh,d.mccray,D.McCray,7,3.1242,3.0,54,target
+401874418,Pittsburgh,j.cook,J.Cook,1,-0.2091,0.0,2,target
+401874418,Pittsburgh,l.wright,L.Wright,3,0.9763,1.0,10,target
+401874418,Pittsburgh,m.knight,M.Knight,4,0.3774,1.0,18,target
+401874418,Pittsburgh,t.kinsler,T.Kinsler,1,-0.8754,0.0,0,target
+401874419,Illinois,a.laughery,A.Laughery,1,1.1962,1.0,9,target
+401874419,Illinois,b.thurman,B.Thurman,4,7.4704,4.0,38,target
+401874419,Illinois,b.trimble,B.Trimble,5,2.3866,3.0,42,target
+401874419,Illinois,c.abney,C.Abney,3,2.3731,3.0,18,target
+401874419,Illinois,d.stoffel,D.Stoffel,2,3.3854,2.0,12,target
+401874419,Illinois,e.kasper,E.Kasper,1,0.0532,0.0,5,target
+401874419,Illinois,t.robinson,T.Robinson,6,7.0051,5.0,102,target
+401874419,North Carolina,j.shipp,J.Shipp,13,5.0646,6.0,113,target
+401874419,North Carolina,j.troupe,J.Troupe,1,-0.6136,0.0,0,target
+401874419,North Carolina,m.humphrey,M.Humphrey,2,1.6236,1.0,16,target
+401874419,North Carolina,s.easter,S.Easter,1,2.0523,1.0,16,target
+401874419,North Carolina,t.kekahuna,T.Kekahuna,2,2.3361,1.0,15,target
+401874420,Central Michigan,b.naves,B.Naves,1,-0.703,0.0,0,target
+401874420,Central Michigan,b.townsend,B.Townsend,2,0.4448,1.0,18,target
+401874420,Central Michigan,c.payne,C.Payne,1,1.3817,1.0,9,target
+401874420,Central Michigan,d.febres,D.Febres,7,0.399,2.0,26,target
+401874420,Central Michigan,j.clerveaux,J.Clerveaux,1,-0.5882,0.0,-3,target
+401874420,Central Michigan,j.ruffin,J.Ruffin,2,4.6816,2.0,40,target
+401874420,Central Michigan,m.peters,M.Peters,1,0.1588,0.0,7,target
+401874420,Central Michigan,n.woodford,N.Woodford,2,-0.8592,0.0,6,target
+401874420,Central Michigan,t.vanderleest,T.Vanderleest,1,-0.4346,0.0,0,target
+401874420,Marshall,c.culliver,C.Culliver,3,5.4161,3.0,43,target
+401874420,Marshall,c.hamilton,C.Hamilton,1,-1.1388,0.0,0,target
+401874420,Marshall,d.tamarez,D.Tamarez,1,-0.0806,0.0,4,target
+401874420,Marshall,j.barbie,J.Barbie,1,2.3348,1.0,19,target
+401874420,Marshall,o.sweeney,O.Sweeney,1,-0.2907,0.0,0,target
+401874420,Marshall,t.payne,T.Payne,4,1.5091,3.0,19,target
+401874420,Marshall,x.turner-bradshaw,X.Turner-Bradshaw,7,7.3384,4.0,85,target
 401874421,Prairie View A&M,b.finney,B.Finney,1,1.0272,1.0,12,target
 401874421,Prairie View A&M,c.bingmon,C.Bingmon,4,5.0852,1.0,58,target
 401874421,Prairie View A&M,c.fitzgerald,C.Fitzgerald,5,-1.9488,1.0,5,target
@@ -42208,6 +42317,21 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874421,South Carolina State,s.burgess,S.Burgess,3,3.4858,2.0,44,target
 401874421,South Carolina State,t.hillman,T.Hillman,6,-3.0545,0.0,14,target
 401874421,South Carolina State,t.smith,T.Smith,2,-0.7664,0.0,2,target
+401874422,Minnesota,d.taylor,D.Taylor,5,1.967,3.0,37,target
+401874422,Minnesota,j.smith,J.Smith,6,2.2789,3.0,34,target
+401874422,Minnesota,j.tracy,J.Tracy,5,0.9423,2.0,23,target
+401874422,Minnesota,n.jennings,N.Jennings,3,-1.088,1.0,12,target
+401874422,Minnesota,p.walsh,P.Walsh,2,0.0441,0.0,7,target
+401874422,Minnesota,r.voss,R.Voss,2,-0.5184,1.0,9,target
+401874422,UCF,c.piening,C.Piening,2,-4.8636,0.0,2,target
+401874422,UCF,c.rollerson,C.Rollerson,3,8.4805,2.0,100,target
+401874422,UCF,d.thomas,D.Thomas Jr.,6,-3.0283,2.0,17,target
+401874422,UCF,d.wade,D.Wade,2,-1.1116,0.0,0,target
+401874422,UCF,j.derry,J.Derry,9,8.383,5.0,85,target
+401874422,UCF,min20,MIN20,1,-0.4605,0.0,0,target
+401874422,UCF,t.hornes,T.Hornes,4,1.9401,2.0,32,target
+401874422,UCF,t.swint,T.Swint,1,0.859,0.0,9,target
+401874422,UCF,w.charles,W.Charles,1,-0.1644,0.0,4,target
 401891330,Chicago State,a.powell,A.Powell,1,-0.8515,0.0,0,target
 401891330,Chicago State,a.winston,A.Winston Jr.,1,-0.1253,0.0,0,target
 401891330,Chicago State,c.lee,C.Lee,2,-0.6146,0.0,-1,target
@@ -47158,8 +47282,21 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874416,San Diego State,s.saunders,S.Saunders,28,-7.5717,8.0,209,pass
 401874416,UNLV,a.orji,A.Orji,1,-0.3947,0.0,-4,pass
 401874416,UNLV,j.arnold,J.Arnold,30,18.2876,13.0,291,pass
+401874417,Northwestern,n.marchiol,N.Marchiol,26,-1.5632,9.0,112,pass
+401874417,Virginia,b.pribula,B.Pribula,35,-14.333,13.0,161,pass
+401874418,James Madison,j.evans,J.Evans,24,4.3535,11.0,210,pass
+401874418,Pittsburgh,b.jackson,B.Jackson,34,-1.1825,10.0,210,pass
+401874418,Pittsburgh,c.dailey,C.Dailey,6,-2.6683,1.0,24,pass
+401874419,Illinois,d.eisenmenger,D.Eisenmenger,25,20.6326,18.0,220,pass
+401874419,North Carolina,t.burgess,T.Burgess,19,10.463,9.0,160,pass
+401874420,Central Michigan,m.beamon,M.Beamon,22,-3.9907,6.0,88,pass
+401874420,Marshall,c.rio-wilson,C.Del Rio-Wilson,3,-2.2187,2.0,19,pass
+401874420,Marshall,z.turner,Z.Turner,16,13.0017,9.0,147,pass
 401874421,Prairie View A&M,t.carter,T.Carter,31,25.4473,12.0,343,pass
 401874421,South Carolina State,k.watson,Keely Watson,42,-13.6759,13.0,269,pass
+401874422,Minnesota,m.shikenjanski,M.Shikenjanski,28,-4.8321,11.0,133,pass
+401874422,UCF,a.barnett,A.Barnett III,23,-0.0737,8.0,146,pass
+401874422,UCF,r.marriott,R.Marriott,11,2.454,3.0,81,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
 401891330,Southern Utah,j.stevens,J.Stevens,2,3.6471,2.0,27,pass
 401891330,Southern Utah,w.burns,W.Burns,10,4.8377,5.0,91,pass
