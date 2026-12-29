@@ -15223,6 +15223,16 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874422,UCF,l.chambers,L.Chambers,5,-0.6598,2.0,5,rush
 401874422,UCF,r.marriott,R.Marriott,4,0.9064,1.0,20,rush
 401874422,UCF,t.swint,T.Swint,7,-1.9794,3.0,17,rush
+401874423,Army,b.luter,B.Luter,17,5.2685,10.0,127,rush
+401874423,Army,c.hellums,C.Hellums,16,9.8973,11.0,65,rush
+401874423,Army,c.smith,C.Smith,4,0.4472,1.0,20,rush
+401874423,Army,g.nwawuihe,G.Nwawuihe,16,-0.3358,4.0,109,rush
+401874423,Army,j.rendina,J.Rendina,3,-1.3117,1.0,5,rush
+401874423,Army,s.howard,S.Howard,3,-0.4787,1.0,7,rush
+401874423,Army,z.mundell,Z.Mundell,2,-0.4309,0.0,8,rush
+401874423,Virginia Tech,b.baker,B.Baker,2,2.737,1.0,35,rush
+401874423,Virginia Tech,e.grunkemeyer,E.Grunkemeyer,1,-0.1889,0.0,3,rush
+401874423,Virginia Tech,m.mickens,M.Mickens,5,0.1232,2.0,23,rush
 401891330,Chicago State,c.lee,C.Lee,1,-0.8015,0.0,-1,rush
 401891330,Chicago State,j.tiberi,J.Tiberi,2,1.1343,1.0,6,rush
 401891330,Chicago State,m.dabney,M.Dabney Jr,3,-0.6281,1.0,11,rush
@@ -15281,6 +15291,15 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401915245,Stanford,m.mitchell,M.Mitchell Jr.,1,2.8564,1.0,11,rush
 401915245,Stanford,s.irvin,S.Irvin,4,-0.3914,2.0,14,rush
 401915245,Stanford,t.altahir,T.Altahir,1,-0.3426,0.0,-1,rush
+401915453,Arizona,i.mizell,I.Mizell,1,1.9581,1.0,24,rush
+401915453,Arizona,k.reescano,K.Reescano,5,1.1971,2.0,19,rush
+401915453,Arizona,n.fifita,N.Fifita,12,-1.1899,5.0,39,rush
+401915453,Arizona,q.craig,Q.Craig,9,0.1076,4.0,44,rush
+401915453,Duke,c.campbell,C.Campbell Jr.,3,0.7013,1.0,21,rush
+401915453,Duke,d.mahan,D.Mahan,8,-0.9654,4.0,18,rush
+401915453,Duke,j.burton,J.Burton,1,-0.4317,0.0,2,rush
+401915453,Duke,j.tanelus,J.Tanelus,1,-0.1543,0.0,4,rush
+401915453,Duke,n.sheppard,N.Sheppard,16,2.8338,5.0,54,rush
 401915931,Chicago State,c.lee,C.Lee,9,4.9162,6.0,34,rush
 401915931,Chicago State,j.tiberi,J.Tiberi,1,0.763,1.0,6,rush
 401915931,Chicago State,t.hartwell,Tre' Hartwell,2,2.715,2.0,17,rush
@@ -42332,6 +42351,15 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874422,UCF,t.hornes,T.Hornes,4,1.9401,2.0,32,target
 401874422,UCF,t.swint,T.Swint,1,0.859,0.0,9,target
 401874422,UCF,w.charles,W.Charles,1,-0.1644,0.0,4,target
+401874423,Army,s.howard,S.Howard,1,0.0926,0.0,6,target
+401874423,Army,t.olawole,T.Olawole,1,-0.3748,0.0,0,target
+401874423,Army,z.mundell,Z.Mundell,2,2.5613,2.0,27,target
+401874423,Virginia Tech,d.brown,D.Brown,3,-2.3523,1.0,15,target
+401874423,Virginia Tech,j.hairston,J.Hairston,1,1.3313,1.0,12,target
+401874423,Virginia Tech,j.overton,J.Overton,1,-0.9177,0.0,0,target
+401874423,Virginia Tech,l.reynolds,L.Reynolds,1,0.6105,1.0,17,target
+401874423,Virginia Tech,m.jackson,M.Jackson,1,-0.6175,0.0,0,target
+401874423,Virginia Tech,q.brown,Q.Brown,4,-1.089,0.0,17,target
 401891330,Chicago State,a.powell,A.Powell,1,-0.8515,0.0,0,target
 401891330,Chicago State,a.winston,A.Winston Jr.,1,-0.1253,0.0,0,target
 401891330,Chicago State,c.lee,C.Lee,2,-0.6146,0.0,-1,target
@@ -42452,6 +42480,25 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401915245,Stanford,n.brown,N.Brown,3,-0.1022,0.0,11,target
 401915245,Stanford,s.irvin,S.Irvin,3,-0.7586,0.0,8,target
 401915245,Stanford,w.lugolobi,W.Lugolobi,1,0.835,1.0,10,target
+401915453,Arizona,b.phelps,B.Phelps,2,4.7971,2.0,59,target
+401915453,Arizona,c.hunter,C.Hunter,3,1.1062,2.0,23,target
+401915453,Arizona,c.rusk,C.Rusk,3,2.4796,1.0,27,target
+401915453,Arizona,c.smith,C.Smith,2,-0.4874,0.0,9,target
+401915453,Arizona,duke05,DUKE05,1,-0.3521,0.0,0,target
+401915453,Arizona,g.richardson,G.Richardson,9,5.9057,6.0,75,target
+401915453,Arizona,i.mizell,I.Mizell,4,0.7102,3.0,34,target
+401915453,Arizona,k.reescano,K.Reescano,2,1.1965,2.0,15,target
+401915453,Arizona,q.craig,Q.Craig,3,0.5251,2.0,13,target
+401915453,Arizona,s.king,S.King,4,3.6407,3.0,41,target
+401915453,Duke,ariz40,ARIZ40,1,-1.0142,0.0,0,target
+401915453,Duke,b.keefe,B.Keefe,3,1.7276,3.0,48,target
+401915453,Duke,c.campbell,C.Campbell Jr.,2,1.2254,0.0,14,target
+401915453,Duke,j.burton,J.Burton,5,0.8402,2.0,49,target
+401915453,Duke,j.little,J.Little,2,1.5012,1.0,16,target
+401915453,Duke,j.solomon,J.Solomon,8,-0.2204,2.0,96,target
+401915453,Duke,j.taylor,J.Taylor,5,4.7267,3.0,43,target
+401915453,Duke,n.kurisky,N.Kurisky,4,0.4422,1.0,15,target
+401915453,Duke,n.sheppard,N.Sheppard,3,3.0734,2.0,26,target
 401915931,Chicago State,a.powell,A.Powell,6,5.0973,4.0,61,target
 401915931,Chicago State,c.lee,C.Lee,3,-0.1542,1.0,15,target
 401915931,Chicago State,d.mathews,D.Mathews,1,-0.1829,0.0,2,target
@@ -47297,6 +47344,10 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874422,Minnesota,m.shikenjanski,M.Shikenjanski,28,-4.8321,11.0,133,pass
 401874422,UCF,a.barnett,A.Barnett III,23,-0.0737,8.0,146,pass
 401874422,UCF,r.marriott,R.Marriott,11,2.454,3.0,81,pass
+401874423,Army,b.luter,B.Luter,1,-0.3748,0.0,0,pass
+401874423,Army,c.hellums,C.Hellums,3,2.6539,2.0,33,pass
+401874423,Virginia Tech,b.baker,B.Baker,3,-5.3857,0.0,0,pass
+401874423,Virginia Tech,e.grunkemeyer,E.Grunkemeyer,11,-9.1538,3.0,49,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
 401891330,Southern Utah,j.stevens,J.Stevens,2,3.6471,2.0,27,pass
 401891330,Southern Utah,w.burns,W.Burns,10,4.8377,5.0,91,pass
@@ -47315,6 +47366,9 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401915245,Oregon State,m.murphy,M.Murphy,39,1.505,20.0,352,pass
 401915245,Stanford,d.warren,D.Warren,34,16.4336,15.0,362,pass
 401915245,Stanford,m.mitchell,M.Mitchell Jr.,1,-0.5578,0.0,0,pass
+401915453,Arizona,n.fifita,N.Fifita,36,11.812,21.0,277,pass
+401915453,Duke,d.mahan,D.Mahan,33,10.0887,14.0,293,pass
+401915453,Duke,n.sheppard,N.Sheppard,1,1.5505,0.0,14,pass
 401915931,Chicago State,j.tiberi,J.Tiberi,25,10.9397,12.0,249,pass
 401915931,Virginia Lynchburg,j.carney,J.Carney III,20,-7.3055,9.0,92,pass
 401917058,Campbell,k.sixkiller,K.Sixkiller,46,-7.9054,22.0,363,pass
