@@ -204,6 +204,7 @@ def export_colors(season: int) -> None:
 
 
 def export_rankings(season: int, asof: pd.Timestamp, p: Params, pm: PointsModel, bl: Blend | None) -> None:
+    from cbb.net_rankings import net_rankings
     from cbb.rankings import power_ratings
     df = power_ratings(season, asof, p, pm, bl)
     if df is None or df.empty:
@@ -216,10 +217,11 @@ def export_rankings(season: int, asof: pd.Timestamp, p: Params, pm: PointsModel,
         h, a = s[s.homeTeam == t], s[s.awayTeam == t]
         w = int((h.homePoints > h.awayPoints).sum() + (a.awayPoints > a.homePoints).sum())
         return [w, len(h) + len(a) - w]
-    teams = [{"rank": int(r.rank), "team": r.team, "conference": conf.get(r.team), "record": record(r.team),
+    net = net_rankings(season, list(df.team)) or {"through": None, "ranks": {}}
+    teams = [{"rank": int(r.rank), "net": net["ranks"].get(r.team), "team": r.team, "conference": conf.get(r.team), "record": record(r.team),
               "rating": r.rating, "box_rating": r.box_rating, "results_rating": r.results_rating,
               "off": r.off, "dfn": r.dfn, "pace": r.pace, "win_pct": r.win_pct} for r in df.itertuples(index=False)]
-    out = {"season": season, "asof": asof.isoformat(), "teams": teams, "blend": asdict(bl) if bl else None,
+    out = {"season": season, "asof": asof.isoformat(), "net_through": net["through"], "teams": teams, "blend": asdict(bl) if bl else None,
            "results_metric": M.RES_METRIC if bl else None}
     (SITE_DATA / "rankings.json").write_text(json.dumps(_clean(out), separators=(",", ":")))
     print(f"ranked {len(teams)} teams; #1 {teams[0]['team']} ({teams[0]['rating']:+.1f})")

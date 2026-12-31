@@ -35,7 +35,8 @@
   <div class="card rk-card">
     <table class="rk" id="rk">
       <thead><tr>
-        <th scope="col" class="num">#</th>
+        <th scope="col" class="num">Ours</th>
+        <th scope="col" class="num">NET</th>
         <th scope="col">Team</th>
         <th scope="col" class="num">Rating</th>
         <th scope="col" class="num hide-s">Box score</th>
@@ -53,6 +54,7 @@
   <details class="card" style="padding:14px 18px" open>
     <summary style="cursor:pointer;font-weight:600">How to read this table</summary>
     <div class="small" style="margin-top:10px;max-width:780px;display:flex;flex-direction:column;gap:8px">
+      <p style="margin:0"><b>Ours / NET</b>: our rank, then the NCAA's official <a href="https://www.ncaa.com/rankings/basketball-men/d1/ncaa-mens-basketball-net-rankings">NET ranking</a><span id="netasof"></span>. NET is shown for comparison only and doesn't affect our ratings.</p>
       <p style="margin:0"><b>Rating</b>: average projected margin against every other D-I team on a neutral floor, in points vs an average team. It blends the two columns to its right.</p>
       <p style="margin:0"><b>Box score</b>: the rating from efficiency alone. Each offense's and defense's points per 100 possessions, adjusted for opponent strength (every offense, defense and conference solved together), weighted toward the most relevant games, blended with last season early on, then turned into points at both teams' projected pace.</p>
       <p style="margin:0"><b>Results</b>: the rating from what actually happened in games (<span id="resmetric">final margins, capped at 25</span>), adjusted for schedule and home court.</p>
@@ -61,7 +63,7 @@
     </div>
   </details>
 
-  <footer>Updated daily. Data: <a href="https://collegebasketballdata.com">CollegeBasketballData.com</a>. Not affiliated with any team, conference or sportsbook.</footer>
+  <footer>Updated daily. Data: <a href="https://collegebasketballdata.com">CollegeBasketballData.com</a>; NET from <a href="https://www.ncaa.com">NCAA.com</a>. Not affiliated with any team, conference or sportsbook.</footer>
 </main>
 <script src="../colors.js"></script>
 <script>
@@ -72,9 +74,10 @@
   try {
     [R, C] = await Promise.all([fetch('data/rankings.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }), TeamColors.load()]);
   } catch (e) {
-    $('rows').innerHTML = '<tr><td colspan="10" class="small" style="padding:16px">Rankings will appear after the next daily update.</td></tr>'; return;
+    $('rows').innerHTML = '<tr><td colspan="11" class="small" style="padding:16px">Rankings will appear after the next daily update.</td></tr>'; return;
   }
   $('asof').textContent = `${R.season - 1}-${String(R.season).slice(2)} · as of ${new Date(R.asof).toLocaleDateString([], { month: 'short', day: 'numeric' })}`;
+  if (R.net_through) $('netasof').textContent = ` (through games of ${new Date(R.net_through + 'T12:00:00').toLocaleDateString([], { month: 'short', day: 'numeric' })})`;
   const sign = v => (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(1);
   const qs = new URLSearchParams(location.search);
   let n = qs.get('show') === 'all' ? R.teams.length : qs.get('show') === '68' ? 68 : 25;
@@ -101,6 +104,7 @@
       const w = Math.abs(t.rating) / maxAbs * 50;
       return `<tr>
         <td class="num rkn">${t.rank}</td>
+        <td class="num net">${t.net ?? '–'}</td>
         <td><div class="rkteam"><span class="sw" style="background:${col}"></span>
           <div><a class="tn" href="build.html?away=${encodeURIComponent(t.team)}&neutral=1" title="Build a matchup with ${esc(t.team)}">${esc(t.team)}</a>
           <div class="small">${esc(t.conference || '')}${t.record ? ` · ${t.record[0]}–${t.record[1]}` : ''}</div></div></div></td>
