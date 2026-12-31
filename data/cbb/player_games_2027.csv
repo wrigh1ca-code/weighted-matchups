@@ -63065,10 +63065,10 @@ gameId,team,pid,name,min,start,pts
 373293,Denver,6335,Baba Mbengue,7.0,False,0
 373293,Denver,3726,CJ Hyland,1.0,False,0
 373293,Denver,16003,Logan Threatt,7.0,False,2
-373293,Colorado,4363,Noah Feddersen,19.0,True,5
 373293,Colorado,223841,Alex Dickeson,29.0,True,4
 373293,Colorado,198740,Josiah Sanders,21.0,True,9
 373293,Colorado,198730,Jalin Holland,23.0,True,13
+373293,Colorado,4363,Noah Feddersen,19.0,True,5
 373293,Colorado,7228,Barrington Hargress,33.0,True,19
 373293,Colorado,223850,Goc Malual,14.0,False,2
 373293,Colorado,198611,David Gomez,14.0,False,7
@@ -63110,17 +63110,17 @@ gameId,team,pid,name,min,start,pts
 373295,Texas,227349,Austin Goosby,23.0,True,8
 373295,Texas,227346,Coleman Elkins,2.0,False,0
 373295,Texas,227357,Marcus Spears Jr.,19.0,False,11
-373295,East Texas A&M,229521,Amar Hot,15.0,True,0
-373295,East Texas A&M,229516,Mohamed Diakite,31.0,True,11
-373295,East Texas A&M,229514,Bo Aldridge,30.0,True,15
 373295,East Texas A&M,25179,Kollin Tolbert,22.0,True,14
 373295,East Texas A&M,1367,Alonzo Dodd,25.0,True,10
 373295,East Texas A&M,229522,Marko Markovic,11.0,False,0
 373295,East Texas A&M,229515,Maxime Carrio,16.0,False,14
+373295,East Texas A&M,199106,Kamren Robinson,8.0,False,0
+373295,East Texas A&M,229521,Amar Hot,15.0,True,0
+373295,East Texas A&M,229516,Mohamed Diakite,31.0,True,11
+373295,East Texas A&M,229514,Bo Aldridge,30.0,True,15
 373295,East Texas A&M,229517,Codrut Dinu,14.0,False,2
 373295,East Texas A&M,229527,Yvain Vidal,4.0,False,0
 373295,East Texas A&M,7046,Jaxson Ford,17.0,False,0
-373295,East Texas A&M,199106,Kamren Robinson,8.0,False,0
 373295,East Texas A&M,5470,Chris Adlam,7.0,False,0
 373292,Iowa State,7615,Taj Manning,10.0,False,0
 373292,Iowa State,199785,Xzavion Mitchell,2.0,False,0
@@ -63136,13 +63136,13 @@ gameId,team,pid,name,min,start,pts
 373292,Iowa State,224849,Dorian Rinaldo-Komlan,1.0,False,0
 373292,Iowa State,199789,Dominykas Pleta,16.0,False,4
 373292,New Hampshire,231201,Kaleb Myers,19.0,False,0
+373292,New Hampshire,2873,Davide Poser,8.0,False,0
 373292,New Hampshire,3554,Ryan Zan,26.0,True,8
 373292,New Hampshire,200835,Giannos Xanthopoulos,21.0,True,5
 373292,New Hampshire,231197,Josiah Coleman,22.0,True,3
 373292,New Hampshire,200822,Tyler Bike,23.0,True,0
 373292,New Hampshire,200291,Erik Oliver-Bush,23.0,True,7
 373292,New Hampshire,8183,Drew McKenna,22.0,False,7
-373292,New Hampshire,2873,Davide Poser,8.0,False,0
 373292,New Hampshire,231206,Adam Squire,18.0,False,3
 373292,New Hampshire,231198,Jeremiah Faumuina,18.0,False,8
 376225,Santa Clara,5367,Sash Gavalyugov,13.0,False,14
@@ -63160,6 +63160,11 @@ gameId,team,pid,name,min,start,pts
 376225,Santa Clara,232279,Eli Jolin,13.0,False,12
 376225,Dominican (CA),201697,Xaviel Rodriguez,6.0,False,4
 376225,Dominican (CA),249324,Andrew Pengel,16.0,True,6
+376225,Dominican (CA),249328,Brody Lange,6.0,False,0
+376225,Dominican (CA),249329,Diego Ortiz,7.0,False,5
+376225,Dominican (CA),249330,Kam Cigar,9.0,False,5
+376225,Dominican (CA),249331,Matty Villanueva,7.0,False,2
+376225,Dominican (CA),213963,Daniel Ortiz,6.0,False,0
 376225,Dominican (CA),213959,Stephen Ransom,25.0,True,10
 376225,Dominican (CA),249323,Vince Ellis,21.0,True,5
 376225,Dominican (CA),249325,Carter Reid,21.0,True,8
@@ -63167,24 +63172,19 @@ gameId,team,pid,name,min,start,pts
 376225,Dominican (CA),213969,Luke Ortiz,15.0,False,5
 376225,Dominican (CA),249326,Sajjin Sidhu,9.0,False,2
 376225,Dominican (CA),249327,Jett Tran,8.0,False,5
-376225,Dominican (CA),249328,Brody Lange,6.0,False,0
-376225,Dominican (CA),249329,Diego Ortiz,7.0,False,5
-376225,Dominican (CA),249330,Kam Cigar,9.0,False,5
-376225,Dominican (CA),249331,Matty Villanueva,7.0,False,2
-376225,Dominican (CA),213963,Daniel Ortiz,6.0,False,0
 376225,Dominican (CA),213966,Mo Toure,13.0,False,3
 376225,Dominican (CA),213967,Sven Zaimovic,5.0,False,2
 376225,Dominican (CA),6965,Kevin Carney,7.0,False,5
+373302,Justice College,996,Marshall Kerley,28.0,False,8
+373302,Justice College,247632,Tanner Hibbs,2.0,False,0
+373302,Justice College,247635,Justin Watson,2.0,False,0
+373302,Justice College,214546,Gabriel Byrd II,24.0,False,0
 373302,Justice College,247627,Cheick Diaby,18.0,True,4
 373302,Justice College,247628,Trmale Tipler,17.0,True,12
 373302,Justice College,247629,Moses Demalek,33.0,True,16
 373302,Justice College,247631,Paris Strozier Jr.,34.0,True,13
 373302,Justice College,214545,Rayqwan King,40.0,True,31
 373302,Justice College,214547,Nyzhir Brown,2.0,False,0
-373302,Justice College,996,Marshall Kerley,28.0,False,8
-373302,Justice College,247632,Tanner Hibbs,2.0,False,0
-373302,Justice College,247635,Justin Watson,2.0,False,0
-373302,Justice College,214546,Gabriel Byrd II,24.0,False,0
 373302,Grand Canyon,4405,Tyler Behrend,20.0,False,9
 373302,Grand Canyon,3309,Amarion Dickerson,30.0,True,15
 373302,Grand Canyon,5453,Blake Barkley,16.0,True,3
@@ -63369,9 +63369,9 @@ gameId,team,pid,name,min,start,pts
 376205,Vanderbilt,203124,Chandler Bing,21.0,True,15
 376205,Vanderbilt,198110,Sebastian Williams-Adams,18.0,True,7
 376205,Vanderbilt,5576,Berke Buyuktuncel,23.0,True,7
+376205,Vanderbilt,227938,Jackson Sheffield,5.0,False,0
 376205,Vanderbilt,203285,Ace Glass,26.0,True,12
 376205,Vanderbilt,4562,Tyler Tanner,22.0,True,15
-376205,Vanderbilt,227938,Jackson Sheffield,5.0,False,0
 376205,Vanderbilt,227936,Ethan Mgbako,7.0,False,5
 376205,Vanderbilt,6700,Bangot Dak,19.0,False,12
 376205,Vanderbilt,5510,T.O. Barrett,16.0,False,6
@@ -63446,11 +63446,6 @@ gameId,team,pid,name,min,start,pts
 376214,Morgan State,203234,John Awoke,7.0,False,0
 376214,Morgan State,5756,Toby Nnadozie,17.0,False,0
 376214,Morgan State,2939,Dionte Johnson,31.0,False,5
-376214,Auburn,202041,Adam Olsen,22.0,True,13
-376214,Auburn,2532,Thomas Dowd,20.0,True,6
-376214,Auburn,223256,Narcisse Ngoy,18.0,True,20
-376214,Auburn,1562,George Kimble III,20.0,True,21
-376214,Auburn,1502,Kolby King,20.0,True,2
 376214,Auburn,198092,Jeremiah Bowman,3.0,False,0
 376214,Auburn,5479,Owen Freeman,17.0,False,8
 376214,Auburn,829,Bukky Oboye,19.0,False,9
@@ -63459,6 +63454,11 @@ gameId,team,pid,name,min,start,pts
 376214,Auburn,198108,Simon Walker,4.0,False,3
 376214,Auburn,15,Blake Muschalek,13.0,False,6
 376214,Auburn,9,Tahaad Pettiford,23.0,False,12
+376214,Auburn,202041,Adam Olsen,22.0,True,13
+376214,Auburn,2532,Thomas Dowd,20.0,True,6
+376214,Auburn,223256,Narcisse Ngoy,18.0,True,20
+376214,Auburn,1562,George Kimble III,20.0,True,21
+376214,Auburn,1502,Kolby King,20.0,True,2
 376200,Bradley,3085,Xander Alarie,30.0,True,21
 376200,Bradley,2817,Noah Williams,29.0,True,5
 376200,Bradley,198288,Dietrich Richardson,26.0,True,19
@@ -63505,6 +63505,7 @@ gameId,team,pid,name,min,start,pts
 376211,Arizona State,3986,Ben Defty,15.0,True,10
 376211,Arizona State,201472,Joel Foxwell,35.0,True,24
 376211,Arizona State,201808,Dillan Shaw,30.0,True,16
+378745,Northern New Mexico,12117,Adam Montoya,12.0,False,0
 378745,Northern New Mexico,241118,Braedon Edison,16.0,True,10
 378745,Northern New Mexico,216604,Harkirath Makhar,34.0,True,13
 378745,Northern New Mexico,12114,Jesus Mendoza,24.0,True,5
@@ -63515,16 +63516,10 @@ gameId,team,pid,name,min,start,pts
 378745,Northern New Mexico,241122,Finley Fitak,1.0,False,0
 378745,Northern New Mexico,241119,Jordan Morency,7.0,False,0
 378745,Northern New Mexico,216608,Marquise Delahaye,13.0,False,10
-378745,Northern New Mexico,12117,Adam Montoya,12.0,False,0
 378745,Northern New Mexico,19768,Kevin Jamieson,12.0,False,3
 378745,Northern New Mexico,241123,Lavodrick Hogues,3.0,False,0
 378745,Northern New Mexico,216609,Josiah Fresquez,6.0,False,0
 378745,Northern New Mexico,6448,Shane Douma-Sanchez,17.0,False,11
-378745,New Mexico,231234,Fynn Lastring,14.0,True,3
-378745,New Mexico,3556,Tunde Vahlberg Fasasi,21.0,True,9
-378745,New Mexico,202811,Hudson Mayes,17.0,True,12
-378745,New Mexico,200870,Uriah Tenette,18.0,True,14
-378745,New Mexico,200860,Jake Hall,17.0,True,17
 378745,New Mexico,231238,Benjamin Schuch,19.0,False,2
 378745,New Mexico,231236,Nate Muriithi,6.0,False,7
 378745,New Mexico,231230,Federico Grani,14.0,False,8
@@ -63532,6 +63527,11 @@ gameId,team,pid,name,min,start,pts
 378745,New Mexico,231231,Dax Hall,24.0,False,20
 378745,New Mexico,8442,Chris Howell,17.0,False,7
 378745,New Mexico,234396,AJ Pierre-Jerome,12.0,False,2
+378745,New Mexico,231234,Fynn Lastring,14.0,True,3
+378745,New Mexico,3556,Tunde Vahlberg Fasasi,21.0,True,9
+378745,New Mexico,202811,Hudson Mayes,17.0,True,12
+378745,New Mexico,200870,Uriah Tenette,18.0,True,14
+378745,New Mexico,200860,Jake Hall,17.0,True,17
 378300,New Mexico Highlands,249332,Ashton Price,27.0,True,13
 378300,New Mexico Highlands,249333,Malick Ndiaye,25.0,True,13
 378300,New Mexico Highlands,215853,Terrance Ramirez,31.0,True,3
@@ -63578,6 +63578,26 @@ gameId,team,pid,name,min,start,pts
 376226,Utah State,8371,Karson Templin,19.0,True,3
 376226,Utah State,555,Solomon Callaghan,28.0,True,5
 376226,Utah State,8368,Mason Falslev,32.0,True,17
+376197,Boise State,8336,Dovydas Butka,33.0,True,25
+376197,Boise State,198218,Spencer Ahrens,29.0,True,20
+376197,Boise State,198231,Aginaldo Neto,23.0,True,6
+376197,Boise State,8359,Julian Bowie,18.0,True,9
+376197,Boise State,4376,Damari Wheeler-Thomas,30.0,True,20
+376197,Boise State,228673,Kaur Tomann,7.0,False,4
+376197,Boise State,18999,Rayzhon Bergersen,10.0,False,2
+376197,Boise State,6922,Lamar Washington,18.0,False,12
+376197,Boise State,5652,Ty Rodgers,11.0,False,0
+376197,Boise State,8362,Pearson Carmichael,21.0,False,20
+376197,Lamar,230393,Caden Hinker,27.0,True,14
+376197,Lamar,230394,Jeremiah Jones,26.0,True,8
+376197,Lamar,200151,Mike Collins,15.0,True,6
+376197,Lamar,4586,Filip Radakovic,14.0,True,7
+376197,Lamar,1125,Quante Berry,31.0,True,20
+376197,Lamar,230388,Abeeng Agot,20.0,False,15
+376197,Lamar,3275,Marko Ljubicic,7.0,False,8
+376197,Lamar,230397,Martin Minarovjech,7.0,False,2
+376197,Lamar,230401,M.J. Wardlow,26.0,False,12
+376197,Lamar,230396,Santana Lynch,27.0,False,14
 378306,Fresno State,7160,Bradey Henige,23.0,True,14
 378306,Fresno State,9382,Brian Amuneke,32.0,True,7
 378306,Fresno State,5129,Prophet Johnson,30.0,True,8
@@ -63606,26 +63626,6 @@ gameId,team,pid,name,min,start,pts
 378306,UC Irvine,7299,Tishan Ahir,3.0,False,0
 378306,UC Irvine,7301,Torian Lee,21.0,False,5
 378306,UC Irvine,7302,Ben Egbo,8.0,False,2
-376197,Boise State,8336,Dovydas Butka,33.0,True,25
-376197,Boise State,198218,Spencer Ahrens,29.0,True,20
-376197,Boise State,198231,Aginaldo Neto,23.0,True,6
-376197,Boise State,8359,Julian Bowie,18.0,True,9
-376197,Boise State,4376,Damari Wheeler-Thomas,30.0,True,20
-376197,Boise State,228673,Kaur Tomann,7.0,False,4
-376197,Boise State,18999,Rayzhon Bergersen,10.0,False,2
-376197,Boise State,6922,Lamar Washington,18.0,False,12
-376197,Boise State,5652,Ty Rodgers,11.0,False,0
-376197,Boise State,8362,Pearson Carmichael,21.0,False,20
-376197,Lamar,230393,Caden Hinker,27.0,True,14
-376197,Lamar,230394,Jeremiah Jones,26.0,True,8
-376197,Lamar,200151,Mike Collins,15.0,True,6
-376197,Lamar,4586,Filip Radakovic,14.0,True,7
-376197,Lamar,1125,Quante Berry,31.0,True,20
-376197,Lamar,230388,Abeeng Agot,20.0,False,15
-376197,Lamar,3275,Marko Ljubicic,7.0,False,8
-376197,Lamar,230397,Martin Minarovjech,7.0,False,2
-376197,Lamar,230401,M.J. Wardlow,26.0,False,12
-376197,Lamar,230396,Santana Lynch,27.0,False,14
 376191,San Diego State,201889,Tae Simmons,32.0,True,14
 376191,San Diego State,7351,Bear Cherry,18.0,True,8
 376191,San Diego State,203653,Chance Gladden,26.0,True,20
@@ -63635,6 +63635,7 @@ gameId,team,pid,name,min,start,pts
 376191,San Diego State,232235,Luka Skoric,19.0,False,13
 376191,San Diego State,232237,David Torresani,19.0,False,0
 376191,San Diego State,232239,Zach White,11.0,False,0
+376191,UCLA,198375,Azavier Robinson,15.0,False,0
 376191,UCLA,233062,Nikola Kusturica,34.0,True,17
 376191,UCLA,530,Eric Dailey Jr.,29.0,True,15
 376191,UCLA,2472,Xavier Booker,32.0,True,17
@@ -63643,7 +63644,6 @@ gameId,team,pid,name,min,start,pts
 376191,UCLA,200593,Sergej Macura,4.0,False,0
 376191,UCLA,233066,Joe Philon III,13.0,False,0
 376191,UCLA,198098,Filip Jovic,3.0,False,0
-376191,UCLA,198375,Azavier Robinson,15.0,False,0
 376210,Yale,203545,Daniel Ogunyemi,26.0,True,7
 376210,Yale,203548,Jack Sullivan,19.0,True,5
 376210,Yale,4824,Riley Fox,34.0,True,15
@@ -63764,3 +63764,1058 @@ gameId,team,pid,name,min,start,pts
 376227,Saint Mary's,6895,Kevin Gad,4.0,False,0
 376227,Saint Mary's,232148,Darius Bivins,28.0,False,16
 376227,Saint Mary's,6898,Rory Hawke,3.0,False,2
+376240,Toledo,232908,Jaylohn Allen,4.0,False,0
+376240,Toledo,232913,Marco Mattucci,3.0,False,4
+376240,Toledo,232911,Manny Johnson,3.0,False,5
+376240,Toledo,8660,Angel Montas Jr.,23.0,False,8
+376240,Toledo,2522,Jaylan Ouwinga,20.0,True,7
+376240,Toledo,423,Austin Parks,24.0,True,5
+376240,Toledo,202602,Will James Jr.,24.0,True,8
+376240,Toledo,202609,Mynor Strong,29.0,True,9
+376240,Toledo,416,Sean Jones,34.0,True,10
+376240,Toledo,232918,Rashaun Porter,12.0,False,5
+376240,Toledo,202603,Toby Nwokolo,11.0,False,0
+376240,Toledo,3140,Rich Barron,10.0,False,0
+376240,Toledo,5398,Chris Riddle,3.0,False,0
+376240,Michigan,225514,Quinn Costello,24.0,True,11
+376240,Michigan,333,Moustapha Thiam,24.0,True,14
+376240,Michigan,5609,Roddy Gayle Jr.,22.0,True,7
+376240,Michigan,200517,Trey McKenney,33.0,True,16
+376240,Michigan,237,Elliot Cadeau,33.0,True,16
+376240,Michigan,200508,Oscar Goodman,10.0,False,4
+376240,Michigan,5612,Harrison Hochberg,2.0,False,2
+376240,Michigan,8320,Jalen Reed,11.0,False,4
+376240,Michigan,225524,Marcus Moller,3.0,False,0
+376240,Michigan,200514,Ricky Liburd,23.0,False,4
+376240,Michigan,225511,Malachi Brown,2.0,False,0
+376240,Michigan,5616,Howard Eisley Jr.,1.0,False,0
+376240,Michigan,2390,Kenny Noland,12.0,False,8
+373304,Chattanooga,15030,Yonatan Levy,25.0,True,8
+373304,Chattanooga,229042,Lenny Anigbata,27.0,True,8
+373304,Chattanooga,229054,Kobe McDowell-White,31.0,True,25
+373304,Chattanooga,229048,Matt Hampton,23.0,True,10
+373304,Chattanooga,198618,Zach Bleshoy,29.0,True,5
+373304,Chattanooga,198619,Josh Bowman,12.0,False,4
+373304,Chattanooga,229047,John Fleeman,3.0,False,0
+373304,Chattanooga,229053,Christian Matos,4.0,False,0
+373304,Chattanooga,229056,Tre Powell,27.0,False,6
+373304,Chattanooga,7083,Houston Holland,2.0,False,0
+373304,Chattanooga,7072,Sean Cusano,17.0,False,6
+373304,Western Carolina,203325,Tayeshaun Smith,18.0,True,4
+373304,Western Carolina,203315,Samuel Dada,28.0,True,12
+373304,Western Carolina,2663,Malachi Brown,30.0,True,20
+373304,Western Carolina,736,Jaxon Prunty,29.0,True,10
+373304,Western Carolina,233611,Fola Sodipo,10.0,False,1
+373304,Western Carolina,233612,Jacob Zhu,22.0,False,12
+373304,Western Carolina,233606,Antonio McKoy,11.0,False,3
+373304,Western Carolina,5676,Isaiah Manning,24.0,False,6
+373304,Western Carolina,199574,Jaeden Roberts,28.0,True,5
+376245,Army,198080,Jahaan Green,1.0,False,0
+376245,Army,4797,Brendon O'Keefe,1.0,False,0
+376245,Army,4800,Jaden Ellis,6.0,False,0
+376245,Army,198090,Dillon Watt,27.0,True,14
+376245,Army,4798,Kevin McCarthy,27.0,True,8
+376245,Army,4779,Ryan Curry,36.0,True,19
+376245,Army,228540,Henry Rasmussen,1.0,False,0
+376245,Army,198074,Dylan Benner,10.0,False,0
+376245,Army,4787,Nnaemeka Ikechi,1.0,False,0
+376245,Army,4788,Dylan Murans,1.0,False,0
+376245,Army,228531,Parker Henderson,2.0,False,2
+376245,Army,228537,Patrick McDonough,8.0,False,2
+376245,Army,228527,Deke Cooper Jr.,16.0,False,0
+376245,Army,4782,Jacen Holloway,34.0,True,20
+376245,Army,4783,Tate Laczkowski,29.0,True,10
+376245,Holy Cross,5407,Aidan Richard,27.0,True,5
+376245,Holy Cross,5408,Declan Ryan,23.0,True,6
+376245,Holy Cross,5401,Joe Nugent,31.0,True,14
+376245,Holy Cross,229998,Jaelon Germany,14.0,True,0
+376245,Holy Cross,229994,Arius Alijosius,18.0,False,2
+376245,Holy Cross,199588,Austin Mejia,1.0,False,0
+376245,Holy Cross,9807,John St. Germain III,17.0,False,7
+376245,Holy Cross,230009,Tristen Wilson,31.0,True,12
+376245,Holy Cross,199582,Ethan Clark,1.0,False,0
+376245,Holy Cross,199585,Jude Haigh,1.0,False,0
+376245,Holy Cross,5412,Chuck Hare,13.0,False,1
+376245,Holy Cross,2432,Bradyn Foster,1.0,False,0
+376245,Holy Cross,230003,Kosi Mgbejiofor,1.0,False,0
+376245,Holy Cross,230000,Kole Hanson,21.0,False,9
+376246,Boston University,198258,Sam Hughes,27.0,True,5
+376246,Boston University,2433,Michelangelo Oberti,24.0,True,17
+376246,Boston University,3988,Matai Baptiste,12.0,True,2
+376246,Boston University,3989,Azmar Abdullah,31.0,True,9
+376246,Boston University,3983,Kyrone Alexander,35.0,True,25
+376246,Boston University,228703,EJ Vernon,19.0,False,5
+376246,Boston University,228698,Darnell Lloyd IV,16.0,False,9
+376246,Boston University,228701,Jaxson Terry,25.0,False,5
+376246,Boston University,216144,Alex Zakheim,11.0,False,0
+376246,Loyola Maryland,200222,Sebastien Emenalo,33.0,True,8
+376246,Loyola Maryland,200217,Everett Barnes,25.0,True,4
+376246,Loyola Maryland,230624,Robbie Long III,25.0,True,5
+376246,Loyola Maryland,200218,Carter Berg-McLean,38.0,True,12
+376246,Loyola Maryland,7757,Leo Ricketts,34.0,True,25
+376246,Loyola Maryland,202704,Abdullah Amzil,11.0,False,6
+376246,Loyola Maryland,2416,Goap Kodi,2.0,False,0
+376246,Loyola Maryland,199896,D'Andre Harrison,24.0,False,10
+376246,Loyola Maryland,2421,Troy Cicero Jr.,8.0,False,0
+376239,New Haven,200856,Zoumana Traore,33.0,True,12
+376239,New Haven,200855,Teshaun Steele,39.0,True,14
+376239,New Haven,200840,Tristan Burth,23.0,True,4
+376239,New Haven,231228,Tim Walker,19.0,True,0
+376239,New Haven,5606,Danny Young Jr.,24.0,True,3
+376239,New Haven,231225,Isiah Rose,5.0,False,0
+376239,New Haven,231224,Andy Ramirez,3.0,False,0
+376239,New Haven,200852,Matiss Ogle,1.0,False,0
+376239,New Haven,1055,Jagger Bascombe,1.0,False,0
+376239,New Haven,231214,Moussa Camara,12.0,False,4
+376239,New Haven,200841,Timothy Coleman,2.0,False,0
+376239,New Haven,200846,Owen Hotaling,1.0,False,0
+376239,New Haven,200845,Justice Hanna,1.0,False,3
+376239,New Haven,200850,Aidan Losiewicz,11.0,False,0
+376239,New Haven,4770,Kheni Briggs,25.0,False,13
+376239,Nebraska,8462,Taj DeGourville,19.0,False,0
+376239,Nebraska,5587,Braden Frager,28.0,True,31
+376239,Nebraska,1500,Boden Kapke,20.0,True,11
+376239,Nebraska,5485,Pryce Sandfort,25.0,True,12
+376239,Nebraska,5590,Cale Jacobsen,21.0,True,8
+376239,Nebraska,4437,Trevan Leonhardt,18.0,True,2
+376239,Nebraska,200794,Leo Curtis,5.0,False,0
+376239,Nebraska,8967,Will Cooper,4.0,False,0
+376239,Nebraska,1300,Damon Wilkinson,15.0,False,6
+376239,Nebraska,3844,Sam Orme,15.0,False,6
+376239,Nebraska,8309,Kadyn Betts,3.0,False,0
+376239,Nebraska,225800,Colin Rice,7.0,False,2
+376239,Nebraska,5582,Connor Essegian,20.0,False,15
+376259,Notre Dame,201202,Brady Koehler,31.0,True,17
+376259,Notre Dame,1405,Logan Duncomb,7.0,True,0
+376259,Notre Dame,187,Braeden Smith,33.0,True,9
+376259,Notre Dame,8158,Braeden Shrewsberry,33.0,True,19
+376259,Notre Dame,8165,Logan Imes,28.0,True,5
+376259,Notre Dame,7879,Bryce Ruglass Dortch,26.0,False,7
+376259,Notre Dame,1397,Yoro Diallo,12.0,False,0
+376259,Notre Dame,226203,Gan-Erdene Solongo,2.0,False,0
+376259,Notre Dame,226201,Nick Shrewsberry,4.0,False,0
+376259,Notre Dame,198843,Devin Brown,2.0,False,0
+376259,Notre Dame,8169,Brady Stevens,2.0,False,0
+376259,Notre Dame,226199,Jonathan Sanderson,20.0,False,3
+376259,Stanford,906,Aidan Cammann,24.0,True,8
+376259,Stanford,4819,Nick Townsend,26.0,True,4
+376259,Stanford,232577,Aziz Olajuwon,19.0,True,6
+376259,Stanford,232578,Julius Price,29.0,True,4
+376259,Stanford,8202,Christian Bliss,16.0,True,4
+376259,Stanford,232569,Drew Anderson,7.0,False,0
+376259,Stanford,202248,Kristers Skrinda,4.0,False,0
+376259,Stanford,919,Donavin Young,17.0,False,2
+376259,Stanford,920,Evan Stinson,26.0,False,14
+376259,Stanford,913,Tallis Toure,2.0,False,1
+376259,Stanford,202243,Myles Jones,3.0,False,0
+376259,Stanford,232576,Elias Obenyah,15.0,False,2
+376259,Stanford,232579,Isaiah Rogers,12.0,False,4
+378309,Temple,1134,Mohamed Keita,7.0,True,0
+378309,Temple,232741,Dallis Dillard,24.0,True,8
+378309,Temple,5584,Gavin Griffiths,33.0,True,5
+378309,Temple,3213,Cam Scott,35.0,True,10
+378309,Temple,4982,Derrian Ford,35.0,True,14
+378309,Temple,203308,Edwin Suarez Jr.,23.0,False,8
+378309,Temple,5240,Baboucarr Njie,14.0,False,4
+378309,Temple,8299,Sir Issac Herron,2.0,False,0
+378309,Temple,68,Jordan Marsh,16.0,False,10
+378309,Temple,1480,Dez White,11.0,False,0
+378309,Rice,201659,Eternity Eguagie,30.0,True,11
+378309,Rice,7425,Jimmy Oladokun Jr.,31.0,True,10
+378309,Rice,232023,Jaxson Thompson,30.0,True,15
+378309,Rice,2846,Carmelo Adkins,23.0,True,2
+378309,Rice,1764,Dallas Hobbs,30.0,True,13
+378309,Rice,232017,Zalan Flasar,8.0,False,0
+378309,Rice,232020,Alexander Leeth,10.0,False,0
+378309,Rice,232024,Tristan Vukotic,10.0,False,3
+378309,Rice,232021,Kaiden Myers,6.0,False,0
+378309,Rice,201662,Bodey Howell,4.0,False,2
+378309,Rice,201657,Cam Carroll,18.0,False,4
+378319,Culver-Stockton,216343,T'Jae Montgomery,1.0,False,0
+378319,Culver-Stockton,214714,Stephen Reed,10.0,False,3
+378319,Culver-Stockton,249340,Kenyan Jackman-Thomas,27.0,True,16
+378319,Culver-Stockton,215530,Luke Stuckey,25.0,True,3
+378319,Culver-Stockton,249341,Juan Madrigal,22.0,True,18
+378319,Culver-Stockton,216340,Damar Jenkins,32.0,True,18
+378319,Culver-Stockton,215532,Kamren Hogan,27.0,True,1
+378319,Culver-Stockton,216335,Connor Brown,11.0,False,0
+378319,Culver-Stockton,10953,Ben Grunloh,13.0,False,6
+378319,Culver-Stockton,249346,Marcus King-Danchie,4.0,False,3
+378319,Culver-Stockton,249347,Masen Johnson,2.0,False,0
+378319,Culver-Stockton,249349,Adam Brown,26.0,False,8
+378319,Western Illinois,9376,Pierre Geneste Jr.,13.0,False,6
+378319,Western Illinois,6333,Devon Barnes,22.0,False,8
+378319,Western Illinois,233616,Davee Flowers,18.0,False,10
+378319,Western Illinois,233625,Hunter Vaughn,9.0,False,2
+378319,Western Illinois,233624,Daivion Traylor,22.0,True,30
+378319,Western Illinois,203341,Jack Riley,12.0,True,6
+378319,Western Illinois,233623,Shay Stephens,29.0,True,8
+378319,Western Illinois,233620,Tayelor Moore,28.0,True,8
+378319,Western Illinois,203335,Makai Kvamme,27.0,True,20
+378319,Western Illinois,233617,Stefan Higgins,3.0,False,2
+378319,Western Illinois,233615,Isaiah Davis,3.0,False,0
+378319,Western Illinois,13890,Matthieu Biembongo,3.0,False,0
+378319,Western Illinois,5509,Danny Stephens,11.0,False,4
+376247,Lafayette,230379,Jasraj Gill,34.0,True,5
+376247,Lafayette,211610,Shareef Jackson,19.0,True,22
+376247,Lafayette,211615,KaiMani Murdock,29.0,True,6
+376247,Lafayette,230383,Cooper Kesler,36.0,True,16
+376247,Lafayette,211618,Beckett Currie,31.0,True,7
+376247,Lafayette,5345,Misha Bednostin,21.0,False,4
+376247,Lafayette,230386,Aaron Sievert,14.0,False,3
+376247,Lafayette,230380,Shelton Henton,16.0,False,4
+376247,Navy,3514,Julian Gabbidon,2.0,False,0
+376247,Navy,200748,Jerry Ashley Jr.,19.0,True,2
+376247,Navy,3510,David Burnett,26.0,True,15
+376247,Navy,3494,Jordan Pennick,37.0,True,17
+376247,Navy,3500,Jinwoo Kim,30.0,True,6
+376247,Navy,3501,Cam Cole,30.0,True,5
+376247,Navy,231151,Drew Timmons,28.0,False,17
+376247,Navy,3505,Tobi Raji,17.0,False,4
+376247,Navy,231143,Luke Mayberry,11.0,False,3
+376244,Oregon,3103,Malique Ewin,18.0,True,5
+376244,Oregon,197978,Dwayne Aristode,27.0,True,4
+376244,Oregon,8352,Andrew Meadow,30.0,True,12
+376244,Oregon,7707,Tyrone Riley IV,30.0,True,12
+376244,Oregon,5746,Fred Payne,32.0,True,23
+376244,Oregon,231725,Seven Spurlock,7.0,False,5
+376244,Oregon,8460,Pharaoh Compton,13.0,False,0
+376244,Oregon,417,Sean Stewart,22.0,False,6
+376244,Oregon,201361,Wei Lin,15.0,False,7
+376244,Oregon,202963,Jerry Easter II,6.0,False,2
+376244,Ohio State,226245,Anthony Thompson,37.0,True,11
+376244,Ohio State,201240,Amare Bynum,31.0,True,21
+376244,Ohio State,5621,Justin Pippen,30.0,True,14
+376244,Ohio State,425,John Mobley Jr.,37.0,True,30
+376244,Ohio State,226232,Lee Aaliya,10.0,False,6
+376244,Ohio State,429,Ivan Njegovan,3.0,False,0
+376244,Ohio State,487,Jimmie Williams,5.0,False,0
+376244,Ohio State,226244,LJ Smith,10.0,False,3
+376244,Ohio State,8330,Curtis Givens III,3.0,False,0
+376244,Ohio State,199960,Andrija Jelavic,34.0,True,9
+376252,Seton Hall,5714,Rodney Brown Jr.,35.0,True,6
+376252,Seton Hall,232320,Ilay Dolinski,4.0,False,4
+376252,Seton Hall,2585,Terry Copeland Jr.,16.0,False,9
+376252,Seton Hall,1567,Mayar Wol,16.0,False,6
+376252,Seton Hall,2858,Trey Parker,13.0,False,2
+376252,Seton Hall,3460,Del Jones,14.0,False,4
+376252,Seton Hall,2717,Kareem Thomas,5.0,False,0
+376252,Seton Hall,541,Devin Williams,20.0,True,3
+376252,Seton Hall,199682,Mihailo Petrovic,23.0,True,9
+376252,Seton Hall,4077,Roddie Anderson,30.0,True,12
+376252,Seton Hall,6921,Elijah Fisher,24.0,True,9
+376252,DePaul,8454,Magoon Gwath,18.0,True,4
+376252,DePaul,198004,Noah Meeusen,25.0,True,4
+376252,DePaul,3029,Brandon Maclin,35.0,True,6
+376252,DePaul,798,Koree Cotton,3.0,True,0
+376252,DePaul,5390,Layden Blocker,34.0,True,18
+376252,DePaul,5396,Theo Pierre-Justin,25.0,False,17
+376252,DePaul,198922,Fabian Flores,22.0,False,13
+376252,DePaul,202668,Ade Popoola,13.0,False,8
+376252,DePaul,198929,Kruz McClure,25.0,False,3
+376260,North Carolina,225974,Alex Samodurov,5.0,False,0
+376260,North Carolina,225965,Maximo Adams,29.0,True,23
+376260,North Carolina,83,Jarin Stevenson,35.0,True,12
+376260,North Carolina,225973,Sayon Keita,30.0,True,10
+376260,North Carolina,200773,Matt Able,25.0,True,5
+376260,North Carolina,3062,Terrence Brown,34.0,True,14
+376260,North Carolina,6465,Cameron Fens,10.0,False,3
+376260,North Carolina,5706,Jaydon Young,23.0,False,9
+376260,North Carolina,4042,Angelo Brizzi,9.0,False,3
+376260,California,198409,Jovani Ruff,19.0,False,8
+376260,California,199387,Jake Wilkins,21.0,True,7
+376260,California,6409,Sammie Yeanay,22.0,True,6
+376260,California,7389,Lee Dort,18.0,True,2
+376260,California,154,Nojus Indrusaitis,28.0,True,10
+376260,California,6889,Jordan Ross,21.0,True,1
+376260,California,223532,Dominykas Daubaris,22.0,False,15
+376260,California,203485,Michael Cooper,30.0,False,11
+376260,California,198398,Semetri Carr,19.0,False,2
+376241,American University,3537,Julen Iturbe,29.0,True,13
+376241,American University,3538,Eric Michaels,21.0,True,6
+376241,American University,3532,Matt Mayock,33.0,True,7
+376241,American University,197959,Kade Sebastian,29.0,True,13
+376241,American University,197946,Madden Collins,32.0,True,21
+376241,American University,197953,Carson McDonald,17.0,False,5
+376241,American University,228432,DJ Sandi,9.0,False,0
+376241,American University,197948,Dean Hogans,5.0,False,0
+376241,American University,3539,Wyatt Nausadis,25.0,False,13
+376241,Lehigh,5438,Alfredo Addesa,6.0,False,0
+376241,Lehigh,230434,Colton Watson,10.0,False,0
+376241,Lehigh,200025,Caleb Thomas,9.0,False,3
+376241,Lehigh,200026,Andrew Urosevic,10.0,False,8
+376241,Lehigh,5442,Peter Kramer,15.0,False,2
+376241,Lehigh,5439,Edouard Benoit,28.0,True,11
+376241,Lehigh,5433,Hank Alvey,34.0,True,13
+376241,Lehigh,230431,Chris Tshibola,35.0,True,21
+376241,Lehigh,200027,Jalen Vazquez,15.0,True,0
+376241,Lehigh,5443,Joshua Ingram,32.0,True,10
+376241,Lehigh,230429,Ralfs Rudusans,6.0,False,0
+373305,Furman,2073,Charles Johnston,32.0,True,7
+373305,Furman,3715,Marcus Kell,29.0,True,17
+373305,Furman,229715,Cameron Elwer,21.0,True,9
+373305,Furman,199295,Cole Bowser,27.0,True,12
+373305,Furman,5743,Luka Toews,2.0,False,0
+373305,Furman,2064,Tom House,27.0,True,12
+373305,Furman,2069,Davis Molnar,8.0,False,4
+373305,Furman,3209,Jordan Butler,8.0,False,0
+373305,Furman,229724,Jerrin Samuel,17.0,False,8
+373305,Furman,199298,Abijah Franklin,21.0,False,12
+373305,Furman,4794,Jaxson Bell,8.0,False,2
+373305,VMI,233517,Paulius Narvilas,14.0,True,4
+373305,VMI,203220,Alexander Daushvili,30.0,True,19
+373305,VMI,1166,TJ Johnson,32.0,True,0
+373305,VMI,8926,Trap Johnson,33.0,True,14
+373305,VMI,1168,Rickey Bradley Jr.,33.0,True,22
+373305,VMI,233510,Dionysis Exarchopoulos,2.0,False,0
+373305,VMI,233520,Zion Vaamonde,21.0,False,12
+373305,VMI,233518,Joao Panzo,3.0,False,0
+373305,VMI,1169,Cal Liston,3.0,False,0
+373305,VMI,233514,Rodrigas Jucevicius,8.0,False,6
+373305,VMI,233521,Rokas Zilys,21.0,False,1
+373303,Tennessee Tech,232786,Shaun Arnold,29.0,True,15
+373303,Tennessee Tech,485,De'Ante Green,30.0,True,11
+373303,Tennessee Tech,202338,Davante Hackett,12.0,True,0
+373303,Tennessee Tech,202487,Ty Owens,25.0,True,5
+373303,Tennessee Tech,3341,Trent Mosquera,29.0,True,7
+373303,Tennessee Tech,232788,Kyler Fox,7.0,False,5
+373303,Tennessee Tech,203080,Dane Christensen,3.0,False,0
+373303,Tennessee Tech,232797,Kamai Samuels,27.0,False,7
+373303,Tennessee Tech,199667,Caleb Hollenbeck,14.0,False,3
+373303,Tennessee Tech,6209,Cbo Newton,24.0,False,28
+373303,Wofford,14165,Evan Ramsey,17.0,True,7
+373303,Wofford,233765,Jyi Dawkins,20.0,True,16
+373303,Wofford,233764,Jacob Daniels,39.0,True,7
+373303,Wofford,203480,Chace Watley,23.0,True,14
+373303,Wofford,17040,Cam Lowe,37.0,True,11
+373303,Wofford,233773,Cutter Sisk,23.0,False,14
+373303,Wofford,233762,Jhett Carter,18.0,False,8
+373303,Wofford,2286,Chris Arias,23.0,False,2
+373288,Akron,2487,Max Burton,2.0,False,0
+373288,Akron,201157,Buddy Hammer Jr.,27.0,True,18
+373288,Akron,424,Evan Mahaffey,31.0,True,14
+373288,Akron,427,Colin White,11.0,True,2
+373288,Akron,4599,Ty Pence,31.0,True,13
+373288,Akron,5596,Tahj Staveskie,35.0,True,11
+373288,Akron,4972,Marvin Musiime-Kamali,9.0,False,2
+373288,Akron,4973,Zach Halligan,21.0,False,4
+373288,Akron,5552,Chabi Barre,7.0,False,0
+373288,Akron,4989,Cody Head,1.0,False,0
+373288,Akron,3199,Kamrin Oriol,25.0,False,17
+373288,Massachusetts,216784,Abdullah Ahmed,17.0,True,3
+373288,Massachusetts,7717,Junjie Wang,24.0,True,11
+373288,Massachusetts,200391,Dwayne Wimbley Jr.,34.0,True,10
+373288,Massachusetts,5460,Jordan Clayton,40.0,True,17
+373288,Massachusetts,200380,Danny Carbuccia,34.0,True,10
+373288,Massachusetts,200382,Dimitri Clerc,17.0,False,13
+373288,Massachusetts,234073,Christian Martin,4.0,False,0
+373288,Massachusetts,2893,Jayden Ndjigue,23.0,False,2
+373288,Massachusetts,230779,Cheick Sylla,4.0,False,4
+373288,Massachusetts,2898,Rollie Castineyra,3.0,False,0
+376243,USC,6221,Jadis Jones,29.0,False,7
+376243,USC,7466,Jalen Cox,5.0,False,0
+376243,USC,233259,Adonis Ratliff,9.0,True,2
+376243,USC,8194,Jacob Cofie,36.0,True,8
+376243,USC,233260,Darius Ratliff,7.0,True,0
+376243,USC,202954,Alijah Arenas,27.0,True,12
+376243,USC,3300,Rodney Rice,38.0,True,42
+376243,USC,233253,Christian Collins,19.0,False,3
+376243,USC,267,KJ Lewis,30.0,False,2
+376243,Purdue,370,Gicarri Harris,19.0,False,11
+376243,Purdue,3383,Caden Pierce,30.0,True,8
+376243,Purdue,367,Daniel Jacobsen,34.0,True,19
+376243,Purdue,231917,Luke Ertel,31.0,True,16
+376243,Purdue,375,C.J. Cox,26.0,True,2
+376243,Purdue,201573,Antione West Jr,13.0,True,4
+376243,Purdue,372,Raleigh Burgess,6.0,False,3
+376243,Purdue,201569,Omer Mayer,9.0,False,2
+376243,Purdue,383,Jack Benter,32.0,False,16
+376256,Northern Illinois,231468,Brayden Gross,30.0,True,23
+376256,Northern Illinois,5168,Mykolas Ivanauskas,11.0,True,4
+376256,Northern Illinois,5332,Max Weisbrod,32.0,True,18
+376256,Northern Illinois,18782,Nino Carter-Smith,29.0,True,6
+376256,Northern Illinois,9386,David Douglas Jr.,32.0,True,7
+376256,Northern Illinois,202173,Tolu Samuels,10.0,False,0
+376256,Northern Illinois,4595,Jack Daugherty,7.0,False,3
+376256,Northern Illinois,231470,Colin Hardrick,17.0,False,9
+376256,Northern Illinois,202090,Uzziah Buntyn,19.0,False,5
+376256,Northern Illinois,6666,Bennett Basich,13.0,False,2
+376256,Youngstown State,233838,Kelvin Amoako,22.0,True,9
+376256,Youngstown State,203556,Jaiden Haynes,38.0,True,16
+376256,Youngstown State,198990,Dom Aekins,40.0,True,24
+376256,Youngstown State,1172,Linus Holmstrom,22.0,True,5
+376256,Youngstown State,6248,Jeff Nwankwo,38.0,True,12
+376256,Youngstown State,201914,Japhet Moupadele,18.0,False,8
+376256,Youngstown State,6292,Jermaine Coleman,3.0,False,0
+376256,Youngstown State,203478,Jayden Tyler,7.0,False,0
+376256,Youngstown State,3717,Jamar Livingston,12.0,False,0
+376251,St. John's,232644,Babacar Sane,11.0,False,0
+376251,St. John's,2331,Reed Bailey,19.0,False,4
+376251,St. John's,1433,Lefteris Liotopoulos,13.0,False,6
+376251,St. John's,2391,Avery Brown,9.0,False,0
+376251,St. John's,3357,Kyle Cuffe Jr.,3.0,False,0
+376251,St. John's,1429,Ruben Prey,28.0,True,7
+376251,St. John's,334,Keyshawn Hall,29.0,True,9
+376251,St. John's,232635,Quinn Ellis,36.0,True,14
+376251,St. John's,198155,Tounde Yessoufou,33.0,True,10
+376251,St. John's,243,Ian Jackson,19.0,True,8
+376251,Providence,8457,Miles Byrd,17.0,True,6
+376251,Providence,3521,Derek Simpson,36.0,True,15
+376251,Providence,4981,Joseph Pinion,29.0,True,10
+376251,Providence,7362,Jacob Bannarbie,6.0,False,1
+376251,Providence,8190,Elijah Saunders,3.0,False,0
+376251,Providence,4820,Samson Aletan,9.0,False,5
+376251,Providence,3929,Devin Vanterpool,26.0,False,12
+376251,Providence,3144,Ryan Mela,13.0,False,1
+376251,Providence,470,Arrinten Page,25.0,True,17
+376251,Providence,8174,Malik Mack,36.0,True,12
+373306,East Tennessee State,5778,Marqus Marion,35.0,True,14
+373306,East Tennessee State,226,Kendall Campbell,16.0,True,0
+373306,East Tennessee State,7563,Tyran Mason,40.0,True,21
+373306,East Tennessee State,4615,BJ Ward,38.0,True,21
+373306,East Tennessee State,2801,Maki Johnson,34.0,True,11
+373306,East Tennessee State,229510,DeCarl Payne,2.0,False,0
+373306,East Tennessee State,6643,Trevor Hennig,4.0,False,2
+373306,East Tennessee State,4925,Jayden Cooper,31.0,False,13
+373306,Mercer,1981,Makoi Mabor Makoi,16.0,True,2
+373306,Mercer,2795,Karon Boyd,36.0,True,21
+373306,Mercer,230817,Derek Goodman,34.0,True,11
+373306,Mercer,8665,Brady Shoulders,31.0,True,1
+373306,Mercer,16135,Quinton Perkins II,27.0,True,19
+373306,Mercer,188,Keelan Steele,14.0,False,1
+373306,Mercer,230816,Shane Cherry,20.0,False,15
+373306,Mercer,6346,KJ Lamonte,22.0,False,10
+376261,Alabama State,4912,Damarion Bonds,28.0,False,15
+376261,Alabama State,228394,Terrance Hampton,19.0,True,6
+376261,Alabama State,7341,JaSteven Walker,15.0,True,4
+376261,Alabama State,228399,Tre Powell,22.0,True,3
+376261,Alabama State,200603,Mike James,32.0,True,6
+376261,Alabama State,202163,Amaree Brown,35.0,True,20
+376261,Alabama State,228393,Marquintez Dixon,22.0,False,14
+376261,Alabama State,197831,Joseph Scott,15.0,False,2
+376261,Alabama State,5566,Isaiah Barganier,7.0,False,2
+376261,Alabama State,201842,Noah Benny,5.0,False,0
+376261,Talladega,249375,Malik Hinton,28.0,True,8
+376261,Talladega,249377,Isaiah Mayes,8.0,False,0
+376261,Talladega,249372,Treyon Delmore,27.0,True,8
+376261,Talladega,249373,Keshawn Watkins,36.0,True,10
+376261,Talladega,214071,Tray Huguley,35.0,True,19
+376261,Talladega,249374,Jordan Moore,39.0,True,15
+376261,Talladega,249378,Christian Johnson,1.0,False,0
+376261,Talladega,249382,Kenneth Jenkins Jr.,14.0,False,10
+376261,Talladega,19533,Derek Burditt,12.0,False,0
+378313,Saint Louis,4071,Trey Green,27.0,True,7
+378313,Saint Louis,198737,Alon Michaeli,9.0,False,2
+378313,Saint Louis,232146,Jamison White,6.0,False,3
+378313,Saint Louis,8195,Ishan Sharma,30.0,False,20
+378313,Saint Louis,201784,Cam Hutson,10.0,False,0
+378313,Saint Louis,201786,Jax Kerr,30.0,True,12
+378313,Saint Louis,818,Amari McCottry,32.0,True,18
+378313,Saint Louis,2583,Quentin Jones,30.0,True,6
+378313,Saint Louis,809,Kellen Thames,26.0,True,14
+378313,Fordham,199263,Roor Akhuar,21.0,True,10
+378313,Fordham,7235,Abass Bodija,30.0,True,20
+378313,Fordham,7229,Rikus Schulte,22.0,True,6
+378313,Fordham,202279,Lateef Patrick Jr.,31.0,True,13
+378313,Fordham,4769,Amir Lindsey,32.0,True,19
+378313,Fordham,9388,Akira Jacobs,13.0,False,2
+378313,Fordham,7231,Jack Whitbourn,25.0,False,12
+378313,Fordham,200480,JJ Laboy,6.0,False,0
+378313,Fordham,229689,Hassan Koureissi,20.0,False,9
+378314,Richmond,2466,Andrew Ball,9.0,True,0
+378314,Richmond,1507,Jamie Kaiser Jr.,39.0,True,17
+378314,Richmond,198337,Amon Dorries,20.0,True,14
+378314,Richmond,201670,Aiden Argabright,37.0,True,10
+378314,Richmond,917,Derin Saran,31.0,True,6
+378314,Richmond,232028,Chad Cook,16.0,False,10
+378314,Richmond,232038,Sam Simmons Jr.,5.0,False,0
+378314,Richmond,201673,Will Harper III,9.0,False,0
+378314,Richmond,8141,Collin Tanner,7.0,False,0
+378314,Richmond,4132,Dominick Stewart,27.0,False,17
+378314,George Mason,229754,Shane Pendergrass,13.0,False,5
+378314,George Mason,222965,James Nnaji,13.0,False,6
+378314,George Mason,202917,Lilian Marville,3.0,False,0
+378314,George Mason,447,Malik Presley,8.0,False,0
+378314,George Mason,1356,Michael Marcus Jr.,27.0,True,14
+378314,George Mason,198374,Efeosa Oliogu-Elabor,31.0,True,16
+378314,George Mason,1491,Makhai Valentine,28.0,True,6
+378314,George Mason,5518,Baraka Okojie,30.0,True,12
+378314,George Mason,2953,Brayden O'Connor,33.0,True,25
+378314,George Mason,229743,Bryton Barrett,14.0,False,3
+376250,Colgate,7470,Sam Wright,26.0,True,20
+376250,Colgate,229140,Kingston McKoy,33.0,True,5
+376250,Colgate,7472,Blake Forrest,32.0,True,12
+376250,Colgate,7474,Josh Ahayere,27.0,True,10
+376250,Colgate,7465,Parker Jones,31.0,True,10
+376250,Colgate,198722,Ayomi Odetoyinbo,13.0,False,4
+376250,Colgate,7469,Cameron Brennan,1.0,False,0
+376250,Colgate,7471,Cooper Wright,11.0,False,0
+376250,Colgate,229138,Jayden Harrington,24.0,False,4
+376250,Colgate,198721,Jonathan Niv,1.0,False,3
+376250,Colgate,198723,Charlie Pugh,1.0,False,0
+376250,Bucknell,1311,Jayden Williams,25.0,False,0
+376250,Bucknell,3977,Luca Soroa Schaller,29.0,True,8
+376250,Bucknell,228772,Danny Kennard,10.0,True,2
+376250,Bucknell,215968,Luke Soden,31.0,True,11
+376250,Bucknell,11268,Rocco Lamuno,31.0,True,9
+376250,Bucknell,1415,Aleksander Pachucki,32.0,True,5
+376250,Bucknell,228777,Ethan Marten-Coney,8.0,False,0
+376250,Bucknell,1314,Kellen Welch,1.0,False,0
+376250,Bucknell,1315,Patrick O'Brien,9.0,False,0
+376250,Bucknell,228786,Joe Youakim,1.0,False,3
+376250,Bucknell,228773,Mert Kocagozoglu,6.0,False,0
+376250,Bucknell,6823,Kyle Marshall,16.0,False,7
+376250,Bucknell,1317,Matt Lange,1.0,False,0
+378316,La Salle,6691,Vice Zanki,20.0,True,3
+378316,La Salle,1926,Noah Collier,27.0,True,1
+378316,La Salle,2630,Jaden Johnson,28.0,True,8
+378316,La Salle,6115,Kam Burton,32.0,True,22
+378316,La Salle,324,Rob Dockery,33.0,True,15
+378316,La Salle,2034,Eunique Rink,1.0,False,0
+378316,La Salle,7751,Bowyn Beatty,11.0,False,2
+378316,La Salle,3523,Anthony Finkley,17.0,False,5
+378316,La Salle,230417,RJ Smith,15.0,False,10
+378316,La Salle,199328,Devin Booker,12.0,False,0
+378316,La Salle,5178,Trey Moss,4.0,False,0
+378316,Dayton,4810,Grant Randall,26.0,True,9
+378316,Dayton,2924,Amal L'Etang,20.0,True,3
+378316,Dayton,200738,Tristian Ford,26.0,True,19
+378316,Dayton,229275,Aiden Derkack,33.0,True,19
+378316,Dayton,410,Zaide Lowery,36.0,True,10
+378316,Dayton,2925,Jaiun Simon,14.0,False,0
+378316,Dayton,2952,Jalen Haynes,20.0,False,9
+378316,Dayton,570,Travis Perry,25.0,False,12
+376264,Wright State,558,Andrea Holden,25.0,True,11
+376264,Wright State,6658,C.J. O'Hara,18.0,True,7
+376264,Wright State,233781,Noah Lewis,20.0,False,17
+376264,Wright State,233780,Sam Johnson,3.0,False,0
+376264,Wright State,6798,Nikola Djapa,6.0,False,2
+376264,Wright State,233778,Terrence Hayes Jr.,18.0,False,8
+376264,Wright State,203493,Isaiah Williams,15.0,False,4
+376264,Wright State,203487,PJ Douglas,3.0,False,2
+376264,Wright State,203492,Kellen Pickett,23.0,True,14
+376264,Wright State,198585,Chadlyn Traylor,23.0,True,11
+376264,Wright State,5812,Dominic Pangonis,23.0,True,11
+376264,Wright State,233783,Ilija Milijasevic,23.0,False,13
+376264,Cleveland State,4847,Dre Jones,16.0,True,5
+376264,Cleveland State,229115,Ogbe Uagboe,4.0,True,0
+376264,Cleveland State,211959,Obie Bronston Jr.,23.0,True,5
+376264,Cleveland State,201163,Curtis Stinson Jr.,28.0,True,16
+376264,Cleveland State,474,Rayvon Griffith,21.0,True,13
+376264,Cleveland State,229109,Gavin Headings,14.0,False,2
+376264,Cleveland State,229112,Braden McCruter,4.0,False,0
+376264,Cleveland State,3912,Derek Vorst,18.0,False,3
+376264,Cleveland State,3723,Brandon White,3.0,False,0
+376264,Cleveland State,229107,Dylan Foster,3.0,False,0
+376264,Cleveland State,229113,Xavier McKinney,23.0,False,7
+376264,Cleveland State,215802,Micah Bays,11.0,False,3
+376264,Cleveland State,559,Alex Bruskotter,5.0,False,3
+376264,Cleveland State,203037,Jordan Lowery,27.0,False,9
+378320,Thomas (GA),249362,Shane Payne,18.0,False,13
+378320,Thomas (GA),249355,Chris Dorbor,32.0,True,17
+378320,Thomas (GA),249352,Oakley Lewis Jr.,23.0,True,7
+378320,Thomas (GA),249353,Yannis Woods,15.0,True,10
+378320,Thomas (GA),249354,Walt Hill Jr.,22.0,True,8
+378320,Thomas (GA),19468,Maxx Martinez,32.0,True,14
+378320,Thomas (GA),249356,Jeremy Anderson,26.0,False,11
+378320,Thomas (GA),249357,Tre Hall,2.0,False,1
+378320,Thomas (GA),249358,Lucas Desa,2.0,False,0
+378320,Thomas (GA),249359,Bryant Graham-Davis,2.0,False,0
+378320,Thomas (GA),249360,Garrett Oravetz,2.0,False,0
+378320,Thomas (GA),249361,Amren Hoard,24.0,False,3
+378320,Florida A&M,6867,Daisean Williford,37.0,True,30
+378320,Florida A&M,4105,Assane Mbaye,15.0,True,2
+378320,Florida A&M,229615,Alex Montes,27.0,True,6
+378320,Florida A&M,202694,Jaden Kempson,34.0,True,7
+378320,Florida A&M,4550,Ralph Martino Jr.,29.0,True,13
+378320,Florida A&M,229619,Mihailo Stijovic,22.0,False,14
+378320,Florida A&M,229608,Chandler Davis,6.0,False,2
+378320,Florida A&M,229609,Jayden Joseph,25.0,False,0
+378320,Florida A&M,216317,Ashton Williams,5.0,False,0
+376254,Robert Morris,200917,Jalik Dunkley,32.0,True,16
+376254,Robert Morris,5468,KC Ugwuakazi,19.0,True,0
+376254,Robert Morris,201708,Darius Livingston,25.0,True,9
+376254,Robert Morris,198460,KJ Garris Jr.,27.0,True,9
+376254,Robert Morris,876,Ace Valentine,33.0,True,14
+376254,Robert Morris,232067,Daniil Stolbetskiy,12.0,False,0
+376254,Robert Morris,201710,Samuel Obenjo,16.0,False,2
+376254,Robert Morris,201704,Eddie Cooke III,14.0,False,1
+376254,Robert Morris,5970,Ta'Zir Smith,22.0,False,14
+376254,Purdue Fort Wayne,894,DeAndre Craig Jr.,27.0,True,17
+376254,Purdue Fort Wayne,231943,Adam Walker,4.0,False,0
+376254,Purdue Fort Wayne,231934,Tamaje Izuagbe,22.0,False,9
+376254,Purdue Fort Wayne,231942,Carl Thompson III,17.0,False,3
+376254,Purdue Fort Wayne,231935,DeAndre Lewis,6.0,False,0
+376254,Purdue Fort Wayne,1672,Mason Shrout,4.0,False,0
+376254,Purdue Fort Wayne,1669,Chris Morgan,15.0,False,0
+376254,Purdue Fort Wayne,231939,Edir Ortiz,21.0,True,3
+376254,Purdue Fort Wayne,200284,Anthony Isaac Jr.,27.0,True,17
+376254,Purdue Fort Wayne,201584,EJ Mosley,29.0,True,7
+376254,Purdue Fort Wayne,7412,Ashton Williamson,28.0,True,3
+376265,Milwaukee,230943,Nate Malosa,21.0,True,9
+376265,Milwaukee,200558,Chandler Jackson,39.0,True,17
+376265,Milwaukee,3025,Danilo Jovanovich,38.0,True,13
+376265,Milwaukee,230939,Amare Hereford,28.0,True,12
+376265,Milwaukee,411,Tre Norman,31.0,True,17
+376265,Milwaukee,200553,Isaiah Dorceus,19.0,False,5
+376265,Milwaukee,202393,Aaron Womack III,24.0,False,13
+376265,Detroit Mercy,20610,London Maiden,24.0,True,2
+376265,Detroit Mercy,229360,James Martin,5.0,True,0
+376265,Detroit Mercy,198935,Ayden Carter,30.0,True,20
+376265,Detroit Mercy,5605,Tyler Spratt,32.0,True,22
+376265,Detroit Mercy,198947,Lance Stone,36.0,True,23
+376265,Detroit Mercy,229363,Vladyslav Semerych,14.0,False,5
+376265,Detroit Mercy,198939,Xavier Istomin-Monroe,3.0,False,0
+376265,Detroit Mercy,229351,Keaton Aldridge Jr.,14.0,False,0
+376265,Detroit Mercy,229356,Greg Grays Jr.,9.0,False,0
+376265,Detroit Mercy,229352,Jordan Briggs,11.0,False,0
+376265,Detroit Mercy,198936,Je'kel Cotton,15.0,False,5
+376265,Detroit Mercy,9806,Elias Palsson,7.0,False,3
+376255,IU Indianapolis,199805,Kameron Tinsley,18.0,True,7
+376255,IU Indianapolis,4043,Precious Idiaru,29.0,True,14
+376255,IU Indianapolis,230211,Trey Drexler,24.0,True,13
+376255,IU Indianapolis,1359,Jason Clarke Jr.,17.0,True,8
+376255,IU Indianapolis,3465,Billy Smith,36.0,True,17
+376255,IU Indianapolis,230209,Antoine Arnett,7.0,False,4
+376255,IU Indianapolis,3022,Manasseh Stackhouse,29.0,False,10
+376255,IU Indianapolis,230219,Markus Pastorcic-Straun,19.0,False,6
+376255,IU Indianapolis,21927,Gus Etchison,21.0,False,0
+376255,Northern Kentucky,199104,Noah Pagotto,36.0,True,19
+376255,Northern Kentucky,1469,Will Shortt,20.0,True,8
+376255,Northern Kentucky,201131,Ethan Elliott,32.0,True,6
+376255,Northern Kentucky,3560,Eric Acker,37.0,True,11
+376255,Northern Kentucky,202018,B.J. Davis-Ray,35.0,True,15
+376255,Northern Kentucky,3099,Donovan Rakotonanahary,7.0,False,0
+376255,Northern Kentucky,231499,Gabrielius Jokubauskas,15.0,False,6
+376255,Northern Kentucky,231498,Willie Foster,18.0,False,13
+378315,Rhode Island,232004,Nedas Raupelis,20.0,True,6
+378315,Rhode Island,205518,Matas Deniusas,34.0,True,5
+378315,Rhode Island,2832,Jonah Hinton,30.0,True,3
+378315,Rhode Island,6993,Jason Fontenet II,18.0,True,5
+378315,Rhode Island,6871,Dylan Williamson,24.0,True,5
+378315,Rhode Island,201649,Javon Perry,15.0,False,3
+378315,Rhode Island,4082,Mouhamed Sow,7.0,False,0
+378315,Rhode Island,201642,Jalen Harper,14.0,False,7
+378315,Rhode Island,231994,Jaen Chatman,18.0,False,20
+378315,Rhode Island,1423,Jahmere Tripp,20.0,False,8
+378315,Saint Joseph's,232126,BJ Ranson,29.0,True,15
+378315,Saint Joseph's,3530,Khaafiq Myers,36.0,True,14
+378315,Saint Joseph's,1434,Jaiden Glover-Toscano,35.0,True,19
+378315,Saint Joseph's,232128,Keoni Sacco,6.0,False,0
+378315,Saint Joseph's,3528,Mekai Johnson,11.0,False,0
+378315,Saint Joseph's,201777,Austin Williford,18.0,False,0
+378315,Saint Joseph's,198,Logan Carey,18.0,False,9
+378315,Saint Joseph's,232120,Davis Kemper,14.0,True,0
+378315,Saint Joseph's,2330,Sean Logan,33.0,True,18
+373307,The Citadel,9508,Chase Cormier,9.0,False,0
+373307,The Citadel,232900,Aaron Ekwere,38.0,True,18
+373307,The Citadel,199485,Ramel Bethea,11.0,True,2
+373307,The Citadel,6549,Tyler Mrus,35.0,True,8
+373307,The Citadel,232894,Marcus Banks,38.0,True,18
+373307,The Citadel,2072,Eddrin Bronson,36.0,True,17
+373307,The Citadel,2335,Joe Hurlburt,20.0,False,4
+373307,The Citadel,202587,Marcos Gonzales,13.0,False,2
+373307,UNC Greensboro,198847,RJ Greer,32.0,True,10
+373307,UNC Greensboro,912,Cameron Grant,32.0,True,16
+373307,UNC Greensboro,233218,Dionte Neal,36.0,True,16
+373307,UNC Greensboro,4618,Braxton Stacker,30.0,True,19
+373307,UNC Greensboro,3721,Vernon Collins Jr.,11.0,False,0
+373307,UNC Greensboro,233207,Charles Barnes,8.0,False,0
+373307,UNC Greensboro,233217,Brock Mishak,6.0,False,0
+373307,UNC Greensboro,898,Jon Mani,17.0,False,6
+373307,UNC Greensboro,233212,Martin Giant,4.0,False,0
+373307,UNC Greensboro,4223,Ante Beljan,24.0,True,10
+376266,Green Bay,6650,Marcus Hall,35.0,True,7
+376266,Green Bay,2548,Aidan Hadaway,26.0,True,10
+376266,Green Bay,199486,Maruan Cicic,12.0,True,2
+376266,Green Bay,229897,Ahmere Carson,22.0,True,8
+376266,Green Bay,1800,Orlando Lovejoy,28.0,True,8
+376266,Green Bay,199093,Isaiah Sutherland,26.0,False,9
+376266,Green Bay,229895,Ne'quan Brown,14.0,False,3
+376266,Green Bay,229900,Stewart Erhart II,22.0,False,2
+376266,Green Bay,6660,Mac Wrecke,15.0,False,8
+376266,Oakland,4539,Chris Fields Jr.,37.0,True,19
+376266,Oakland,231578,Ryder Bradley,31.0,True,11
+376266,Oakland,201213,William Kassi,17.0,True,2
+376266,Oakland,1731,Warren Marshall IV,33.0,True,16
+376266,Oakland,231577,Nate Ahner,2.0,False,0
+376266,Oakland,1724,Nassim Mashhour,40.0,True,12
+376266,Oakland,231590,Isaiah Theodile,3.0,False,0
+376266,Oakland,958,Belal El Shakery,4.0,False,0
+376266,Oakland,201215,Hamoudy Mashhour,8.0,False,2
+376266,Oakland,5324,RJ Taylor,25.0,False,10
+378318,Davidson,229264,Malik Davis,1.0,False,0
+378318,Davidson,4777,Josh Scovens,32.0,True,21
+378318,Davidson,198370,Jackson Keith,10.0,True,0
+378318,Davidson,198854,Ian Platteeuw,26.0,True,11
+378318,Davidson,2426,Sam Brown,34.0,True,18
+378318,Davidson,5591,Nick Janowski,36.0,True,10
+378318,Davidson,229273,Tom Stoiber,9.0,False,5
+378318,Davidson,4560,JaQualon Roberts,13.0,False,2
+378318,Davidson,229265,Eetu Heinonen,8.0,False,4
+378318,Davidson,2344,Nick Coval,2.0,False,0
+378318,Davidson,25864,John Carter Jr.,29.0,False,14
+378318,Duquesne,198999,Arness Lawson,17.0,False,13
+378318,Duquesne,5369,Stephen Olowoniyi,13.0,False,0
+378318,Duquesne,1322,Izaiah Pasha,5.0,False,0
+378318,Duquesne,2944,Josh Smith,17.0,False,4
+378318,Duquesne,3253,Yoav Berman,31.0,True,4
+378318,Duquesne,201355,Ege Demir,27.0,True,6
+378318,Duquesne,229425,Jackson Williams,16.0,True,2
+378318,Duquesne,4577,Tarence Guinyard,36.0,True,19
+378318,Duquesne,5548,Jake DiMichele,27.0,True,9
+378318,Duquesne,198998,Frederik Jellum,11.0,False,0
+378311,Tulane,1078,Carson Schwieger,2.0,False,0
+378311,Tulane,199409,Joah Chappelle,30.0,True,9
+378311,Tulane,232951,Ryan Blount,14.0,True,0
+378311,Tulane,202856,Krystian Lewis,38.0,True,18
+378311,Tulane,8296,Josiah Moore,35.0,True,20
+378311,Tulane,3900,KJ Greene,33.0,True,8
+378311,Tulane,3895,Tyler Ringgold,21.0,False,11
+378311,Tulane,1805,TJ Nadeau,27.0,False,15
+378311,UAB,4269,KyeRon Lindsay-Martin,24.0,True,9
+378311,UAB,232988,Tim Holliday,20.0,True,9
+378311,UAB,6113,Jeremy Elyzee,28.0,True,10
+378311,UAB,202681,Salim London,38.0,True,14
+378311,UAB,3557,Deuce Jones,31.0,True,14
+378311,UAB,200346,Aleks Alston,19.0,False,6
+378311,UAB,3307,Antallah Sandlin-El,10.0,False,7
+378311,UAB,202211,Elijah Duval,4.0,False,0
+378311,UAB,232983,Korie Corbett,8.0,False,0
+378311,UAB,604,T.J. Caldwell,18.0,False,11
+376262,Covenant,235426,Bolton Born,21.0,True,5
+376262,Covenant,15787,Pierce Smith,23.0,True,14
+376262,Covenant,235427,Zach Amonett,14.0,True,5
+376262,Covenant,235428,Korbin Long,24.0,True,14
+376262,Covenant,235429,Noah Pence,20.0,True,7
+376262,Covenant,235430,James White,14.0,False,0
+376262,Covenant,235431,Cole Bennett,10.0,False,2
+376262,Covenant,235432,Jack Fox,10.0,False,5
+376262,Covenant,235433,Cole Carroll,17.0,False,6
+376262,Covenant,235435,Chris Kunard,13.0,False,2
+376262,Covenant,235434,Zach Wescher,17.0,False,5
+376262,Covenant,15781,Thomas Malcolm,17.0,False,14
+376262,Samford,3681,Corey Brown,10.0,False,1
+376262,Samford,3846,Win Miller,19.0,False,14
+376262,Samford,5538,Zach Lamey,18.0,False,2
+376262,Samford,3689,Caleb Harrison,11.0,True,5
+376262,Samford,19240,Brandon Fussell,15.0,True,10
+376262,Samford,7815,Ty Davis,19.0,True,9
+376262,Samford,2371,Cooper Noard,16.0,True,16
+376262,Samford,201826,Isaiah Campbell-Finch,17.0,True,5
+376262,Samford,232186,Bradley Kemp,7.0,False,8
+376262,Samford,4724,Judson Bjornstad,12.0,False,8
+376262,Samford,2512,Braeden MacVicar,10.0,False,0
+376262,Samford,232188,Lawson Lee,16.0,False,14
+376262,Samford,201827,Cooper Davenport,14.0,False,8
+376262,Samford,200844,Najimi George,16.0,False,8
+376258,Duke,198985,Dame Sarr,21.0,True,4
+376258,Duke,224090,Cameron Williams,23.0,True,8
+376258,Duke,224079,Joaquim Boumtje Boumtje,31.0,True,28
+376258,Duke,5418,John Blackwell,26.0,True,9
+376258,Duke,198978,Cayden Boozer,30.0,True,5
+376258,Duke,3845,Drew Scharnowski,7.0,False,0
+376258,Duke,198989,Sebastian Wilkins,18.0,False,5
+376258,Duke,224082,Bryson Howard,7.0,False,3
+376258,Duke,224085,Deron Rippey Jr.,17.0,False,12
+376258,Duke,208,Caleb Foster,20.0,False,6
+376258,Georgia Tech,2536,Victor Valdes,19.0,True,0
+376258,Georgia Tech,2533,Jackson Fields,28.0,True,0
+376258,Georgia Tech,199382,Jackson McVey,22.0,True,6
+376258,Georgia Tech,224503,Kaiden Bailey,19.0,True,5
+376258,Georgia Tech,1337,Kam Craft,26.0,True,3
+376258,Georgia Tech,224512,Ilja Kurucs,14.0,False,7
+376258,Georgia Tech,224506,Moustapha Diop,14.0,False,0
+376258,Georgia Tech,201310,Tylis Jordan,27.0,False,19
+376258,Georgia Tech,199425,Cole Kirouac,1.0,False,0
+376258,Georgia Tech,5444,Nasir Whitlock,25.0,False,20
+376258,Georgia Tech,224502,Kayden Allen,5.0,False,0
+376249,Colorado State,6790,Kyle Jorgensen,20.0,True,9
+376249,Colorado State,5646,Carey Booth,36.0,True,12
+376249,Colorado State,198749,Jojo McIver,30.0,True,4
+376249,Colorado State,1046,Josh Pascarelli,28.0,True,12
+376249,Colorado State,7789,Jase Butler,34.0,True,15
+376249,Colorado State,229168,Eric Fiedler,2.0,False,0
+376249,Colorado State,6791,Rashaan Mbemba,14.0,False,2
+376249,Colorado State,21734,Amondo Miller Jr.,3.0,False,0
+376249,Colorado State,229167,Pops Dunson,8.0,False,2
+376249,Colorado State,2222,Jevin Muniz,25.0,False,5
+376249,Wisconsin,203461,Zach Kinziger,17.0,False,5
+376249,Wisconsin,203456,Will Garlock,13.0,True,4
+376249,Wisconsin,5416,Nolan Winter,36.0,True,21
+376249,Wisconsin,233751,Owen Foxwell,30.0,True,10
+376249,Wisconsin,203460,Hayden Jones,32.0,True,9
+376249,Wisconsin,4402,Braeden Carrington,32.0,True,7
+376249,Wisconsin,199570,Victory Onuetu,2.0,False,2
+376249,Wisconsin,8421,Austin Rapp,22.0,False,9
+376249,Wisconsin,249001,Jalen Brown,16.0,False,2
+376253,Xavier,1529,Nikos Chitikoudis,19.0,True,10
+376253,Xavier,6433,Filip Borovicanin,14.0,True,2
+376253,Xavier,6438,Jovan Milicevic,32.0,True,4
+376253,Xavier,6437,Tru Washington,37.0,True,11
+376253,Xavier,3365,Chance Westry,34.0,True,23
+376253,Xavier,750,Rolyns Aligbe,15.0,False,4
+376253,Xavier,7533,Gabriel Pozzato,26.0,False,26
+376253,Xavier,202512,Ruben Dominguez,23.0,False,3
+376253,Georgetown,222947,Gabriel Landeira,20.0,False,0
+376253,Georgetown,199212,Josiah Parker,32.0,True,5
+376253,Georgetown,8177,Caleb Williams,34.0,True,19
+376253,Georgetown,1432,Vince Iwuchukwu,22.0,True,12
+376253,Georgetown,8180,Kayvaun Mulready,38.0,True,15
+376253,Georgetown,3044,Jaland Lowe,36.0,True,28
+376253,Georgetown,198579,Chol Machot,18.0,False,6
+376242,Stetson,232619,Mason Fuentes,16.0,False,3
+376242,Stetson,3183,Alex Doyle,31.0,True,8
+376242,Stetson,2604,Collin Kuhl,39.0,True,23
+376242,Stetson,4840,Magnus Entenmann,44.0,True,24
+376242,Stetson,232625,Roman Miller,16.0,True,2
+376242,Stetson,199247,Thiago Sucatzky,15.0,True,1
+376242,Stetson,232628,Bankston Pourchier,6.0,False,2
+376242,Stetson,3963,Makhi Myles,29.0,False,18
+376242,Stetson,3182,Finley Sheridan,2.0,False,0
+376242,Stetson,3185,Daniel Macgregor,27.0,False,7
+376242,Little Rock,4933,Jamai Felt,33.0,True,17
+376242,Little Rock,230506,Jalen Lyn,25.0,True,9
+376242,Little Rock,202886,Jah'Likai King,43.0,True,14
+376242,Little Rock,8351,Aaron Clark,31.0,True,15
+376242,Little Rock,3048,Papa Amadou Kante,12.0,False,5
+376242,Little Rock,200091,Terrion Burgess,16.0,False,1
+376242,Little Rock,230505,Tyrese Lacey,24.0,False,10
+376242,Little Rock,230498,Cameron Brown,7.0,False,3
+376242,Little Rock,201104,Taj Walters,6.0,False,0
+376242,Little Rock,6050,Bradyn Hubbard,28.0,True,16
+378308,South Florida,15380,Zayden High,32.0,True,20
+378308,South Florida,198572,Chris Davis Jr.,35.0,True,26
+378308,South Florida,3304,Josh Omojafo,20.0,True,11
+378308,South Florida,2520,Sonny Wilson,38.0,True,14
+378308,South Florida,2866,Mike James,35.0,True,9
+378308,South Florida,200160,Joshua Lewis,10.0,False,2
+378308,South Florida,5189,Garrett Johnson,18.0,False,2
+378308,South Florida,202383,Tiefing Diawara,6.0,False,2
+378308,South Florida,202362,Andrej Shoshkikj,6.0,False,2
+378308,Tulsa,3891,Kaleb Banks,25.0,False,13
+378308,Tulsa,232972,Denton Forsythe,12.0,False,3
+378308,Tulsa,19513,Kobi Williams,23.0,False,9
+378308,Tulsa,8329,Mike Williams III,4.0,False,0
+378308,Tulsa,6653,Jeremiah Johnson,28.0,True,16
+378308,Tulsa,2531,Myles Rigsby,26.0,True,12
+378308,Tulsa,232969,Derelle Desire,4.0,False,0
+378308,Tulsa,198812,Aleksa Dimitrijevic,9.0,False,0
+378308,Tulsa,1330,Macon Emory,16.0,True,8
+378308,Tulsa,672,Chris Loofe,27.0,True,15
+378308,Tulsa,202665,Jaylen Lawal,26.0,True,11
+378312,VCU,728,Lazar Djokovic,22.0,True,6
+378312,VCU,3486,Michael Belle,13.0,True,2
+378312,VCU,203149,Nyk Lewis,32.0,True,8
+378312,VCU,35,Blake Harper,34.0,True,16
+378312,VCU,3485,Brandon Jennings,31.0,True,14
+378312,VCU,673,Torey Alston,25.0,False,8
+378312,VCU,203153,Jordan Tillery,4.0,False,0
+378312,VCU,233433,Sammy Jackson,4.0,False,0
+378312,VCU,7800,Ahmad Nowell,14.0,False,4
+378312,VCU,8335,Tyrell Ward,21.0,False,6
+378312,St. Bonaventure,202258,Joe Grahovac,13.0,False,4
+378312,St. Bonaventure,201404,Mason Blackwood,23.0,False,3
+378312,St. Bonaventure,232594,Ryan Heath,1.0,False,0
+378312,St. Bonaventure,232588,Cameron Blankenberg,1.0,False,0
+378312,St. Bonaventure,1802,Ryan Kalambay,8.0,False,4
+378312,St. Bonaventure,8343,Taj Au-Duke,31.0,True,12
+378312,St. Bonaventure,2446,Ari Fulton,24.0,True,13
+378312,St. Bonaventure,198250,Akbar Waheed III,9.0,False,6
+378312,St. Bonaventure,232586,Benjamin Bill,31.0,True,8
+378312,St. Bonaventure,232599,Zach Philipkoski,31.0,True,20
+378312,St. Bonaventure,202257,Ilia Ermakov,28.0,True,8
+378317,George Washington,5500,Aidan Shaw,5.0,False,2
+378317,George Washington,229782,Promis N'Landu,32.0,False,16
+378317,George Washington,5348,Andrew Phillips,18.0,False,2
+378317,George Washington,118,Terrance Arceneaux,16.0,False,5
+378317,George Washington,201199,Ryder Frost,9.0,False,6
+378317,George Washington,229787,Lovro Urbiha,42.0,True,17
+378317,George Washington,29,Dylan James,24.0,True,8
+378317,George Washington,201467,Omari Witherspoon,43.0,True,28
+378317,George Washington,6708,Felix Kossaras,43.0,True,14
+378317,George Washington,983,Jean Aranguren,18.0,True,0
+378317,Loyola Chicago,5423,Xavier Amos,9.0,False,4
+378317,Loyola Chicago,5678,Malick Diallo,17.0,False,2
+378317,Loyola Chicago,230611,Dayton Williams,3.0,False,0
+378317,Loyola Chicago,203178,Chris Jeffrey,14.0,False,3
+378317,Loyola Chicago,918,Ryan Agarwal,39.0,True,14
+378317,Loyola Chicago,199915,Elias Rapieque,17.0,False,3
+378317,Loyola Chicago,1048,Jason Schofield,28.0,True,13
+378317,Loyola Chicago,230602,Guillaume Grotzinger,41.0,True,21
+378317,Loyola Chicago,5186,Dayan Nessah,38.0,True,13
+378317,Loyola Chicago,6078,Jayden Dawson,44.0,True,20
+376257,Virginia Tech,8459,Miles Heide,26.0,True,6
+376257,Virginia Tech,3317,Amani Hansberry,32.0,True,15
+376257,Virginia Tech,3955,Butta Johnson,36.0,True,17
+376257,Virginia Tech,5715,Ben Hammond,25.0,True,5
+376257,Virginia Tech,7094,Isaiah Elohim,30.0,True,8
+376257,Virginia Tech,203212,Sin'Cere Jones,8.0,False,4
+376257,Virginia Tech,200785,Musa Sagnia,13.0,False,2
+376257,Virginia Tech,2885,Jaylen Curry,18.0,False,21
+376257,Virginia Tech,5713,Tyler Johnson,12.0,False,2
+376257,Louisville,3302,Alvaro Folgueiras,28.0,True,11
+376257,Louisville,53,Flory Bidunga,30.0,True,15
+376257,Louisville,7518,Adrian Wooley,29.0,True,8
+376257,Louisville,7826,Karter Knox,30.0,True,10
+376257,Louisville,7242,Jackson Shelstad,39.0,True,16
+376257,Louisville,225234,Boyuan Zhang,1.0,False,0
+376257,Louisville,3093,LJ Wells,5.0,False,0
+376257,Louisville,225224,Obinna Ekezie Jr.,16.0,False,10
+376257,Louisville,26,De'Shayne Montgomery,22.0,False,14
+376263,Alabama A&M,228386,Kevin Paul,25.0,True,7
+376263,Alabama A&M,2634,Stephaun Walker,32.0,True,10
+376263,Alabama A&M,228377,Devontes Cobbs,33.0,True,15
+376263,Alabama A&M,1799,Nate Johnson,14.0,True,0
+376263,Alabama A&M,6216,James Graham III,36.0,True,27
+376263,Alabama A&M,198697,Devin Brown,17.0,False,7
+376263,Alabama A&M,197908,Jayden Jackson,14.0,False,2
+376263,Alabama A&M,197899,Jalen Carruth,14.0,False,2
+376263,Alabama A&M,198509,Javantae Edwards,15.0,False,5
+376263,William Carey,215394,Rashad Stevenson,11.0,False,2
+376263,William Carey,215396,Arzika Seibou,19.0,False,12
+376263,William Carey,211336,David Combest Jr.,11.0,False,0
+376263,William Carey,249039,Jamarion Smith,19.0,True,8
+376263,William Carey,249040,Avan Wilson,20.0,True,5
+376263,William Carey,249041,Grace Aluma,28.0,True,9
+376263,William Carey,215395,Troy Dunn,30.0,True,18
+376263,William Carey,215401,Malik Franklin,33.0,True,13
+376263,William Carey,249042,Dwight Brown,21.0,False,11
+376263,William Carey,249043,Dantwaine Johnson,8.0,False,0
+376248,Lincoln (MO),15627,Jackson Huxtable,25.0,True,8
+376248,Lincoln (MO),234554,Terence Kekenbosch,30.0,True,21
+376248,Lincoln (MO),234550,Sean Burress,20.0,True,7
+376248,Lincoln (MO),216018,Nehemiah Weber,26.0,True,8
+376248,Lincoln (MO),18444,Mekhi Doby,20.0,True,10
+376248,Lincoln (MO),234551,Rashad Williams,21.0,False,12
+376248,Lincoln (MO),5757,Jonathan Dunn,12.0,False,0
+376248,Lincoln (MO),234553,Tre Gutierrez,1.0,False,0
+376248,Lincoln (MO),234556,Jaedyn Jones,1.0,False,0
+376248,Lincoln (MO),234557,Sterling Rivera,26.0,False,5
+376248,Lincoln (MO),216295,Marius Canery,13.0,False,2
+376248,Lincoln (MO),345,Poohpha Warakulnukroh,5.0,False,0
+376248,Kansas City,6686,Sebastian Hartmann,29.0,True,9
+376248,Kansas City,6707,Assane Diop,19.0,True,13
+376248,Kansas City,230304,Lincoln Goodwin,33.0,True,5
+376248,Kansas City,3191,Jaylen Smith,27.0,True,16
+376248,Kansas City,230299,Atuka Bakhtadze,15.0,False,8
+376248,Kansas City,230309,Cameron Love,9.0,False,1
+376248,Kansas City,201378,Matija Samar,24.0,False,19
+376248,Kansas City,7767,Carl Daughtery Jr.,21.0,False,6
+376248,Kansas City,230312,Jibbe Sicking,23.0,True,11
+373309,Lindenwood,230474,Marsai Mason,32.0,True,19
+373309,Lindenwood,230477,Parker Seithel,24.0,True,3
+373309,Lindenwood,230472,Shamiere Green,34.0,True,12
+373309,Lindenwood,201038,Dom Clay,10.0,True,0
+373309,Lindenwood,202873,Xavier Spencer,15.0,True,4
+373309,Lindenwood,230476,Derek Rollins,20.0,False,6
+373309,Lindenwood,230473,Marko Lukanoski,3.0,False,0
+373309,Lindenwood,6142,Malek Archie,18.0,False,4
+373309,Lindenwood,5533,Miles White,14.0,False,3
+373309,Lindenwood,200099,Kellen Robinson,30.0,False,11
+373309,SIU Edwardsville,232361,David Wilson,16.0,True,4
+373309,SIU Edwardsville,5925,Darrion Baker,21.0,True,3
+373309,SIU Edwardsville,202008,Tyler King,35.0,True,21
+373309,SIU Edwardsville,2397,Gianni Cobb,32.0,True,12
+373309,SIU Edwardsville,5931,Jordan Pickett,35.0,True,21
+373309,SIU Edwardsville,232357,Brennan Miller,24.0,False,7
+373309,SIU Edwardsville,232360,Belal Sohaib,17.0,False,6
+373309,SIU Edwardsville,2913,Gestin Liberis,2.0,False,0
+373309,SIU Edwardsville,232359,Jayden Riley,8.0,False,0
+373309,SIU Edwardsville,202010,Dehrio McCaskill,10.0,False,0
+373308,Morehead State,231076,Malik Gillespie,1.0,False,3
+373308,Morehead State,231078,Justin Payne,2.0,False,0
+373308,Morehead State,200701,Jarvis Wright,2.0,False,0
+373308,Morehead State,9861,Izaiah Day,16.0,False,2
+373308,Morehead State,4549,Kyrell Shaw,21.0,False,6
+373308,Morehead State,231081,Tayvion Tangiora,17.0,True,4
+373308,Morehead State,200696,Clayton Parker,36.0,True,18
+373308,Morehead State,231072,Kenyata Carbon,24.0,True,10
+373308,Morehead State,200691,Vince Dawson III,33.0,True,7
+373308,Morehead State,1951,Chase Dawson,32.0,True,15
+373308,Morehead State,231070,Dalman Alexander,15.0,False,2
+373308,Morehead State,200697,Jaden Priester,1.0,False,0
+373308,UT Martin,233367,Arminas Vilkas,25.0,True,5
+373308,UT Martin,233354,Gabrielius Bubnys,16.0,True,0
+373308,UT Martin,233364,Sasha Savkov,23.0,True,5
+373308,UT Martin,203070,Filip Petkovski,32.0,True,13
+373308,UT Martin,199430,Davi Remagen,28.0,True,29
+373308,UT Martin,233363,Ousseynou Sambe,15.0,False,6
+373308,UT Martin,233353,Armandas Bancevicius,16.0,False,4
+373308,UT Martin,233360,Kaan Onat,14.0,False,6
+373308,UT Martin,233357,Nikola Janicic,18.0,False,12
+373308,UT Martin,233365,Nikas Stuknys,11.0,False,4
+373308,UT Martin,233355,Reid Conley,1.0,False,0
+373308,UT Martin,203068,Enrique Moya,1.0,False,0
+378321,Minnesota Morris,249385,Carvin Fish,25.0,True,16
+378321,Minnesota Morris,249386,Rysley Borman,23.0,True,14
+378321,Minnesota Morris,249387,Jase Nelson,21.0,True,4
+378321,Minnesota Morris,249388,Alexander Munson,14.0,True,0
+378321,Minnesota Morris,249389,Jack Boos,12.0,True,2
+378321,Minnesota Morris,249390,Ian Fahje,23.0,False,10
+378321,Minnesota Morris,249391,Tanner Mulkern,13.0,False,0
+378321,Minnesota Morris,249392,Cadyn Dahl,14.0,False,6
+378321,Minnesota Morris,249393,Leul Samuel,29.0,False,8
+378321,Minnesota Morris,249394,Tyson Grove,26.0,False,8
+378321,North Dakota,8289,Josh Jones,10.0,True,5
+378321,North Dakota,231402,Luke Winkel,18.0,True,9
+378321,North Dakota,231391,Carter Evanson,23.0,True,11
+378321,North Dakota,200034,Samuel Hincapie,17.0,True,19
+378321,North Dakota,198123,Tyler Wagner,13.0,True,19
+378321,North Dakota,231390,Daemon Ely,13.0,False,7
+378321,North Dakota,231399,Andrija Radojevic,16.0,False,18
+378321,North Dakota,231400,Jayden Thomas,23.0,False,6
+378321,North Dakota,231398,Zack Parks,23.0,False,5
+378321,North Dakota,231389,DeAngelo Dungey,12.0,False,10
+378321,North Dakota,6780,Zach Kraft,14.0,False,10
+378321,North Dakota,231396,Jayden Moore,18.0,False,10
+378310,East Carolina,2173,Jayshayne Woodard,7.0,False,1
+378310,East Carolina,5688,Kaseem Watson,25.0,False,10
+378310,East Carolina,229432,Matthew Hinton,3.0,False,0
+378310,East Carolina,229433,Maxim Klitschko,21.0,False,5
+378310,East Carolina,3146,Eli DeLaurier,3.0,False,2
+378310,East Carolina,229434,Ashton McCullough,6.0,False,2
+378310,East Carolina,15104,Trevor Best,29.0,False,9
+378310,East Carolina,199020,Daithi Quinn,12.0,True,3
+378310,East Carolina,3678,Hamed Olayinka,12.0,True,2
+378310,East Carolina,3635,Kaden Cooper,21.0,True,12
+378310,East Carolina,4836,Cian Medley,33.0,True,8
+378310,East Carolina,15242,Brycen Blaine,22.0,True,17
+378310,East Carolina,229428,Jordyn Buchanan,6.0,False,2
+378310,Memphis,1296,William Whorton,6.0,False,0
+378310,Memphis,230803,Cello Jackson Jr.,13.0,False,4
+378310,Memphis,230806,Parker Pounds,2.0,False,0
+378310,Memphis,4656,Julius Thedford,11.0,False,4
+378310,Memphis,3683,Josh Holloway,13.0,False,10
+378310,Memphis,6800,Corneilous Williams,20.0,False,10
+378310,Memphis,3052,Brandin Cummings,16.0,False,0
+378310,Memphis,202203,Tylik Weeks,23.0,True,10
+378310,Memphis,6857,Maxim Logue,14.0,True,3
+378310,Memphis,7327,Rihards Vavers,30.0,True,9
+378310,Memphis,202117,Luke Almodovar,24.0,True,16
+378310,Memphis,482,Jayden Reid,28.0,True,23
+378307,Western Oregon,5731,Graham Eikenberry,9.0,False,0
+378307,Western Oregon,248611,Dayton Jenkins,10.0,False,1
+378307,Western Oregon,248613,Aaidyn Bokuro,2.0,False,0
+378307,Western Oregon,2618,Kavon Bradford,21.0,False,16
+378307,Western Oregon,20299,Charlie Stallings Jr.,18.0,False,3
+378307,Western Oregon,248610,Adam Silmon,4.0,False,2
+378307,Western Oregon,248614,Jarod Stanley,19.0,False,3
+378307,Western Oregon,248607,Noah Morris,25.0,True,4
+378307,Western Oregon,248608,Kap Laila,27.0,True,6
+378307,Western Oregon,248609,Carson Forsey,24.0,True,8
+378307,Western Oregon,248612,Liam Spencer,20.0,True,2
+378307,Western Oregon,203298,Tyler Christensen,21.0,True,5
+378307,Oregon State,199284,DeShawn Gory,26.0,True,8
+378307,Oregon State,198391,Xavion Staton,23.0,True,16
+378307,Oregon State,6862,Josiah Lake II,23.0,True,11
+378307,Oregon State,201902,Legend Smiley,18.0,True,14
+378307,Oregon State,5430,Daniel Freitag,23.0,True,15
+378307,Oregon State,231739,Kahu Treacher,5.0,False,0
+378307,Oregon State,199653,Jackson Rasmussen,11.0,False,5
+378307,Oregon State,201553,Peteris Pinnis,19.0,False,5
+378307,Oregon State,915,Chisom Okpara,4.0,False,0
+378307,Oregon State,231727,Yabi Aklog,11.0,False,8
+378307,Oregon State,231733,Jemai Lake,17.0,False,13
+378307,Oregon State,201895,Sean Blakely Drummond,2.0,False,0
+378307,Oregon State,5820,Chris Johnson,18.0,False,14
