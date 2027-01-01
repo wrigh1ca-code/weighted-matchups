@@ -155,7 +155,7 @@
   const kick = new Date(game.start);
   $('eyebrow').textContent = game.custom
     ? `Hypothetical matchup · ${game.season} profiles as of ${kick.toLocaleDateString([], { month: 'short', day: 'numeric' })}`
-    : `${game.season} · Week ${game.week} · ${kick.toLocaleString([], { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}`;
+    : `${game.season} · ${game.season_type === 'postseason' ? 'Postseason' : `Week ${game.week}`} · ${kick.toLocaleString([], { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}`;
   $('title').innerHTML = `<span class="away">${esc(AWAY)}</span> ${game.neutral ? 'vs' : 'at'} <span class="home">${esc(HOME)}</span>`;
   document.title = `${AWAY} ${game.neutral ? 'vs' : 'at'} ${HOME} · Weighted Matchups`;
   const chips = [];
@@ -390,7 +390,7 @@
     const U = G.units[key], k = U.key || {};
     const color = t === HOME ? 'var(--home)' : 'var(--away)';
     const maxS = Math.max(...P.share, 1e-9);
-    const rows = U.games.map((g, i) => ({ g, i })).sort((a, b) => b.g.week - a.g.week);
+    const rows = U.games.map((g, i) => ({ g, i })).sort((a, b) => a.g.weeks_ago - b.g.weeks_ago);  // newest first; week restarts at 1 in the postseason
     const body = rows.map(({ g, i }) => {
       const f = P.f[i], tags = [];
       if (g.common) tags.push(['Common opponent', 'good']);
@@ -407,7 +407,7 @@
       }
       if (g.fcs) tags.push(['FCS opponent', 'warn']);
       const res = g.pts > g.opp_pts ? 'W' : (g.pts < g.opp_pts ? 'L' : 'T');
-      return `<tr><td>${g.week}</td><td style="font-weight:600">${esc(g.opponent)}</td>
+      return `<tr><td>${g.season_type === 'postseason' ? 'Post' : g.week}</td><td style="font-weight:600">${esc(g.opponent)}</td>
         <td class="${res === 'W' ? 'res-w' : 'res-l'}">${res} ${g.pts}–${g.opp_pts}</td><td>${esc(g.site)}</td><td>${esc((side === 'offense' ? g.qb : g.opp_qb) || '')}</td>
         <td><div class="wbar"><div class="track"><div class="fill" style="width:${(P.share[i] / maxS * 100).toFixed(1)}%;background:${color}"></div></div><span class="pct">${r0(P.share[i] * 100)}%</span></div></td>
         <td>${tags.map(([x, c]) => `<span class="tag ${c}">${esc(x)}</span>`).join('')}</td></tr>`;

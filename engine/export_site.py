@@ -132,7 +132,7 @@ def unit_payload(info: dict, season_opps: set[str], common: set[str]) -> dict:
     games = []
     for row in r.itertuples(index=False):
         games.append({
-            "week": int(row.week), "date": row.date.strftime("%m/%d"), "opponent": row.opponent,
+            "week": int(row.week), "season_type": row.seasonType, "date": row.date.strftime("%m/%d"), "opponent": row.opponent,
             "site": row.site, "pts": row.pts, "opp_pts": row.opp_pts, "qb": row.qb if isinstance(row.qb, str) else None,
             "opp_qb": row.opp_qb if isinstance(row.opp_qb, str) else None,
             "dist": row.dist, "weeks_ago": row.weeks_ago, "site_base": row.site_base,
@@ -172,7 +172,7 @@ def export_game(row, p: Params, pm: PointsModel) -> dict:
         return float(r.plays.mean()) if not r.empty else 65.0
 
     return _clean({
-        "game": {"id": int(row.gameId), "season": season, "week": int(row.week), "start": row.date.isoformat(),
+        "game": {"id": int(row.gameId), "season": season, "week": int(row.week), "season_type": row.seasonType, "start": row.date.isoformat(),
                  "home": m.home, "away": m.away, "neutral": m.neutral, "venue": row.venue,
                  "home_conf": row.homeConference, "away_conf": row.awayConference,
                  "weather": weather, "spread_home": row.spread_home, "total": row.total},
