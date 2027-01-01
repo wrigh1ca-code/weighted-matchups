@@ -15027,6 +15027,14 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874299,Utah,m.helu,M.Helu,1,1.4788,1.0,11,rush
 401874299,Utah,r.evans,R.Evans,1,-0.794,0.0,-1,rush
 401874299,Utah,w.parker,W.Parker,15,8.8584,8.0,153,rush
+401874396,SMU,c.rhodes,C.Rhodes,6,3.3367,3.0,40,rush
+401874396,SMU,d.green,D.Green,6,-3.5279,0.0,11,rush
+401874396,SMU,t.hawkins,T.Hawkins,9,-1.4874,4.0,41,rush
+401874396,UCLA,d.lee,D.Lee,1,0.8612,1.0,9,rush
+401874396,UCLA,j.thomas,J.Thomas,14,0.0723,5.0,47,rush
+401874396,UCLA,m.iamaleava,M.Iamaleava,2,0.7415,1.0,16,rush
+401874396,UCLA,t.dieffenbach,T.Dieffenbach,2,1.9812,1.0,6,rush
+401874396,UCLA,t.leigber,T.Leigber,11,0.7413,4.0,58,rush
 401874403,Kennesaw State,b.woods,B.Woods III,13,-2.783,2.0,34,rush
 401874403,Kennesaw State,d.bryson,D.Bryson,2,-1.6941,0.0,2,rush
 401874403,Kennesaw State,l.murrell,L.Murrell,3,-0.4097,0.0,12,rush
@@ -15295,6 +15303,33 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874428,Penn State,q.martin,Q.Martin,3,2.781,2.0,55,rush
 401874428,Penn State,r.becht,R.Becht,5,2.4048,3.0,22,rush
 401874428,Penn State,z.robinson,Z.Robinson,1,0.086,1.0,5,rush
+401874429,Florida,a.philo,A.Philo,8,3.4109,6.0,42,rush
+401874429,Florida,d.clark,D.Clark,13,2.5297,7.0,90,rush
+401874429,Florida,e.pryor,E.Pryor,2,0.6263,1.0,13,rush
+401874429,Florida,e.singleton,E.Singleton Jr.,1,-0.5965,0.0,2,rush
+401874429,Florida,l.montgomery,L.Montgomery,4,-3.5027,1.0,11,rush
+401874429,Nebraska,a.colandrea,A.Colandrea,4,-0.207,1.0,23,rush
+401874429,Nebraska,d.bell,D.Bell,1,-1.2117,0.0,-6,rush
+401874429,Nebraska,i.mozee,I.Mozee,4,0.4463,2.0,22,rush
+401874429,Nebraska,j.rule,J.Rule,21,-4.0491,10.0,104,rush
+401874429,Nebraska,m.nelson,M.Nelson,4,-0.161,2.0,18,rush
+401874430,Ole Miss,c.miller,C.Miller,1,0.1095,1.0,5,rush
+401874430,Ole Miss,j.dye,J.Dye,10,6.564,3.0,119,rush
+401874430,Ole Miss,j.lindsey,J.Lindsey,2,-0.9805,1.0,5,rush
+401874430,Ole Miss,s.mills-knight,S.Mills-Knight,6,-1.7674,3.0,18,rush
+401874430,Ole Miss,t.chambliss,T.Chambliss,3,2.3396,2.0,24,rush
+401874430,USC,j.maiava,J.Maiava,1,-0.6031,0.0,-3,rush
+401874430,USC,k.miller,K.Miller,20,13.3436,13.0,121,rush
+401874430,USC,w.jordan,W.Jordan,14,2.9799,8.0,42,rush
+401874431,Baylor,j.watson,J.Watson,2,-1.4257,0.0,-1,rush
+401874431,Baylor,l.brown,L.Brown IV,1,0.2956,1.0,6,rush
+401874431,Baylor,m.turner,M.Turner,9,-0.7337,2.0,32,rush
+401874431,Baylor,n.bennett,N.Bennett,1,-0.1375,0.0,4,rush
+401874431,Baylor,r.morris,R.Morris,10,8.9276,6.0,109,rush
+401874431,Missouri,a.hardy,A.Hardy,12,-1.1097,3.0,25,rush
+401874431,Missouri,d.fowlkes,D.Fowlkes,1,0.0606,0.0,5,rush
+401874431,Missouri,j.roberts,J.Roberts,18,-1.6105,6.0,72,rush
+401874431,Missouri,m.zollers,M.Zollers,5,-2.8762,1.0,10,rush
 401891330,Chicago State,c.lee,C.Lee,1,-0.8015,0.0,-1,rush
 401891330,Chicago State,j.tiberi,J.Tiberi,2,1.1343,1.0,6,rush
 401891330,Chicago State,m.dabney,M.Dabney Jr,3,-0.6281,1.0,11,rush
@@ -42102,6 +42137,24 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874299,Utah,n.bennee,N.Bennee,2,2.9093,2.0,9,target
 401874299,Utah,r.johnson,R.Johnson,1,-1.1304,0.0,0,target
 401874299,Utah,w.parker,W.Parker,6,1.3772,4.0,40,target
+401874396,SMU,a.miles,A.Miles II,1,-0.7395,0.0,0,target
+401874396,SMU,d.green,D.Green,1,0.0666,0.0,9,target
+401874396,SMU,j.cooper,J.Cooper,2,-0.9375,0.0,2,target
+401874396,SMU,j.hale,J.Hale,1,0.2115,1.0,6,target
+401874396,SMU,smu10,SMU10,1,-0.1889,0.0,0,target
+401874396,SMU,t.riordan,T.Riordan,1,3.4247,1.0,33,target
+401874396,SMU,y.knight,Y.Knight,5,-2.0158,0.0,14,target
+401874396,SMU,z.turner,Z.Turner,2,-0.3542,1.0,0,target
+401874396,UCLA,b.loftin,B.Loftin,1,0.0344,0.0,5,target
+401874396,UCLA,b.rowe,B.Rowe Jr.,3,-1.9508,0.0,2,target
+401874396,UCLA,h.lodge,H.Lodge,1,2.8037,1.0,17,target
+401874396,UCLA,j.phifer,J.Phifer,1,2.0062,1.0,15,target
+401874396,UCLA,j.thomas,J.Thomas,2,1.3331,1.0,15,target
+401874396,UCLA,k.moore,K.Moore III,1,0.802,1.0,19,target
+401874396,UCLA,l.ellis,L.Ellis,2,1.731,1.0,22,target
+401874396,UCLA,l.smith,L.Smith,3,7.3764,2.0,73,target
+401874396,UCLA,s.morgan,S.Morgan,5,-0.5458,2.0,34,target
+401874396,UCLA,t.leigber,T.Leigber,1,-0.4523,0.0,0,target
 401874403,Kennesaw State,b.munroe,B.Munroe,7,4.4641,3.0,57,target
 401874403,Kennesaw State,b.woods,B.Woods III,6,3.2971,4.0,45,target
 401874403,Kennesaw State,d.bryson,D.Bryson,9,5.9327,5.0,62,target
@@ -42531,6 +42584,60 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874428,Penn State,c.hansen,C.Hansen,2,-0.7161,0.0,0,target
 401874428,Penn State,g.burkle,G.Burkle,4,-0.9703,0.0,10,target
 401874428,Penn State,z.robinson,Z.Robinson,1,-0.1737,0.0,0,target
+401874429,Florida,a.jackson,A.Jackson,1,1.4054,1.0,15,target
+401874429,Florida,d.clark,D.Clark,4,-1.5284,1.0,15,target
+401874429,Florida,d.wilson,D.Wilson,9,2.4383,5.0,56,target
+401874429,Florida,e.pryor,E.Pryor,1,-0.7914,0.0,1,target
+401874429,Florida,e.singleton,E.Singleton Jr.,8,1.2926,4.0,40,target
+401874429,Florida,l.dippre,L.Dippre,1,0.1104,1.0,5,target
+401874429,Florida,l.harpring,L.Harpring,3,4.1802,3.0,57,target
+401874429,Florida,l.montgomery,L.Montgomery,2,0.412,1.0,11,target
+401874429,Florida,m.mays,M.Mays Jr.,2,2.3282,1.0,12,target
+401874429,Nebraska,c.nelson,C.Nelson,2,-0.2576,1.0,13,target
+401874429,Nebraska,i.mozee,I.Mozee,2,-0.3862,0.0,7,target
+401874429,Nebraska,j.bonner,J.Bonner,1,-0.703,0.0,0,target
+401874429,Nebraska,j.rule,J.Rule,2,-0.9163,0.0,5,target
+401874429,Nebraska,k.gilmer,K.Gilmer,7,6.6538,4.0,96,target
+401874429,Nebraska,l.lindenmeyer,L.Lindenmeyer,3,0.3976,1.0,4,target
+401874429,Nebraska,m.nelson,M.Nelson,2,-0.945,0.0,6,target
+401874429,Nebraska,n.hunter,N.Hunter,2,-0.5416,0.0,2,target
+401874429,Nebraska,q.clark,Q.Clark,7,7.3218,5.0,78,target
+401874430,Ole Miss,c.cunningham,C.Cunningham,1,0.7109,1.0,12,target
+401874430,Ole Miss,c.odom,C.Odom,6,3.7953,3.0,28,target
+401874430,Ole Miss,d.alexander,D.Alexander,10,8.1661,5.0,164,target
+401874430,Ole Miss,j.cook,J.Cook II,3,3.333,2.0,35,target
+401874430,Ole Miss,j.dye,J.Dye,1,1.8972,1.0,20,target
+401874430,Ole Miss,l.hasz,L.Hasz,3,3.1157,2.0,35,target
+401874430,Ole Miss,m.smith,M.Smith,2,0.859,1.0,23,target
+401874430,Ole Miss,s.reed,S.Reed,2,1.9305,1.0,28,target
+401874430,USC,k.dixon-wyatt,K.Dixon-Wyatt,9,-4.2541,1.0,21,target
+401874430,USC,k.miller,K.Miller,6,-1.5678,1.0,26,target
+401874430,USC,m.bowman,M.Bowman,9,-4.7497,4.0,40,target
+401874430,USC,r.wormley,R.Wormley,1,0.6339,1.0,7,target
+401874430,USC,t.ashcraft,T.Ashcraft,1,1.3292,1.0,10,target
+401874430,USC,t.baker,T.Baker,1,-0.598,0.0,1,target
+401874430,USC,t.hines,T.Hines,8,-2.2071,3.0,83,target
+401874430,USC,t.mosley,T.Mosley,21,1.765,9.0,146,target
+401874430,USC,t.tupou,T.Tupou,2,1.9154,2.0,41,target
+401874431,Baylor,d.miller,D.Miller,1,1.7145,1.0,13,target
+401874431,Baylor,g.freeman,G.Freeman,6,0.6791,2.0,21,target
+401874431,Baylor,h.polley,H.Polley,3,3.1031,3.0,27,target
+401874431,Baylor,j.mcgowan,J.McGowan,2,1.8171,2.0,28,target
+401874431,Baylor,j.porter,J.Porter,4,0.1057,2.0,31,target
+401874431,Baylor,l.brown,L.Brown IV,3,1.6561,2.0,34,target
+401874431,Baylor,m.klopfenstein,M.Klopfenstein,2,3.532,2.0,29,target
+401874431,Baylor,m.turner,M.Turner,5,1.5644,2.0,22,target
+401874431,Baylor,r.morris,R.Morris,6,-1.6612,1.0,38,target
+401874431,Baylor,t.livingston,T.Livingston,2,1.1698,2.0,22,target
+401874431,Missouri,a.favrow,A.Favrow,2,1.5534,1.0,13,target
+401874431,Missouri,c.goodie,C.Goodie Sr.,1,-1.1217,0.0,0,target
+401874431,Missouri,c.lee,C.Lee,6,5.229,3.0,62,target
+401874431,Missouri,d.fowlkes,D.Fowlkes,1,3.1545,1.0,27,target
+401874431,Missouri,d.olugbode,D.Olugbode,5,4.7022,4.0,41,target
+401874431,Missouri,g.hoffman,G.Hoffman,1,1.8503,1.0,28,target
+401874431,Missouri,j.harris,J.Harris,1,-0.4131,0.0,0,target
+401874431,Missouri,n.montgomery,N.Montgomery,5,11.0549,4.0,106,target
+401874431,Missouri,s.terry,S.Terry II,3,-0.8428,0.0,9,target
 401891330,Chicago State,a.powell,A.Powell,1,-0.8515,0.0,0,target
 401891330,Chicago State,a.winston,A.Winston Jr.,1,-0.1253,0.0,0,target
 401891330,Chicago State,c.lee,C.Lee,2,-0.6146,0.0,-1,target
@@ -47462,6 +47569,11 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874299,Miami,m.toney,M.Toney,2,1.0307,1.0,21,pass
 401874299,Utah,c.whittemore,C.Whittemore,1,0.9071,1.0,9,pass
 401874299,Utah,d.dampier,D.Dampier,27,2.426,12.0,153,pass
+401874396,SMU,c.fiser,C.Fiser,2,-1.7006,2.0,73,pass
+401874396,SMU,k.jennings,K.Jennings,2,-1.1934,0.0,-4,pass
+401874396,SMU,t.hawkins,T.Hawkins,17,-11.876,2.0,13,pass
+401874396,UCLA,m.iamaleava,M.Iamaleava,15,12.8575,7.0,164,pass
+401874396,UCLA,t.dieffenbach,T.Dieffenbach,7,-1.8793,2.0,34,pass
 401874403,Kennesaw State,l.varnes,L.Varnes,49,26.0487,26.0,367,pass
 401874403,Tulsa,d.williams,D.Williams II,32,9.5291,15.0,246,pass
 401874403,Tulsa,o.singleton,O.Singleton,1,-1.1388,0.0,0,pass
@@ -47541,6 +47653,13 @@ gameId,team,key,player,n,epa_sum,succ_sum,yds,kind
 401874428,Penn State,a.manske,A.Manske,16,-1.023,3.0,69,pass
 401874428,Penn State,b.brahmer,B.Brahmer,1,-0.3748,0.0,0,pass
 401874428,Penn State,r.becht,R.Becht,11,-2.3471,5.0,157,pass
+401874429,Florida,a.philo,A.Philo,32,3.1686,18.0,221,pass
+401874429,Nebraska,a.colandrea,A.Colandrea,31,5.1477,11.0,178,pass
+401874430,Ole Miss,t.chambliss,T.Chambliss,31,11.8687,17.0,351,pass
+401874430,USC,j.maiava,J.Maiava,61,-12.7312,22.0,364,pass
+401874431,Baylor,n.bennett,N.Bennett,34,7.5269,20.0,310,pass
+401874431,Baylor,q.murphy,Q.Murphy,2,0.0755,1.0,8,pass
+401874431,Missouri,m.zollers,M.Zollers,26,19.892,14.0,286,pass
 401891330,Chicago State,j.tiberi,J.Tiberi,14,-2.6614,1.0,16,pass
 401891330,Southern Utah,j.stevens,J.Stevens,2,3.6471,2.0,27,pass
 401891330,Southern Utah,w.burns,W.Burns,10,4.8377,5.0,91,pass
