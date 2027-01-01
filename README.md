@@ -36,7 +36,10 @@ Backtest (2026 test games, site settings): MAE 12.92 -> 12.74, winners 65% -> 68
 ## Power rankings
 
 `engine/rankings.py` projects every FBS team against every other (neutral site, good weather) with the
-site's model and ranks by average projected margin; `site/rankings.html` shows it.
+site's model; a team's average projected margin is its **Strength**. `add_record` then computes a **Record**
+rating: the strength that best explains the team's wins and losses alone, given who it played and where
+(margins ignored). The published ranking is 67% Strength + 33% Record (`RECORD_WEIGHT`). Record is used only
+here, never in game projections. `site/rankings.html` shows it.
 
 ## Build a matchup
 

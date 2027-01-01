@@ -22,7 +22,8 @@
     <div class="eyebrow" id="asof">Power rankings</div>
     <h1 class="title">Power rankings</h1>
     <p class="small" style="max-width:780px">Every FBS team played against every other, on a neutral field in good weather (75°F, dry, light wind), using the same weighted advanced-stat model as the matchup pages.
-      <b>Rating</b> is a team's average projected margin over all of those games: how many points better it is than an average FBS team on a neutral field.
+      <b>Strength</b> is a team's average projected margin over all of those games: how many points better it is than an average FBS team on a neutral field.
+      <b>Record</b> is what its wins and losses say, given its schedule. Teams are ranked by <b>Rating</b>: <span data-w="s">67</span>% Strength and <span data-w="r">33</span>% Record.
       Each projection blends <b>play-by-play</b> analytics with <b>results</b> (game control: how much of each real game a team was in control of, adjusted for schedule), about half each.</p>
   </div>
 
@@ -37,11 +38,17 @@
       <button type="button" class="btn" id="rkhelpToggle" aria-expanded="true" aria-controls="rkhelpBody">Hide</button>
     </div>
     <div id="rkhelpBody">
-      <p class="small" style="margin:0 0 12px;max-width:820px">Every number comes from one big simulation: each FBS team projected against every other FBS team (about 9,400 games) on a neutral field in good weather (75°F, dry, light wind), using the same model as the matchup pages. "Average team" means an average FBS team.</p>
+      <p class="small" style="margin:0 0 12px;max-width:820px">Every number except Record comes from one big simulation: each FBS team projected against every other FBS team (about 9,400 games) on a neutral field in good weather (75°F, dry, light wind), using the same model as the matchup pages. "Average team" means an average FBS team.</p>
       <dl class="rk-defs">
         <div id="def-rating"><dt>Rating</dt>
-          <dd><b>What it means:</b> how many points better this team is than an average FBS team on a neutral field. <span class="ex" data-ex="rating"></span></dd>
-          <dd><b>How it's estimated:</b> the team's average projected margin across all ~137 simulated games. Each projection blends the two columns to the right, play-by-play and results, about half each (0.70 × play-by-play margin + <span data-bl="b">0.55</span> × results gap). When both agree a team is strong, the blend goes beyond either one: in past seasons each was too cautious about lopsided games on its own.</dd></div>
+          <dd><b>What it means:</b> the number teams are ranked by. It combines how good a team is with what it has earned. <span class="ex" data-ex="rating"></span></dd>
+          <dd><b>How it's estimated:</b> <span data-w="s">67</span>% Strength + <span data-w="r">33</span>% Record, the two columns to the right.</dd></div>
+        <div id="def-strength"><dt>Strength</dt>
+          <dd><b>What it means:</b> how many points better this team is than an average FBS team on a neutral field. <span class="ex" data-ex="strength"></span></dd>
+          <dd><b>How it's estimated:</b> the team's average projected margin across all ~137 simulated games. Each projection blends two views, Play-by-play and Results, about half each (0.70 × play-by-play margin + <span data-bl="b">0.55</span> × results gap). When both agree a team is strong, the blend goes beyond either one: in past seasons each was too cautious about lopsided games on its own.</dd></div>
+        <div id="def-record"><dt>Record</dt>
+          <dd><b>What it means:</b> how good a team would have to be to finish with exactly these wins and losses against this schedule, in points vs an average team, with its rank on that measure.</dd>
+          <dd><b>How it's estimated:</b> only who won counts, so a 1-point loss is simply a loss. Beating strong teams, especially on the road, raises it; losing to weak ones lowers it. Record affects this ranking only, never the game projections.</dd></div>
         <div id="def-pbp"><dt>Play-by-play</dt>
           <dd><b>What it means:</b> the team's rating from the advanced stats alone, in points vs an average team, with its rank on that measure.</dd>
           <dd><b>How it's estimated:</b> expected points added (EPA) per play for each offense and defense, weighted toward the most relevant past games, adjusted for opponent strength (every offense, defense and conference solved together, so schedules count), blended with last season's schedule-adjusted numbers early in the year, and converted to points.</dd></div>
@@ -58,21 +65,23 @@
           <dd><b>What it means:</b> how many of the other FBS teams this team would be favored to beat on a neutral field. <span class="ex" data-ex="favored"></span></dd>
           <dd><b>How it's estimated:</b> a count of the simulated games where its projected margin is above zero.</dd></div>
       </dl>
-      <p class="small" style="margin:12px 0 0">Updated every morning with the latest games. Records are shown for context but don't enter the ratings directly. Ratings measure how teams played, so a team with close losses can rank above teams with better records.</p>
+      <p class="small" style="margin:12px 0 0">Updated every morning with the latest games. Projections and matchup pages use Strength, not Record, so a lower-ranked team can be favored over a higher-ranked one.</p>
     </div>
   </section>
 
   <div class="card rk-card">
-    <table class="rk" id="rk">
+    <table class="rk rk-tight" id="rk">
       <thead><tr>
         <th scope="col" class="num">#</th>
         <th scope="col">Team</th>
         <th scope="col" class="num">Rating<button type="button" class="ib ibtn" data-def="def-rating" aria-label="What is Rating?">i</button></th>
-        <th scope="col" class="num hide-s">Play-by-play<button type="button" class="ib ibtn" data-def="def-pbp" aria-label="What is Play-by-play?">i</button></th>
-        <th scope="col" class="num hide-s">Results<button type="button" class="ib ibtn" data-def="def-results" aria-label="What is Results?">i</button></th>
-        <th scope="col" class="num hide-s">Avg score vs avg team<button type="button" class="ib ibtn" data-def="def-score" aria-label="What is Avg score vs avg team?">i</button></th>
-        <th scope="col" class="num hide-s">Beats avg team<button type="button" class="ib ibtn" data-def="def-beats" aria-label="What is Beats avg team?">i</button></th>
-        <th scope="col" class="num hide-m">Favored in<button type="button" class="ib ibtn" data-def="def-favored" aria-label="What is Favored in?">i</button></th>
+        <th scope="col" class="num hide-s">Strength<button type="button" class="ib ibtn" data-def="def-strength" aria-label="What is Strength?">i</button></th>
+        <th scope="col" class="num hide-s">Record<button type="button" class="ib ibtn" data-def="def-record" aria-label="What is Record?">i</button></th>
+        <th scope="col" class="num hide-l">Play-by-play<button type="button" class="ib ibtn" data-def="def-pbp" aria-label="What is Play-by-play?">i</button></th>
+        <th scope="col" class="num hide-l">Results<button type="button" class="ib ibtn" data-def="def-results" aria-label="What is Results?">i</button></th>
+        <th scope="col" class="num hide-s hide-k">Avg score vs avg team<button type="button" class="ib ibtn" data-def="def-score" aria-label="What is Avg score vs avg team?">i</button></th>
+        <th scope="col" class="num hide-s hide-m">Beats avg team<button type="button" class="ib ibtn" data-def="def-beats" aria-label="What is Beats avg team?">i</button></th>
+        <th scope="col" class="num hide-k">Favored in<button type="button" class="ib ibtn" data-def="def-favored" aria-label="What is Favored in?">i</button></th>
         <th scope="col" class="hide-s"><span class="sr-only">Matchup</span></th>
       </tr></thead>
       <tbody id="rows"></tbody>
@@ -83,10 +92,11 @@
     <summary style="cursor:pointer;font-weight:600">How the rankings work</summary>
     <div class="small" style="margin-top:10px;max-width:780px;display:flex;flex-direction:column;gap:8px">
       <p style="margin:0">For each pair of FBS teams the model projects a neutral-site game in good weather, exactly as the Build a matchup page would. Each team's profile is weighted toward its past games against opponents most like the one it would face, recent weeks, similar settings and its current QB, then blended with last season's numbers when the sample is small.</p>
-      <p style="margin:0">That's about 9,400 projected games. Rating is the average projected margin; the score shows average points scored and allowed; "Beats avg team" is the average win probability; "Favored in" counts the projected wins.</p>
-      <p style="margin:0"><b>Play-by-play and results.</b> Every projected margin blends the play-by-play model with each team's <b>results rating</b>, built on <b>game control</b>: in every real game this season, a win-probability model tracks each team's chance of winning snap by snap (from score, time left, possession and field position, with no pregame expectations), and game control is that chance averaged over the 60 minutes. A team that led all day scores high even if it won by 10; a game that was tied late and ended in a blowout counts for much less than the final score suggests. Game control is then adjusted for schedule and home field, solving for all teams and conferences at once, and put on a points scale. The blend was fit on past seasons so the two have about equal say, and it predicted games better than play-by-play alone. The Play-by-play and Results columns show each view on its own (points vs an average team, with that view's rank) so you can see where they disagree. The blended rating is usually larger than either: when both views agree a team is strong, the evidence adds up, and in past seasons each view on its own was too cautious about lopsided games.</p>
+      <p style="margin:0">That's about 9,400 projected games. Strength is the average projected margin; the score shows average points scored and allowed; "Beats avg team" is the average win probability; "Favored in" counts the projected wins.</p>
+      <p style="margin:0"><b>Strength and record.</b> The ranking is <span data-w="s">67</span>% Strength and <span data-w="r">33</span>% Record. For Record, we look at each game's opponent and location and find the team strength that best explains the wins and losses, ignoring margins. Few games means a cautious number close to average, so Record matters little early in the season. Record stays out of the game projections because adding it did not reliably improve accuracy on 2024–26 games.</p>
+      <p style="margin:0"><b>Play-by-play and results.</b> Every projected margin blends the play-by-play model with each team's <b>results rating</b>, built on <b>game control</b>: in every real game this season, a win-probability model tracks each team's chance of winning snap by snap (from score, time left, possession and field position, with no pregame expectations), and game control is that chance averaged over the 60 minutes. A team that led all day scores high even if it won by 10; a game that was tied late and ended in a blowout counts for much less than the final score suggests. Game control is then adjusted for schedule and home field, solving for all teams and conferences at once, and put on a points scale. The blend was fit on past seasons so the two have about equal say, and it predicted games better than play-by-play alone. The Play-by-play and Results columns show each view on its own (points vs an average team, with that view's rank) so you can see where they disagree. Strength is usually larger than either: when both views agree a team is strong, the evidence adds up, and in past seasons each view on its own was too cautious about lopsided games.</p>
       <p style="margin:0"><b>Strength of schedule.</b> Every game's EPA is adjusted for the opponent, and opponent strength is solved for every offense, defense and conference at once (FBS and FCS games), so a defense that looked great against weak offenses doesn't make its opponents look better than they are. Conference strength pools all of a conference's nonconference games, and last season's starting point is schedule-adjusted the same way. In backtests on 2024–26 games this made the site's predictions more accurate.</p>
-      <p style="margin:0">The rankings measure how teams have played per snap, not their records or who they've beaten, so a team with close losses can rank above teams with better records.</p>
+      <p style="margin:0">Strength still counts for most of the ranking, so a team that plays well but loses close games can rank above some teams with better records.</p>
     </div>
   </details>
 
@@ -102,7 +112,7 @@
   try {
     [R, C] = await Promise.all([fetch('data/rankings.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw 0; return r.json(); }), TeamColors.load()]);
   } catch (e) {
-    $('rows').innerHTML = '<tr><td colspan="9" class="small" style="padding:16px">Rankings will appear after the next daily update.</td></tr>'; return;
+    $('rows').innerHTML = '<tr><td colspan="11" class="small" style="padding:16px">Rankings will appear after the next daily update.</td></tr>'; return;
   }
   $('asof').textContent = `${R.season} · as of ${new Date(R.asof).toLocaleDateString([], { month: 'short', day: 'numeric' })}`;
   const top = R.teams[0];
@@ -112,7 +122,7 @@
   let n = qs.get('show') === 'all' ? R.teams.length : qs.get('show') === '25' ? 25 : 15;
   const maxAbs = Math.max(...R.teams.map(t => Math.abs(t.rating)));
   // rank within each component, to show where the two views disagree
-  [['pbp_rating', 'pbp_rank'], ['results_rating', 'res_rank']].forEach(([k, rk]) => {
+  [['strength', 'str_rank'], ['record_rating', 'rec_rank'], ['pbp_rating', 'pbp_rank'], ['results_rating', 'res_rank']].forEach(([k, rk]) => {
     if (R.teams[0][k] == null) return;
     [...R.teams].sort((a, b) => b[k] - a[k]).forEach((t, i) => { t[rk] = i + 1; });
   });
@@ -127,11 +137,13 @@
           <div><a class="tn" href="build.html?away=${encodeURIComponent(t.team)}&neutral=1&wx=warm" title="Build a matchup with ${esc(t.team)}">${esc(t.team)}</a>
           <div class="small">${esc(SHORT[t.conference] || t.conference || '')}${t.record ? ` · ${t.record[0]}–${t.record[1]}` : ''}</div></div></div></td>
         <td class="num"><div class="rt"><b>${sign(t.rating)}</b><span class="bar"><i style="${t.rating >= 0 ? 'left:50%' : `left:${50 - w}%`};width:${w}%;background:${col}"></i></span></div></td>
-        <td class="num hide-s comp">${t.pbp_rating == null ? '–' : sign(t.pbp_rating)}<span class="rk2">${t.pbp_rank ? '#' + t.pbp_rank : ''}</span></td>
-        <td class="num hide-s comp">${t.results_rating == null ? '–' : sign(t.results_rating)}<span class="rk2">${t.res_rank ? '#' + t.res_rank : ''}</span></td>
-        <td class="num hide-s">${Math.round(t.pts_for)}–${Math.round(t.pts_against)}</td>
-        <td class="num hide-s">${Math.round(t.win_pct * 100)}%</td>
-        <td class="num hide-m">${t.favored} of ${t.opponents}</td>
+        <td class="num hide-s comp">${t.strength == null ? '–' : sign(t.strength)}<span class="rk2">${t.str_rank ? '#' + t.str_rank : ''}</span></td>
+        <td class="num hide-s comp">${t.record_rating == null ? '–' : sign(t.record_rating)}<span class="rk2">${t.rec_rank ? '#' + t.rec_rank : ''}</span></td>
+        <td class="num hide-l comp">${t.pbp_rating == null ? '–' : sign(t.pbp_rating)}<span class="rk2">${t.pbp_rank ? '#' + t.pbp_rank : ''}</span></td>
+        <td class="num hide-l comp">${t.results_rating == null ? '–' : sign(t.results_rating)}<span class="rk2">${t.res_rank ? '#' + t.res_rank : ''}</span></td>
+        <td class="num hide-s hide-k">${Math.round(t.pts_for)}–${Math.round(t.pts_against)}</td>
+        <td class="num hide-s hide-m">${Math.round(t.win_pct * 100)}%</td>
+        <td class="num hide-k">${t.favored} of ${t.opponents}</td>
         <td class="hide-s">${t.rank === 1 ? '' : `<a class="small" href="${matchURL(t.team)}">vs #1 →</a>`}</td>
       </tr>`;
     }).join('');
@@ -165,11 +177,13 @@
   // live examples from the current #1 team
   const t1 = R.teams[0];
   const ex = {
-    rating: `Example: ${esc(t1.team)} at ${sign(t1.rating)} would be favored by about ${Math.round(t1.rating)} over an average FBS team.`,
+    rating: t1.strength == null ? '' : `Example: ${esc(t1.team)} has ${sign(t1.strength)} Strength and ${sign(t1.record_rating)} Record, for a ${sign(t1.rating)} Rating.`,
+    strength: t1.strength == null ? '' : `Example: ${esc(t1.team)} at ${sign(t1.strength)} would be favored by about ${Math.round(t1.strength)} over an average FBS team.`,
     score: `Example: ${esc(t1.team)} ${Math.round(t1.pts_for)}–${Math.round(t1.pts_against)}.`,
     favored: `Example: ${esc(t1.team)} is favored over ${t1.favored} of ${t1.opponents}.`,
   };
   document.querySelectorAll('[data-ex]').forEach(e => { e.innerHTML = ex[e.dataset.ex] || ''; });
+  if (R.record_weight != null) document.querySelectorAll('[data-w]').forEach(e => { e.textContent = Math.round(100 * (e.dataset.w === 'r' ? R.record_weight : 1 - R.record_weight)); });
   if (R.blend) document.querySelectorAll('[data-bl]').forEach(e => { e.textContent = (+R.blend[e.dataset.bl]).toFixed(2); });
 })();
 </script>
