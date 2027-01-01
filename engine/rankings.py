@@ -7,6 +7,9 @@ against all other FBS teams: "points better than the average FBS team on a neutr
 With a Blend, each projected margin is blended with the results-rating gap exactly as model.project
 does (totals unchanged), and the play-by-play-only and results-only ratings are reported alongside.
 
+add_record() then mixes in strength of record for the published ranking: 67% the rating above
+("strength") and 33% the rating implied by wins and losses against the schedule.
+
 A full round robin is ~9,400 games, too slow through model.project one at a time (~0.5 s each).
 On a neutral field in fixed weather every weighting factor of a unit is the same whatever the
 opponent except opponent similarity, so each unit's fixed part is built once and the similarity
@@ -158,6 +161,75 @@ def check(season: int = 2026, pairs=(("BYU", "Utah"), ("Ohio State", "Indiana"),
         worst = max(worst, abs(fast_h - r["home_pts"]), abs(fast_a - r["away_pts"]))
     print(f"max difference: {worst:.2e} pts")
     return worst
+
+
+# ---------------------------------------------------------------- strength of record
+
+RECORD_WEIGHT = 0.33     # share of the published ranking that comes from the record rating
+RECORD_PRIOR_SD = 14.0   # spread of team strength (points); keeps unbeaten and winless teams finite
+
+
+def record_rating(even: np.ndarray, won: np.ndarray, sd: float, prior_sd: float = RECORD_PRIOR_SD) -> float:
+    """Strength (points vs an average FBS team) that best explains a team's wins and losses alone.
+
+    even: per game, the strength at which the game is a coin flip (opponent strength minus this team's
+    venue edge). Win chance = Phi((r - even) / sd), with prior r ~ N(0, prior_sd). The slope of the log
+    posterior falls steadily in r, so bisection finds the single best value. No games gives 0."""
+    sgn = np.where(won, 1.0, -1.0)
+
+    def slope(r: float) -> float:
+        total = -r / prior_sd ** 2
+        for g, z in zip(sgn, sgn * (r - even) / sd):
+            # normal pdf / cdf; far in the tail the cdf underflows and the ratio tends to -z
+            ratio = (math.exp(-z * z / 2) / math.sqrt(2 * math.pi) / (0.5 * math.erfc(-z / math.sqrt(2)))
+                     if z > -30 else -z)
+            total += g * ratio / sd
+        return total
+
+    lo, hi = -150.0, 150.0
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if slope(mid) > 0 else (lo, mid)
+    return (lo + hi) / 2
+
+
+def add_record(df: pd.DataFrame, season: int, asof: pd.Timestamp, pm: PointsModel,
+               bl: Blend | None = None, weight: float = RECORD_WEIGHT) -> pd.DataFrame:
+    """Re-rank power_ratings() output with strength of record. Rankings only: projections never see this.
+
+    strength = the projected-margin rating; record_rating = see above, centered on the average FBS team;
+    rating = (1 - weight) * strength + weight * record_rating."""
+    df = df.rename(columns={"rating": "strength"}).drop(columns="rank")
+    strength = dict(zip(df.team, df.strength))
+    _, g = load()
+    c = g[(g.season == season) & (g.date < asof) & (g.completed == True)  # noqa: E712
+          & g.homePoints.notna() & g.awayPoints.notna()]
+    c = c[c.homeTeam.isin(strength) | c.awayTeam.isin(strength)]
+    # Non-FBS opponents aren't in the round robin: put their results rating on the strength scale
+    res = results_ratings(season, asof.isoformat())["rating"]
+    x, y = df.results_rating.to_numpy(float), df.strength.to_numpy(float)
+    b1, b0 = np.polyfit(x, y, 1) if np.std(x) > 0 else (1.0, 0.0)
+    # Full home edge and spread of a projected margin, as in model.project
+    if bl is not None:
+        hfa, sd = bl.a * 2 * pm.hfa + bl.h, bl.sd0
+    else:
+        hfa, sd = 2 * pm.hfa, pm.sd0
+    even: dict[str, list] = {t: [] for t in strength}
+    won: dict[str, list] = {t: [] for t in strength}
+    for r in c.itertuples(index=False):
+        edge = 0.0 if r.neutralSite == True else hfa  # noqa: E712
+        for t, o, e, w in ((r.homeTeam, r.awayTeam, edge, r.homePoints > r.awayPoints),
+                           (r.awayTeam, r.homeTeam, -edge, r.awayPoints > r.homePoints)):
+            if t in strength:
+                so = strength[o] if o in strength else b0 + b1 * float(res.get(o, 0.0))
+                even[t].append(so - e)
+                won[t].append(bool(w))
+    rec = np.array([record_rating(np.array(even[t], dtype=float), np.array(won[t], dtype=bool), sd) for t in df.team])
+    df["record_rating"] = rec - rec.mean()
+    df["rating"] = (1 - weight) * df.strength + weight * df.record_rating
+    df = df.sort_values("rating", ascending=False).reset_index(drop=True)
+    df.insert(0, "rank", np.arange(1, len(df) + 1))
+    return df
 
 
 if __name__ == "__main__":

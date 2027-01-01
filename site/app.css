@@ -224,6 +224,9 @@ table.rk .net { font-family: "Space Grotesk", Inter, sans-serif; font-weight: 60
 .rt .bar { position: relative; width: 90px; height: 8px; background: var(--soft); border-radius: 4px; overflow: visible; }
 .rt .bar i { position: absolute; top: 0; bottom: 0; border-radius: 4px; }
 .rt .bar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: #9ca3af; }
+table.rk-tight th, table.rk-tight td { padding-left: 8px; padding-right: 8px; }
+@media (max-width: 1340px) { .hide-l { display: none; } }
+@media (max-width: 1080px) { .hide-k { display: none; } }
 @media (max-width: 860px) { .hide-m { display: none; } }
 @media (max-width: 620px) { .hide-s { display: none; } table.rk td, table.rk th { padding: 9px 8px; } .rt .bar { width: 56px; } }
 .blendnote { font-size: 12px; color: #cbd5e1; border-top: 1px solid rgba(255,255,255,.15); padding-top: 8px; }
